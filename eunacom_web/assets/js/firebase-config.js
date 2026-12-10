@@ -53,7 +53,7 @@ window.AUTH_POLICY = {
    si falta o es inválida la configuración de Firebase, el contenido queda
    cerrado y se muestra el aviso de configuración (no se entra en demo).
    Ponlo en true SOLO si vas a probar la interfaz sin Firebase en tu equipo. */
-window.AUTH_MODO_DEMO = true;
+window.AUTH_MODO_DEMO = false;
 
 /* ----------------------------------------------------------------
    ¿Cómo debe verse el documento de cada usuario en Firestore?

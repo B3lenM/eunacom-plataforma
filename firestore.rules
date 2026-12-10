@@ -1,27 +1,46 @@
 rules_version = '2';
 // ════════════════════════════════════════════════════════════════════════
 //  EUNACOM · Reglas de seguridad de Firestore
-//  (Firebase Console → Firestore Database → Reglas → Publicar)
+//  Firebase Console → Firestore Database → Reglas → pegar → Publicar
 //
-//  · solicitudes/{id}             → cualquiera CREA una; solo la admin lee/cambia
-//  · usuarios_autorizados/{email} → solo la admin (ahí vive el código asignado)
-//  · sesiones/{hash}              → capacidad: se puede LEER si conoces el hash (tu código)
-//  · usuarios/{uid}               → cada alumna gestiona SOLO su sesión (anti-compartición)
+//  Administradora: cloesalas713@gmail.com
+//  (debe existir en Authentication → Users, con correo y contraseña)
 //
-// ⚠ Reemplaza cloesalas713@gmail.com por tu correo si lo cambias
+//  Colecciones que usa la app (eunacom_web/assets/js/):
+//   · solicitudes/{autoId}              → la CREA cualquiera desde la puerta (sin sesión)
+//   · usuarios_autorizados/{claveEmail} → solo la admin (correo aprobado + su código)
+//   · sesiones/{hashCodigo}             → capacidad: se lee por id (hash = conocer el código)
+//   · usuarios/{uidAnónimo}             → sesión de cada alumna (única + anti‑compartición)
 // ════════════════════════════════════════════════════════════════════════
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    function esLogin() { return request.auth != null; }
+    function haySesion() { return request.auth != null; }
+
+    // El correo del token solo existe en sesiones reales (correo/contraseña u OAuth).
+    // Las alumnas entran de forma ANÓNIMA: su token no trae email, así que no pueden
+    // hacerse pasar por la administradora.
     function esAdmin() {
-      return esLogin() && request.auth.token.email == 'cloesalas713@gmail.com';
-    }
-    function correoOk(txt) {
-      return txt is string && txt.matches('^[^@\\s]+@[^@\\s]+\\.[a-zA-Z]{2,}$') && txt.lower() == txt;
+      return haySesion()
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() == 'cloesalas713@gmail.com';
     }
 
-    // ── 1 · pedidos de acceso: cualquiera puede pedir, nadie puede leer los ajenos ──
+    function correoOk(txt) {
+      return txt is string
+        && txt.matches('^[^@\\s]+@[^@\\s]+\\.[a-zA-Z]{2,}$')
+        && txt.lower() == txt;
+    }
+
+    // La capacidad (documento cuyo id es el hash del código) debe existir y ser del mismo correo.
+    function capacidadValida(hash, email) {
+      return hash is string && hash.size() > 0 && email is string
+        && exists(/databases/$(database)/documents/sesiones/$(hash))
+        && get(/databases/$(database)/documents/sesiones/$(hash)).data.email == email;
+    }
+
+    // ── 1 · Pedidos de acceso ──────────────────────────────────────────────
+    // La app envía: {nombre, email(minúsculas), fecha, estado:'pendiente'}
     match /solicitudes/{id} {
       allow create: if request.resource.data.nombre is string
         && request.resource.data.nombre.size() >= 3
@@ -30,38 +49,62 @@ service cloud.firestore {
       allow read, update, delete: if esAdmin();
     }
 
-    // ── 2 · correos aprobados + su código (solo la admin) ──
+    // ── 2 · Correos aprobados + su código (nadie más los lee) ─────────────
     match /usuarios_autorizados/{clave} {
       allow read, write: if esAdmin();
     }
 
-    // ── 3 · capacidad de acceso: leer por id (hash del código) = conocer el código ──
+    // ── 3 · Capacidad de acceso (id = hash del código) ────────────────────
+    // Quien conoce el código conoce el hash ⇒ puede leer SOLO ese documento.
     match /sesiones/{hash} {
       allow get: if true;
-      allow list: if esAdmin();
-      allow write: if esAdmin();
+      allow list, write: if esAdmin();
     }
 
-    // ── 4 · sesión de cada alumna (única + bloqueada no se desbloquea sola) ──
+    // ── 4 · Sesión de cada alumna ─────────────────────────────────────────
+    // Escrituras reales de la app:
+    //   crear   : {uid, email, hashSesion, creadoAt}
+    //   buscar  : {uid, email, hashSesion}
+    //   entrar  : {activeSessionId, lastDeviceId, lastLoginAt, recentDevices,
+    //              deviceSwitches, dispositivos24h}
+    //   bloquear: {bloqueado, bloqueadoMotivo, bloqueadoAt, lastLoginAt, lastDeviceId,
+    //              recentDevices, deviceSwitches}
+    //   salir   : {activeSessionId:'', lastLogoutAt}
+    //   admin   : {email, admin:true, lastLoginAt}
     match /usuarios/{uid} {
-      allow read: if esLogin() && request.auth.uid == uid;
-      allow create: if esLogin() && request.auth.uid == uid
-        && request.resource.data.email is string
-        && request.resource.data.hashSesion is string
-        && exists(/databases/$(database)/documents/sesiones/$(request.resource.data.hashSesion))
-        && get(/databases/$(database)/documents/sesiones/$(request.resource.data.hashSesion)).data.email == request.resource.data.email;
-      allow update: if esLogin() && request.auth.uid == uid
-        && resource.data.bloqueado != true
-        && (request.resource.data.bloqueado == resource.data.bloqueado || request.resource.data.bloqueado == true)
-        && request.resource.data.uid == resource.data.uid
-        && request.resource.data.deviceSwitches >= resource.data.deviceSwitches
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
-             'activeSessionId', 'lastDeviceId', 'lastLoginAt', 'lastLogoutAt', 'recentDevices',
-             'deviceSwitches', 'dispositivos24h', 'bloqueado', 'bloqueadoMotivo', 'bloqueadoAt',
-             'email', 'hashSesion', 'updatedAt']);
+      allow read: if esAdmin() || (haySesion() && request.auth.uid == uid);
       allow delete: if esAdmin();
+
+      allow create: if esAdmin()
+        || (haySesion() && request.auth.uid == uid
+            && request.resource.data.uid == uid
+            && correoOk(request.resource.data.email)
+            && capacidadValida(request.resource.data.hashSesion, request.resource.data.email));
+
+      allow update: if esAdmin()
+        || (haySesion() && request.auth.uid == uid
+            && (!('uid' in resource.data) || request.resource.data.uid == resource.data.uid)
+            // el bloqueo no puede levantarse solo: o no se toca, o solo puede pasar a true
+            && (!('bloqueado' in resource.data) || resource.data.bloqueado != true)
+            && ((!('bloqueado' in request.resource.data) && !('bloqueado' in resource.data))
+                || (('bloqueado' in request.resource.data) && ('bloqueado' in resource.data)
+                    && request.resource.data.bloqueado == resource.data.bloqueado)
+                || (('bloqueado' in request.resource.data) && request.resource.data.bloqueado == true))
+            // contador de dispositivos monótono
+            && (!('deviceSwitches' in resource.data)
+                || (('deviceSwitches' in request.resource.data)
+                    && request.resource.data.deviceSwitches >= resource.data.deviceSwitches))
+            // si el documento apunta a una capacidad, esa capacidad debe seguir existiendo
+            && (!('hashSesion' in request.resource.data)
+                || capacidadValida(request.resource.data.hashSesion, request.resource.data.email))
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+                 'uid', 'email', 'hashSesion', 'creadoAt',
+                 'activeSessionId', 'lastDeviceId', 'lastLoginAt', 'lastLogoutAt',
+                 'recentDevices', 'deviceSwitches', 'dispositivos24h', 'updatedAt',
+                 'bloqueado', 'bloqueadoMotivo', 'bloqueadoAt']));
     }
 
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
   }
 }
+

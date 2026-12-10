@@ -156,7 +156,9 @@
   };
   Backend.crearUsuario = async function (uid, datos) {
     if (Backend.modo === 'demo') { var u = leer(K.usr, {}); if (!u[uid]) u[uid] = datos; escribir(K.usr, u); return true; }
-    try { await Backend._set(POL.coleccion || 'usuarios', uid, datos); } catch (e) { }
+    // merge:true → si el documento ya existe (misma alumna que vuelve) se conserva su historial
+    // de dispositivos y no se pisa el contador anti‑compartición; si no existe, se crea igual.
+    try { await Backend._set(POL.coleccion || 'usuarios', uid, datos, true); } catch (e) { }
     return true;
   };
   Backend.vigilarUsuario = function (uid, cb, onErr) {
