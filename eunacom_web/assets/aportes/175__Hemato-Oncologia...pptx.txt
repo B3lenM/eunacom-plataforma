@@ -1,0 +1,1264 @@
+Diapositiva
+U&E Oncológicas
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}Emergencia
+Urgencia
+Hipercalcemia Maligna
+Sd. de VCS
+Sd. de Lisis Tumoral Aguda
+Neutropenia Febril
+Sd. de Compresión Medular Espinal
+Taponamiento Cardíaco
+HTEC
+Hiponatremia y SSIADH
+Compresión Vía Aérea
+Derrame Pleural Extenso
+Leucostasis
+
+Diapositiva
+Clínica:
+Síntomas B + Adenopatías
+Estudio:
+Hemograma normal
+RxTx: Puede mostrar un ensanchamiento del mediastino (útil para descartar otras causas como: NAC o TBC)
+
+Diagnóstico:
+Adenopatías persistentes por ≥ 2 semanas (pese a tto con ATB + AINES)
+Bx Ganglionar (confirma tipo de linfoma)
+TC Tórax/Abdomen/Pelvis (Etapificar → Buscar adenopatías)
+ 
+Linfomas
+Salvo en las etapas más avanzadas, suelen cursar sin anemia (hemograma normal)
+(inespecíficos)
+(persistentes, indoloras, no inflamatorias)
+
+Diapositiva
+Resumen
+Leucemias:
+GB ↑↑
+Bicitopenia (GR↓ y Plaquetas↓)
+
+LMC:
+Sin anemia
+*Leucocitos ↑ (Eosinófilos ↑, Basófilos ↑, Monocitos ↑)
+*Plaquetas ↑
+ 
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}LMA*
+LLA
+LLC
+Neutrófilos ↑
+Linfocitos ↑
+Linfocitos Atípicos ↑
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}LMA*
+LLA
+LLC
+
+*Blastos > 5% sugiere / > 20% confirma Dg*Leucemia Aleucémica (10%) → Pancitopenia
+ 
+(Desviación izquierda, sin hiato leucémico)
+*Elevación mieloide: Leucocitos + Plaquetas
+
+Diapositiva
+Leucemias
+LLC
+Clínica:
+Clásico del adulto mayor
+Asintomáticos o síntomas de Insuficiencia Medular Leves + Poliadenopatías
+
+Hemograma:
+GB ↑↑ (Linfocitos Atípicos) (no hay blastos)
+GR ↓
+Plaquetas ↓
+
+Manejo:
+BxMO
+Observación (sobrevida de 10 años) → Luego se intenta QT Paliativa
+
+Diapositiva
+Leucemias
+LLA
+Clínica:
+Igual a LMA + Adenopatías
+Cá más fcte en niños (85 – 90% de curación)
+
+Hemograma:
+Igual a LMA (Linfocitos* + Formas Inmaduras)
+
+Manejo:
+BxMO
+QT de inducción + Mantención
+Profilaxis de Recidiva:
+QT intratecal
+RT testicular
+La QT normal no pasa la barrera hematoencefálica ni la barrera hemato-testicular
+
+En los adolescentes, en cambio, el cáncer más frecuente es el linfoma de Hodgkin.
+Curación con el uso de QT
+(Linfocitos* en vez de neutrófilos)
+(fiebre, palidez y esplenomegalia sugieren una leucemia)
+
+Diapositiva
+Linfomas
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}Linfoma Hodgkin
+Linfoma No Hodgkin
+Clásico de adolescentes
+Primera causa de muerte por cáncer en adolescentes
+Células de Reed Stemberg (binucleadas con nucléolo prominente)
+Síntomas B
+Dolor consumo de OH
+Mejor pronóstico (lenta diseminación)
+Todos los demás linfomas
+Clasificación:
+Alto grado (agresivos): Con QT se puede curar, de lo contrario se muere muy rápido (QT precoz)
+Bajo grado (indolentes): Sobrevida a 10 años, pero la QT no cura (se observan), sólo QT paliativa
+
+Diapositiva
+Linfomas
+Células de Reed - Sternberg
+
+Diapositiva
+Disproteinemias o Gammapatías Monoclonales (GM)
+Mieloma Múltiple (MM)
+
+GM de Significado Incierto (MGUS)
+
+Macroglobulinemia de Waldenström
+Clínica en común:
+Elevación de proteínas
+EFP: Peak monoclonal
+
+Diapositiva
+Gammapatías Monoclonales
+Macroglobulinemia de Waldenström
+Clínica:
+Similar al mieloma:
+Disproteinemia tipo IgM
+Los mielomas pueden ser disproteinemias de tipo IgG, IgE, IgA, Cadenas Pesadas, Cadenas Livianas o Agammaglobulinémicos (sin producción de globulinas)
+Trombofilia (Trombosis: TVP-TEP)
+Similar a LNH de bajo grado (asintomático)
+
+Manejo:
+Observación → QT (en estadios finales)
+Anticoagulación
+
+Diapositiva
+Gammapatías Monoclonales
+MGUS
+Clínica (-):
+Asintomático
+Exámenes normales:
+Salvo EFP que muestra la elevación de las inmunoglobulinas mediante un peak monoclonal
+
+Manejo: BxMO → Observación (2 – 3% evoluciona a MM)
+ 
+El tratamiento del MGUS es simplemente la observación, ya que en el 98% de los casos no tiene mayores complicaciones. Solo en el 2% restante existe evolución a mieloma múltiple y solo si ello ocurre, se tratará con quimioterapia
+
+Diapositiva
+Gammapatías Monoclonales
+MM
+Clínica:
+Dolor Óseo* (síntoma más frecuente)
+Síntomas B
+Insuficiencia Medular
+Hemograma:
+VHS ↑↑ (> 100 mm/h) + Pancitopenia*
+Rouleaux (Frotis)
+Laboratorio:
+Hipercalcemia*
+IRC* (falla renal)
+Hiperproteinemia: EFP (Peak Monoclonal)
+Rx de Cráneo: Lesiones Líticas (saca bocado)
+Manejo: BxMO (Células Plasmáticas) → QT
+
+Diapositiva
+Peak monoclonal
+EFP
+
+Diapositiva
+Blastos
+Promielocitos
+Mielocitos
+Metamielocitos
+Banda
+Segmentados
+Baciliformes
+
+Diapositiva
+Resumen
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}LMC
+LMA
+Crónica
+Sin anemia
+Plaquetas ↑
+Sin hiato leucémico
+Aguda
+Anemia
+Plaquetas ↓
+Hiato leucémico
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}LMC
+LMA
+
+Hiato Leucémico
+¨Se salta formas inmaduras¨
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}
+Segm
+Bacil
+Mielo
+Promielo
+Blastos
+LMC
+++++
++++
+++
++
++/–
+LMA
+++
+–
+–
++++
++++
+LMA
++
+–
+–
+–
++++
+LMA clásica de tipo promielocítica, se caracteriza por los bastones de Auer, en el citoplasma
+
+Diapositiva
+Leucemias
+LMA
+Clínica:
+Síntomas B
+Esplenomegalia
+Dolor óseo
+
+Hemograma:
+GB ↑↑ (Neutrófilos + Formas Inmaduras):
+Hiato Leucémico
+Blastos >5% (sugiere), >20% (Diagnóstico)
+Leucemia Aleucémica (Pancitopenia) → 10%
+GR ↓ (Sd. Anémico)
+Plaquetas ↓ (Alt. Hemostasia Primaria)
+GB ↓ (Infecciones)
+ 
+Dg: Aspirado + BxMO
+Tto: QT de Inducción (ATRA-ATO)
+Leucocitos > 100.000****
+
+Diapositiva
+Diagnóstico Diferencial de Hemogramas
+Leucemias
+Linfomas
+Gammapatías Monoclonales
+Síndromes Mieloproliferativos
+Síndromes Mielodisplásicos
+Cáncer Hematológico
+
+Diapositiva
+Cáncer Hematológico
+
+Diapositiva
+PTT:
+Trombocitopenia
+Anemia Hemolítica
+PTI:
+Trombocitopenia
+TP y TTPA normales
+Hemofilia:
+Hemograma normal
+TP (N), TTPA↑
+EvW:
+Hemograma normal
+TP (N), TTPA (N)
+Tiempo Sangría ↑ (función plaquetaria alterada)
+ 
+Resumen
+La intoxicación con coumarínicos alarga el TP, con un hemograma normal, ya que genera un trastorno de la hemostasia secundaria (coagulación).
+
+Diapositiva
+Hemograma:
+Trombocitopénico (No Palpable): PTI, Leucemia
+No Trombocitopénico (Palpable): PSH
+
+Clínica:
+Lesiones que no blanquean con la compresión (p.ej., petequias / equimosis)
+Púrpura + Fiebre = Urgencia:
+Descartar una sepsis grave con CID a causa de meningococcemia
+Descartar leucemia aguda
+Púrpura
+
+Diapositiva
+Dg Diferencial de Hemogramas
+Infección
+Hemograma:
+GR (N)
+GB ↑ (10.000 – 20.000/mm3):
+Viral: Linfocitos
+Bacteriana:
+Neutrófilos
++ Desviación Izquierda (> 10% de Baciliformes)
+Plaquetas (N) o ↑ (Reactiva)
+Las plaquetas son reactantes de fase aguda (es normal que se eleven en procesos inflamatorios o infecciosos)
+
+Diapositiva
+Dg Diferencial de Hemogramas
+Reacción Leucemoide (RL):
+GB > 50.000/mm3 
+p.ej., Coqueluche (Linfocitos ↑↑)
+
+Leucocitosis Maligna:
+Cifras > 100.000/mm3 
+Urgencia (Sospecha de Leucemia)
+ 
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}Reacción Leucemoide
+GR y Plaquetas (N)
+Leucemia
+GR y Plaquetas ↓ ***
+LMC
+Eosinófilos y Basófilos ↑
+Plaquetas ↑
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}Reacción Leucemoide
+GR y Plaquetas (N)
+Leucemia
+
+LMC
+
+La RL puede ser 2ria a una infección bacteriana (NAC, Meningitis) y ser indistinguible de una LMC
+La presencia de blastos o eritroblastos nunca son normales
+Debe existir una concordancia***
+
+Diapositiva
+Banderas Rojas
+Blastos
+Elementos mononucleares con nucléolos (Blastos)
+Pancitopenia*** (descartar B12 e hiperesplenismo)
+Citopenias (Bi / Pan)
+Hiato Leucémico
+Eritroblastos (no deben estar fuera de la médula)
+Bastones de Auer (patognomónico de la LMA)
+Leucocitosis
+Dg Diferencial de Hemogramas
+
+Diapositiva
+LMC (Leucemia Mieloide Crónica)
+
+LMA (Leucemia Mieloide Aguda)
+
+LLC (Leucemia Linfoide Crónica) ~ Linfoma
+
+LLA (Leucemia Linfoide Aguda)
+ 
+Leucemias
+
+Diapositiva
+Leucemias
+LMC
+Clínica:
+Síntomas B
+Esplenomegalia
+
+Hemograma (sin citopenias):
+Sin anemia (o anemia leve normo normo)
+Leucocitos ↑ (desviación izquierda sin hiato leucémico):
+Eosinófilos ↑
+Basófilos ↑
+Monocitos ↑
+Plaquetas ↑
+ 
+
+Elevación mieloide (incluye plaquetas)
+
+Fiebre
+Baja de Peso
+Diaforesis nocturna
+(Mieloproliferativo)
+En la LMC el conteo de blastos suele ser bajo, ±1%
+
+Diapositiva
+Leucemias
+LMC
+Aspirado + Bx Médula Ósea:
+Hibridación in situ (estudio citogenético) para buscar el Cromosoma Filadelfia (t9:22) → Ésta translocación corresponde al origen de la LMC (puede encontrarse en algunas LLA), con presencia de gen BRC-ABL1 (por estudio molecular por PCR).
+
+Tratamiento:
+La identificación del cromosoma determina el tratamiento:
+Imatinib (Ac. Monoclonal - InhTK)
+
+Diapositiva
+Gammapatías Monoclonales
+Otras GM
+Plasmocitoma:
+Similar al mieloma, pero se encuentra fuera de la MO (tejidos blandos)
+
+Amiloidosis:
+Enfermedad de depósito de amiloide
+Múltiples causas (incluyendo disproteinemias)
+Clínica: Macroglosia (placas amiloides en lengua), Púrpura Periocular, VHS ↑↑
+Complicaciones: Renales (ERC con riñones grandes, Sd. Nefrótico), Cardíacos (MCR → mal pronóstico), Nervios (Polineuropatías)
+Diagnóstico: Bx de grasa abdominal
+
+Diapositiva
+Sd. Mieloproliferativos (SMP)
+Policitemia Vera (PV)
+
+Trombocitosis Esencial (TE)
+
+Leucemia Mieloide Crónica (LMC)
+
+Mielofibrosis (MF) (con Metaplasia Mieloide MMM)
+
+Diapositiva
+SMP
+Proliferación de células maduras (multipotentes)
+Asociación: 
+Cromosoma Philadelphia (t9:22)
+Gen JACK-2
+Tipos:
+PV, TE, LMC, MF/MMM
+Clínica:
+Esplenomegalia
+Se mezclan
+Pueden transformarse en otro SMP 
+Período de estabilidad clínica y eventual transformación a leucemia aguda
+Tratamientos curativos y de sostén
+
+Diapositiva
+Paciente Terminal
+
+Diapositiva
+Paciente Terminal
+No solo en oncológicos, sino también en:
+Demencia, Postrados y Multiescarados
+EPOC o Fibrosis Pulmonar en Fase Terminal
+
+Tto Paliativo (No aumenta la sobrevida, pero si aumenta la calidad de vida):
+Dolor: PCT, AINES, Opiáceos (morfina SC)
+Obstrucción Intestinal: Haldol
+Disnea: Morfina
+Convulsión: Midazolam, Diazepam
+
+Dosis de Opiáceo:
+Pone en riesgo la vida
+Pero si cursa con dolor ++++: Administrarlo
+
+Diapositiva
+Generalidades de la Oncología
+Factores Pronósticos más Importantes del Cáncer:
+Cabeza y Cuello: Compromiso ganglionar del cuello
+Laringe: ubicación del tumor e invasión de ganglios, el cáncer glótico tiene mejor pronóstico que el supraglótico e infraglótico (da síntomas precoces y tiene una diseminación linfática más lenta).
+Tiroides: Tipo histológico
+Gástrico: Invasión transmural
+Mama: Compromiso linfático (axila)
+Linfoma de Hodgkin: Tipo histológico (depleción linfocitaria es el tipo de peor pronóstico)
+Sarcoma (Partes Blandas): Grado histológico de diferenciación. Se clasifican en G1, G2 y G3 (el menos diferenciado y más agresivo)
+
+Diapositiva
+Generalidades de la Oncología
+
+Diapositiva
+Trombocitopenia Severa
+Causas:
+Cáncer
+QT (mielosupresión)
+Clínica:
+Infecciones
+Riesgo de hemorragias graves (plaquetopenia)
+
+Trasfusión Plaquetaria:
+Si < 10.000
+Si < 20.000 + Fiebre / Leucemia
+Si < 100.000 + Hemorragias Graves
+
+Diapositiva
+Hipercalcemia Maligna
+Causas:
+Cáncer Espinocelular (Pulmón, Esófago, Piel)
+Cáncer Hematológico (Linfoma, Mieloma)
+
+Clínica:
+Compromiso de conciencia
+Deshidratación (+ poliuria por DI-Nefrogénica)
+Paresia, Constipación, Arritmias
+
+Dg (Laboratorio): ↑Ca+2, ↓PTH
+
+Tratamiento si es Grave:
+SF EV (Ac. Zolendrónico)
+Bifosfonatos EV (↓Ca+2 y evita que ↑)
+Calcitonina
+Si Hematológico: + Corticoides EV
+ 
+(Estos cánceres producen PTH-Like, que lleva a la hiperCa)
+(Ca de pulmón de células pequeñas también produce PTH-Like)
+
+Diapositiva
+Sd. de Lisis Tumoral
+Características:
+Suele ocurrir post-QT (también espontáneo)
+Típico en Cá. hematológico (linfoma/leucemia) y sarcomas
+
+Dg Clínico:
+Rápido deterioro
+Alteraciones electrolíticas
+
+Laboratorio:
+↑K+, ↑P-, ↓Ca+2 (el fosforo quela al calcio)
+↑Ác. Úrico (por degradación de purinas del DNA)
+
+Tto (evitar daño medular definitivo):
+Soporte
+Profilaxis: SF + NaHCO3- + Alopurinol
+
+Diapositiva
+Sd. de Compresión Medular
+Metástasis óseas que comprimen la médula
+
+Dg Clínico (Sd. Medular Agudo):
+Paraparesia progresiva
+Hipoestesia en EEII
+Incontinencia o retención urinaria/fecal (afectación del SNA)
+
+Estudio Complementario:
+RNM
+
+Tto (evitar daño medular definitivo):
+Corticoides IV (p.ej., Dexametasona)
+Qx de Urgencia
+RT de Urgencia (tumor radiosensible)
+
+Diapositiva
+Sd. de VCS
+Compresión VCS (crece en mediastino):
+Cáncer de células pequeñas pulmonar
+Linfoma
+
+Dg Clínico:
+Edema en Cara, EESS y Laringe
+Tos, Cianosis y Dilatación Venosa (EESS, Cuello y Cabeza)
+Edema Cerebral → Muerte
+
+Tratamiento:
+Corticoides IV (p.ej., Dexametasona)
+RT de Urgencia
+
+Diapositiva
+U&E Oncológicas
+Síndrome de Vena Cava Superior (VCS)
+
+Síndrome de Compresión Medular
+
+Síndrome de Lisis Tumoral
+
+Hipercalcemia Maligna
+
+Trombocitopenia Severa
+
+Diapositiva
+Trasplante de Médula Ósea
+Características:
+Costoso y difícil de hacer (falta de donantes)
+Riesgoso:
+Produce Inmunodepresión Grave (QT destruye la MO; luego inyecta MO donante)
+Enfermedad Injerto contra Huésped (MO donante: Cutánea, Hepática o Pulmonar)
+
+Único Curativo:
+LMC, LLC, SMD, MM, LNH (Bajo Grado)
+Observar → No se usa (salvo eventualidades)
+
+Última Línea (post-QT):
+LMA, LLA, LNH (Alto Grado) 
+QT de elección (Si fallan: TxMO)
+
+Diapositiva
+Resumen
+Linfomas: Poliadenopatías persistentes + síntomas B inespecíficos. Salvo en las etapas más avanzadas, suelen cursar sin anemia (hemograma normal)
+
+Elevación de proteínas: Característica de las mielopatías (mieloma)
+
+Dolores óseos: Clásicos del mieloma, pero también se ven en las leucemias agudas
+
+Esplenomegalia: Se ve en las leucemias mieloides, en los síndromes mieloproliferativos y en las mielodisplasias
+
+Diapositiva
+Resumen
+Leucemias:
+LLA, LMA
+LMC, LLC
+
+Linfoma:
+LH
+LNH (Bajo Grado y Alto Grado)
+
+Gammapatías:
+MM, MGUS, MGW
+
+SMP:
+PV, TE, LMC, MF/MMM
+
+SMD
+Leucemia Aguda: Dolores óseos, síntomas de insuficiencia medular (palidez, petequias) y esplenomegalia.
+
+Mieloma: Dolor óseos y síntomas de insuficiencia medular. Suele afectar a adultos mayores y la esplenomegalia es menos característica. Curso más lento que leucemia.
+LLC clásica (adulto mayor, sin síntomas, con leucocitosis linfocítica, asociado a anemia y trombopenia). Sus linfocitos se describen como de aspecto maduro, con “sombras de Gumprecht”.
+
+Diapositiva
+SMP
+MF o MMM
+Clínica:
+Esplenomegalia Importante
+Insuficiencia Medular
+
+Hemograma:
+Al inicio: Sd. Leucoeritroblástico (todo ↑↑↑)
+Evoluciona a Pancitopenia
+Dacriocitos (Frotis → Forma de Lágrima → Presente en todas las mieloptisis)
+
+Manejo:
+BxMO
+Soporte Trasfusional
+ 
+(Mieloptisis: infiltración de MO)
+
+Diapositiva
+LMC
+Clínica:
+Síntomas B
+Esplenomegalia
+
+Hemograma:
+Sin anemia
+Leucocitos ↑ (desviación izquierda sin hiato leucémico): Eosinófilos ↑, Basófilos ↑, Monocitos ↑
+Plaquetas ↑
+
+Bx Médula Ósea:
+His Cromosoma Philadelphia (t9:22)
+
+Tratamiento:
+Imatinib (Ac. Monoclonal)
+ 
+SMP
+
+Diapositiva
+SMP
+TE
+Clínica:
+Plaquetas > 600.000 (Trombocitosis Aislada)
+GB y GR normales
+Esplenomegalia
+Complicaciones:
+Trombosis
+Hemorragias (plaquetas anormales)
+ 
+Primera causa de Plaquetas ↑↑: Trombocitosis Reactiva (infección, inflamación, ferropenia) → Siempre tenerla como parte de los diagnósticos diferenciales
+ 
+Puede tener epistaxis, dado que las plaquetas pueden ser disfuncionales (tienen tanto hemorragias como trombosis)
+
+Diapositiva
+SMP
+PV
+Clínica:
+Prurito Acuagénico
+Esplenomegalia
+TVP (Sd. de Hiperviscosidad)
+Gen JAK-2
+
+Hemograma:
+Hematocrito ↑↑ (> 55%)
+Hb ↑↑ (> 18 g/dl)
+Trombocitosis (Plaquetas ↑)
+
+Dg de Descarte
+
+Tratamiento:
+Flebotomías (Sangrías)
+ 
+Si la eritropoyetina (EPO) está elevada, se presume que la causa de la poliglobulia es secundaria a la elevación de la EPO. En cambio, la policitemia vera tiene EPO disminuida. Hay aumento de la masa de hematíes, con reticulocitos aumentados (en proporción normal), leucocitosis y trombocitosis, SatO2 normal (PaO2 normal; si esta cae, la hipoxia será la causa de la poliglobulia). Se asocia a trombocitosis, ya que los SMP suelen entremezclarse (y uno de ellos es la trombocitosis esencial)
+(Descartar EPOC, descartar que no viva en altura).
+
+Diapositiva
+Sd. Mielodisplásico (SMD)
+Mielodisplasia → “Leucemia in situ” → LMA
+
+Diapositiva
+Sd. Mielodisplásico (SMD)
+Mielodisplasia
+Enfermedad de la Stem Cell (Displasia Celular)
+Pre-Leucemia o Leucemia “in situ”:
+Con riesgo a evolucionar a LMA
+
+Clínica:
+Anemia refractaria en el adulto mayor
+Esplenomegalia
+Insuficiencia medular
+
+Hemograma:
+Pancitopenia + VCM↑ (100 – 108) + LDH↑
+
+Manejo:
+Dg: BxMO
+Terapia Soporte Trasfusional (GR y Plaquetas)
+ 
+(también es compatible con un déficit de vitamina B12: anemia perniciosa)
+La LDH se eleva no solo en las hemólisis, sino en cualquier causa de mielopoyesis inefectiva (déficit de B12, mielodisplasia, leucemia)
+
+Diapositiva
+PancitopeniaSd. LeucoeritroblásticoResumenTrasplante de Médula Ósea
+
+Diapositiva
+Clínica:
+Disminución de 3 líneas (GR, GB, Plaquetas)
+
+BxMO (descartar déficit de B12):
+Blastos: Leucemia Aguda
+Cél. Plasmáticas: Mieloma
+Cáncer: Mieloptisis por Cáncer
+Fibrosis: Mielofibrosis
+Displasia: Mielodisplasia (VCM ↑)
+Nada: Aplasia Medular (VCM N) → No es Cáncer → Ausencia de progenitores hematopoyéticos; causa autoinmune (corticoides o inmunomodulación, si no responde → Trasfusión o Trasplante) o farmacológica (QT, Cloranfenicol)
+ 
+Pancitopenia
+
+Diapositiva
+Clínica:
+Salida de los precursores medulares a la sangre (Leucoblastos o Eritroblastos)
+
+BxMO:
+Sd. Ocupación Medular: Mielofibrosis
+Sd. Leucoeritroblástico
+
+Diapositiva
+Resumen
+Síntomas B:
+Linfoma de Hodgkin y todos los cánceres
+Infecciones (TBC) o AI (LES, Vasculitis, AR)
+
+Insuficiencia Medular:
+LMA, LLA, LLC (no en la LMC)
+Pancitopenia: MF, MM, Aplasia (Citopenias)
+
+Adenopatías:
+LLA, LLC: Inician con adenopatías generalizadas
+Linfomas: Inician con adenopatías localizadas
+
+Esplenomegalia:
+Leucemias (> mieloides), SMP y SMD
+
+Dolor Óseo:
+Mieloma y Leucemia Aguda
+
+Diapositiva
+Urgencias y Emergencias Oncológicas
+
+Diapositiva
+SAF
+Sd. Antifosfolípidos
+Causas:
+Trombofilia adquirida
+Autoinmune (LES)
+Clínica:
+Abortos
+Trombosis (arterial y venosa)
+Laboratorio y Dg:
+VDRL Falso (+)
+TTPA ↑: “Anticoagulante Lúpico”
+Ac Anticardiolipina (+) y Antifosfolípidos (+)
+Tratamiento:
+Anticoagulación
+
+Diapositiva
+Clínica:
+Hemartrosis y hematomas profundos
+Alteración de la hemostasia secundaria (desde la infancia)
+Sólo afecta a hombres (ligada al sexo)
+
+Laboratorio:
+Tiempo de Sangría: Normal
+TP: Normal
+TTPA ↑
+
+Fenotipo:
+A: F VIII
+B: F IX
+
+Tratamiento: Administrar el factor que falta
+ 
+Hemofilia
+
+Diapositiva
+Anemia Ferropénica
+Hemograma:
+Hb ↓
+VCM ↓
+Plaquetas ↑ (trombocitosis reactiva)
+Hipocromía (CHCM ↓), Anisocitosis (≠ tamaño)
+
+Manejo:
+Mujer Joven (antec. Bypass Gástrico) → Tto
+Adulto Mayor → Colonoscopía/EDA (descartar Cáncer)
+Refractaria → Descartar Enfermedad Celíaca
+Tratamiento → Sulfato de Fe+2 200 mg c/8 hr VO, hasta normalizar los niveles de Ferritina Plasmática (control con nuevo perfil de hierro en 3 – 6 m)
+ 
+El sulfato ferroso debe administrarse en ayunas y con cítricos. RAM: Constipación y heces oscuras. El primer signo de respuesta al hierro suele ser un incremento del % de reticulocitos, a los 10 días de tratamiento aprox.
+Se evalúa con ADE/RDW (>/< 15%)
+
+Diapositiva
+Talasemia
+Hemograma:
+VCM ↓ (microcítica) con GR ↑ en N° (p.ej., 6 millones/mm3)
+Ferritina ↑↑ (Niveles tan altos = daño al organismo)
+Isocitosis (= tamaño)
+
+Fenotipos en Niños:
+𝛂 Talasemia: Aparece al nacer
+𝛃 Talasemia: Aparece > 3 meses
+
+Dg: Electroforesis de Proteínas (Hb) al igual que en la anemia por células falciformes (defecto genético)
+Tratamiento:	No dar Fe+2 (si quelantes del Fe+2)
+ Observar vs Trasfundir GR
+ 
+Se nace con Hb fetal (cadenas 𝛼) y a los 3 meses debiese tener Hb de adulto (cadenas 𝛽)
+
+Diapositiva
+Sideroblástica
+Trastorno genético raro
+Asociado a mielodisplasia
+Hemograma:
+Anemia microcítica
+Sideroblastos (~ GR, pero nucleado y con acúmulos de hierro e el citoplasma, en forma de anillo alrededor del núcleo)
+
+Diapositiva
+Diagnóstico Diferencial
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}Anemia
+Frotis de Sangre
+Ferropénica
+Arregenerativa
+Microcítica / Hipocrómica
+Anisocitosis
+Talasemia
+Regenerativa (hemolítica)
+Microcítica / Hipocrómica
+Isocitosis / Dianocitos + Target Cells
+Sideroblástica
+Microcítica
+Sideroblastos
+Talasemia: El déficit de cadenas β lleva a un exceso de cadenas α, llevando a la precipitación de los precursores medulares de los glóbulos rojos. Pueden tener hepatoesplenomegalia y desarrollan hemocromatosis secundaria por acumulación de hierro. Suplementar Ác. Fólico.
+
+Diapositiva
+Diagnóstico Diferencial
+
+Diapositiva
+Anemia por Enfermedad Crónica
+Hemograma:
+VCM (N):
+Puede ser con VCM < 80
+VHS ↑ (inflamación)
+Ferritina ↑ (inflamación)
+TIBC ↓ (inflamación)
+
+Manejo:
+No es un déficit de Hb severa (tranquilidad)
+Buscar enfermedad crónica y tratarla
+ 
+**Suele presentar hiposideremia con ferritina sérica alta
+
+Diapositiva
+Anemias
+Perfil de Fierro:
+Resto del Hemograma
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}
+Ferropenia
+Enf. Crónica
+Ferritina
+↓↓
+↑
+Transferrina (TIBC)
+↑
+↓
+Sat TIBC
+↓↓
+↑↓
+Fe+2
+↓
+↑↓
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}
+Ferropenia
+Enf. Crónica
+Ferritina
+
+Transferrina (TIBC)
+
+Sat TIBC
+
+Fe+2
+
+Dado que las enfermedades crónicas son un proceso inflamatorio, hacen que se eleven las proteínas de fase aguda (p.ej., Ferritina); no obstante, la TIBC también es proteína de fase aguda, pero negativa (disminuye en inflamación)
+
+Ferritina: Representa los depósitos de fierro. En ausencia de inflamación, valores < 30 ng/ml implica ferropenia. Si hay inflamación, valores < 100 ng/ml sugieren ferropenia
+
+Diapositiva
+Anemias
+Otras Líneas Celulares:
+GB ↑↑ (Dg Diferencial de Leucemia)
+GR + GB + Plaquetas ↓↓↓ (Pancitopenia)
+
+Índice Reticulocitario (IR):
+Regenerativa (> 2):
+Hemólisis (autoinmune, toxinas, etc)
+Hemorragias Agudas
+Arregenerativa (< 2):
+Todas las otras
+Hemorragia Crónica (↓Fe+2)
+ 
+Resto del Hemograma
+Los reticulocitos son eritrocitos jóvenes (los primeros en circulación), los cuales se distinguen por la reticulina (restos de DNA) que conservan en su citoplasma
+Sospechar Leucemia si GB > 50.000, en concordancia con GR y plaquetas bajas
+Picadura de araña de rincón
+
+Diapositiva
+Hematología - Oncología
+Curso 1: Medicina Interna
+
+Diapositiva
+Anemias
+Síndrome Anémico:
+Astenia
+Adinamia
+Palidez
+Taquicardia
+Soplos
+
+Causas:
+Ferropénica
+Enfermedad Crónica
+Déficit de vitamina B12
+Hemólisis
+Causa Periférica: Hiperesplenismo (DHC) o Sd. Evans: Trombocitopenia y anemia hemolítica.
+Causa Central: Si hay más de 2 series comprometidas.
+
+Diapositiva
+CID
+Coagulación Intravascular Diseminada
+Clínica:
+Complicación muy grave de otros cuadros graves (sepsis, pancreatitis, preeclampsia, politraumatismo)
+Laboratorio:
+Trombocitosis: Hemorragia (hay consumo plaquetario con ↓ fact. coagulación y ↓ plaquetas)
+Dg:
+Fibrinógeno ↓ (< 100)
+Dímero-D ↑ (DD): Aumentan los productos de degradación del fibrinógeno
+Tratamiento de la causa + heparina (si trombosis) o PFC (si hemorragia)
+
+Diapositiva
+Anemias
+Resto del Hemograma
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}Clasificación por VCM
+Causa
+Macrocítica
+(VCM > 100)
+Déficit de B12 – B9
+OH
+HipoT4
+Hemólisis
+Mielodisplasia (®-Tto)
+Normocítica
+(VCM 80 – 100)
+Enfermedad crónica (AEC)
+Asociada a leucemia
+Microcítica
+(VCM < 80)
+Ferropénica
+Talasemia
+Sideroblástica
+La hemólisis también puede ser normocítica. La AEC también puede ser microcítica.
+
+Diapositiva
+Anemia por Déficit de B12
+Causas:
+Anemia perniciosa (autoinmune)
+Qx gástrica (factor intrínseco)
+Qx íleon distal (el B12-FI se absorbe ahí)
+Vegetarianos
+
+Hemograma (Pancitopenia):
+VCM ↑↑ (> 108)
+GB ↓
+Plaquetas ↓
+Segmentación del Núcleo de Neutrófilos ↑
+
+Bioquímico (no siempre):
+LDH ↑
+Bilirrubina Indirecta ↑
+ 
+
+Ac que atacan las células parietales productoras de FI (factor intrínseco)
+Normalmente la B12 se une al FI para ser absorbida en el íleon distal
+A. Perniciosa: Tiene ® de cáncer gástrico, por lo que debe controlarse con EDA anual
+(GR grandes: hay hemólisis por atrapamiento esplénico y/o microangiopatía trombótica).
+
+Diapositiva
+Anemias
+Diagnóstico → Hemograma:
+Hb < 13 (hombres)
+Hb < 12 (mujeres)
+Hb < 11 (embarazo: < 10,5 en 2T)
+< p10 niños:
+RN: Hb < 15
+3 – 6 m: Hb < 9
+1 año: Hb < 12
+
+Resto del Hemograma:
+VCM
+Otras líneas celulares
+Índice Reticulocitario (IR)
+Perfil de hierro
+ 
+La “anemia fisiológica” ocurre entre los 3 y 6 meses de edad (se espera que la Hb baje hasta 9 g/dl), por el recambio de Hb fetal a Hb adulta. Después de los 6 meses, lo más frecuente, en cambio, es la anemia ferropénica y amerita tratamiento oral.
+
+Diapositiva
+Hemólisis
+Hemograma:
+Reticulocitos ↑ (aumentan el VCM)
+VCM ↑
+LDH ↑ (por rotura de los GR)
+Bilirrubina Indirecta ↑
+Haptoglobina ↓
+Esquistocitos
+Fragmentocitos (AHMA: PTT, SHU, HELP)
+
+AHAI:
+Coombs Directo (+)
+Asociada a alguna enfermedad autoinmune (LES) o a un cáncer hematológico (Leucemia)
+ 
+AHMA: Anemia hemolítica microangiopática
+
+Diapositiva
+Alteraciones de la Hemostasia
+Secundaria (Trastorno Coagulación):
+Clínica:
+Hematomas
+Hemartrosis
+Laboratorio:
+TTPA (TTPK) ↑:
+Hemofilia
+Heparina
+TP ↑:
+DHC
+TACO
+ 
+CID: Alarga todos los tiempos
+
+Diapositiva
+PTI
+Clínica:
+Alteración de la Hemostasia Primaria
+Sin fiebre
+Sin adenopatías
+Sin esplenomegalia
+Antecedentes:
+Niños: Infección viral
+Adultos: Autoinmune (LES, AR, Sjögren)
+Dg:
+Trombocitopenia aislada (GR N / GB N)
+Ante duda → BxMO (N o ↑ megacariocitos)
+ 
+Púrpura Trombocitopénico Inmune
+
+Si tiene alguno de esto, sospechar leucemia
+El PTI de los niños suele ser un cuadro autolimitado, que rara vez se complica. Por ello, el tratamiento general es conservador y basta con observar la evolución.
+
+Diapositiva
+PTI
+Tratamiento:
+PTI Agudo (niños):
+Reposo (evitar traumas)
+Si < 20.000 plaquetas: Corticoides
+PTI Crónico (adultos):
+Vacuna para Bacterias Encapsuladas (neumo/meningococo y haemophilus)
+Prednisona (uso crónico)
+Si falla: Esplenectomía
+Tratamiento de Rescate (Ambos):
+Hemorragia Grave: IgG IV (altas dosis)
+Tx Plaquetas: Último recurso/no sirve
+ 
+Púrpura Trombocitopénico Inmune
+Los corticoides están indicados si las plaquetas están bajo 20.000 o si los padres lo exigen
+
+Diapositiva
+PTT
+Clínica (semejante al SHU):
+Compromete SNC y SNP:
+Compromiso de conciencia
+Convulsión y parestesias migratorias
+Fiebre
+AKI grave
+Anemia Hemolítica Microangiopática (AHMA)
+Trombocitopenia (altera la hemostasia primaria)
+Laboratorio:
+ANA (+): ¿LES?
+ANCA (+): ¿Vasculitis?
+Embarazo: ¿HELP? (< 20 sem: PTT)
+Tratamiento: Plasmaféresis de Urgencia
+ 
+Púrpura Trombocitopénico Trombótico
+ADAMS-13 (+)
+
+Diapositiva
+EvW
+Enfermedad von Willebrand
+Clínica:
+Alteración de la hemostasia primaria
+Afecta a hombres y mujeres
+Laboratorio:
+Hemograma: Normal
+Tiempo de Sangría ↑
+Coagulación:
+TP: Normal
+TTPA: N o ↑ (si ↓FVIII en casos severos)
+Dg → Pruebas de Agregación Plaquetaria:
+Enf. Glanzmann (GpIIbIIIa)
+Enf. Bernard Soulier (GpIb)
+ 
+Puede confundirse con hemofilia
+
+Similar a EvW
+Hemofilia + EvW = EvW
+
+Diapositiva
+Alteraciones de la Hemostasia
+Primaria (Trastorno Plaquetario o del FvW):
+Clínica:
+Púrpura (tipo Petequias)
+Hemorragia de mucosas
+Epistaxis / Alveolorragia (Dental) / Gingivorragia / Hipermenorrea
+Laboratorio:
+Tiempo de Sangría ↑
+Hemograma (Causas):
+Normal: Disfunción plaquetaria (AINES, EvW)
+Trombocitopenia: PTI, PTT, LMA, HCTZ*, Heparina*
+
+Diapositiva
+Anemia por Déficit de B12
+Dg:
+Niveles de B12 y Folatos
+Diferencial:
+Ácido Metilmalónico (se eleva sólo en el déficit de B12 y es normal en el déficit de Folato)
+Homocisteína (Se eleva en ambos déficit)
+
+Tratamiento:
+Vitamina B12 IM
+Profilaxis VO en vegetarianos
+Neurobionta: B1 (Tiamina), B6 (Piridoxina) y B12 (Cianocobalamina)
+
+Ác. Fólico: 5 – 10 mg VO/día x 4 semanas. Si no responde, Ác. Folínico: 3 – 15 mg EV/día.
+La triada clásica del Sd. Megaloblástico relacionado a déficit de Vit. B12 incluye anemia, atrofia epitelial y neutropenia
+
+Diapositiva
+Hemostasia
+Plaquetas:
+Cantidad y función apropiada
+Alteración de la hemostasia primaria
+
+Factores Procoagulantes:
+Vía Intrínseca (TTPA): FVIII, FIX, FXI, FXII
+Vía Extrínseca (TP): FVII, Ft (Tisular)(7-Ft) 
+Vía Común: FI, FII, FV, FX (10.125)
+Alteración de la hemostasia secundaria
+
+Factores Anticoagulantes:
+Proteína C, Proteína S, Antitrombina (AT-III)
+Su déficit provoca trombofilia (trombosis)
+La resistencia a la proteína C o factor V de Leiden es la trombofilia congénita más frecuente (las adquiridas son más frecuentes aun).
+
+Diapositiva
+Hemólisis
+↓ B12
+ 
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}↑ VCM
+↑ Bili Ind
+↑ LDH
+{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}
+
+↑ Reticulocitos
+Esquistocitos
+ 
+↓ Reticulocitos
+Pancitopenia
+Segmentación nuclear de neutrófilos ↑
+ 
+La pancitopenia + macrocitosis en un individuo sano sugiere anemia aplásica
+
+En la AHAI, el manejo inicial es con glucocorticoides (Prednisona)
+
+Diapositiva
+Criterios de Trasfusión
+Anemia severa y muy sintomática:
+Hb > 10: Muy raro que se Tx
+Hb 7 – 10: Tx según síntomas y comorbilidad
+Hb < 7: Tx muy frecuente (pero depende de si está sintomático)
+
+De Regla:
+Siempre Tx solo 1 unidad de GR y evaluar
+El uso restrictivo de Tx de GR es el estándar de atención
+ 
+El verdadero criterio para trasfundir es la severidad de los síntomas
+
+Diapositiva
+Hemostasia
+INR: Forma estandarizada de mostrar el tiempo de protrombina (TP). La dosis de coumarínicos se ajusta según el INR, buscándose que esté entre 2 y 3 
+
+Tiempo de Sangría: Se alarga en las alteraciones de hemostasia primaria
+
+TTPA: Se usa para ajustar la dosis de heparina no fraccionada (HNF), en cambio la de bajo peso molecular no requiere control
+
+Diapositiva
+Alteraciones de la HemostasiaPúrpura
+
+Diapositiva
+Resumen
+Anemia Perniciosa: Enfermedad autoinmune, con anticuerpos en contra de las células parietales gástricas, que producen el ácido clorhídrico, pero también el factor intrínseco, necesario para la absorción de la vitamina B12 (anemia perniciosa; causa más frecuente de déficit de B12)
+Anemia hemolítica: VCM elevado, porque los reticulocitos son más grandes que los GR promedio
+Anemia por enfermedades crónicas: VCM normal (normocítica)
+Anemia ferropénica: Microcítica (VCM < 80) y por tener anisocitosis (células de distinto tamaño)
+Talasemia: Microcítica, isocitosis (todos los glóbulos rojos son del mismo tamaño)
+
+Hoja
+61
+
+Hoja
+2-3mg/kg de fierro elemental al día.
+8
+
+Hoja
+78
+
+Hoja
+La Hb se multiplica x 3 para dar el hematocrito
+3
+
+Hoja
+2
+
+Hoja
+Quelantes del Hierro: Desferroxamina, Deferiprona y Deferasirox.
+9
+
+Hoja
+Quelantes del Hierro: Desferroxamina, Deferiprona y Deferasirox.
+11
+
+Hoja
+13
+
+Hoja
+23
+
+Hoja
+Ic 1,7 / gc 3,5 / rvs 2500 / pcp 4
+57
+
+Hoja
+Prurito acuagénito (al mojarse con agua caliente). Criterios Mayores (WHO 2016): Hb > 16,5 g/dl (hombres) y > 16 g/dl (mujeres), JACK-2 (+) y MO con proliferación trilinaje de megacariocitos.
+58
+
+Hoja
+4
