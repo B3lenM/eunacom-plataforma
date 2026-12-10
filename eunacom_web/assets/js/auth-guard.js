@@ -85,13 +85,17 @@ function pantallaConfig() {
 }
 
 
-// ── 1 · carga dinámica del SDK · el MODO DEMO está desactivado (fail-closed) ──
-// window.AUTH_MODO_DEMO = false  ⇒  NUNCA se simula el acceso con localStorage:
-// si faltan o son inválidas las credenciales, la puerta queda cerrada.
-const DEMO_PERMITIDO = (window.AUTH_MODO_DEMO === true);
+// ── 1 · carga dinámica del SDK · el MODO DEMO está desactivado en producción ──
+// El modo demo (localStorage) SOLO puede activarse si:
+//   a) window.AUTH_MODO_DEMO === true  (interruptor para probar en tu equipo), y
+//   b) la página se abre desde local (localhost / 127.0.0.1 / file://).
+// En cualquier hosting (Netlify, dominio propio) la condición (b) nunca se cumple:
+// la puerta usa SIEMPRE Firebase; si faltan credenciales, queda cerrada (fail-closed).
+const DEMO_PERMITIDO = (window.AUTH_MODO_DEMO === true) &&
+  (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname));
 async function cargarSDK() {
+  if (DEMO_PERMITIDO) { modo = 'demo'; BK.init('demo'); return 'demo'; }
   if (!P.configLista(CFG)) {
-    if (DEMO_PERMITIDO) { modo = 'demo'; BK.init('demo'); return 'demo'; }
     cerrarContenido('credenciales de Firebase ausentes o inválidas (modo demo desactivado)');
     pantallaConfig();
     return null;

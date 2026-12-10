@@ -17,10 +17,14 @@ function openPdf(mi, ci, idx) {
 function pdfFallback(url, title, key) {
   // respaldo tipo PDFObject: el PDF siempre se ve aunque falle PDF.js (p. ej. file://)
   var h = '<div class="row" style="margin-bottom:10px"><button class="btn soft" data-nav="libros">&larr; Biblioteca</button>' +
-    '<b style="font-size:14px;margin-left:6px">' + esc(title) + '</b></div>' +
+    '<b style="font-size:14px;margin-left:6px">' + esc(title) + '</b>' +
+    '<span class="pbtn-spacer" style="flex:1"></span>' +
+    '<a class="btn mini" href="' + url + '" target="_blank" rel="noopener">' + ico('external-link', 13) + ' Abrir PDF en nueva pestaña</a>' +
+    '<a class="btn mini soft" href="' + url + '" download>' + ico('download', 13) + ' Descargar</a></div>' +
     '<div class="card" style="padding:0;overflow:hidden"><iframe src="' + url + '" style="width:100%;height:78vh;border:0" title="' + esc(title) + '"></iframe></div>' +
-    '<div class="sub" style="margin-top:8px">Visor simple (respaldo). Usa "Descargar" si tu navegador bloquea la vista integrada.</div>';
+    '<div class="sub" style="margin-top:8px">Visor simple (respaldo). Si tu navegador bloquea la vista integrada, usa «Abrir PDF en nueva pestaña» o «Descargar».</div>';
   $('#content').innerHTML = '<div class="wrap" style="max-width:1000px">' + h + '</div>';
+  if (typeof refreshIcons === 'function') refreshIcons();
 }
 function renderPdfViewer() {
   var s = PDF_STATE;

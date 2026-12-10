@@ -142,3 +142,11 @@ coverage/
 *.tsbuildinfo
 *.tgz
 *.tar.gz
+
+
+# ── PDFs del libro publicados con la web (excepción razonada) ────────────────
+# El resto de los *.pdf sigue ignorado (aportes de Telegram, libros sueltos), pero el
+# manual por tema que usa la pestaña «Libro (PDF)» y la Biblioteca SÍ debe viajar con
+# eunacom_web/ para que Netlify lo sirva (son ~550 archivos de ~0,3 MB).
+!eunacom_web/assets/libro/
+!eunacom_web/assets/libro/**

@@ -10,7 +10,12 @@ function openPdfDirect(capDir, file, titulo) {
     }).catch(function () {
       PDF_STATE = { doc: null, numPages: 0, page: 1, scale: 1.2, fit: true, key: 'libro:' + capDir + '/' + file, url: url, title: titulo || 'PDF', searchMsg: '', lastQ: '' };
       $('#content').innerHTML = '<div class="wrap"><div class="row" style="margin-bottom:10px"><button class="btn soft" data-nav="libros">&larr; Biblioteca</button></div>' +
-        '<div class="empty">No se pudo abrir este documento dentro de la plataforma.</div></div>';
+        '<div class="card pract-empty" style="gap:6px"><div>' + ico('file-warning', 22) + '</div>' +
+        '<b>No se pudo abrir este documento dentro de la plataforma</b>' +
+        '<p class="sub" style="margin:4px 0 0">Puedes abrirlo en una pestaña nueva o descargarlo.</p>' +
+        '<div class="row" style="gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap">' +
+        '<a class="btn mini" href="' + url + '" target="_blank" rel="noopener">' + ico('external-link', 13) + ' Abrir PDF en nueva pestaña</a>' +
+        '<a class="btn mini soft" href="' + url + '" download>' + ico('download', 13) + ' Descargar</a></div></div></div>';
       refreshIcons();
     });
   });
@@ -75,6 +80,16 @@ function embedPdfInTema(sec, cap, t, key, p) {
       on('#pq', 'keydown', function (e) { if (e.key === 'Enter') pdfSearch(q('#pq').value); });
       renderPdfPage(PDF_STATE.page);
       refreshIcons();
-    }).catch(function (e) { console.error(e); wrapEl.innerHTML = '<div class="empty">No se pudo abrir el PDF.</div>'; });
+    }).catch(function (e) {
+      // Respaldo visible: si la previsualización falla, siempre se puede abrir/descargar el PDF
+      console.error(e);
+      wrapEl.innerHTML = '<div class="card pract-empty" style="gap:6px"><div>' + ico('file-warning', 22) + '</div>' +
+        '<b>No se pudo previsualizar el PDF aquí dentro</b>' +
+        '<p class="sub" style="margin:4px 0 0">Ábrelo en una pestaña nueva o descárgalo para estudiarlo sin conexión.</p>' +
+        '<div class="row" style="gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap">' +
+        '<a class="btn mini" href="' + url + '" target="_blank" rel="noopener">' + ico('external-link', 13) + ' Abrir PDF en nueva pestaña</a>' +
+        '<a class="btn mini soft" href="' + url + '" download>' + ico('download', 13) + ' Descargar</a></div></div>';
+      if (typeof refreshIcons === 'function') refreshIcons();
+    });
   });
 }

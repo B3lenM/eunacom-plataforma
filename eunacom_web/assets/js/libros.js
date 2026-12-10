@@ -4,7 +4,12 @@ function loadLibros() {
   return loadData('libros').then(function (d) { if (d) DATA.libros = d; return d; });
 }
 if (window.pdfjsLib) window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+// Raíces candidatas, EN ORDEN. La primera es la que se publica:
+// los PDFs viven DENTRO de la carpeta publicada (eunacom_web/assets/libro/…), así funcionan
+// tanto en Netlify como en local y en cualquier hosting estático. Las demás quedan como
+// respaldo para entornos antiguos donde el libro estaba fuera de eunacom_web/.
 var LIBRO_ROOTS = [
+  'assets/libro/libro_eunacom_v3/',
   '../eunacom-app-v2/book/libro_eunacom_v3/',
   'eunacom-app-v2/book/libro_eunacom_v3/',
   '../libro_eunacom_v3/',
@@ -12,6 +17,7 @@ var LIBRO_ROOTS = [
   '../../book/libro_eunacom_v3/',
   '/libro_eunacom_v3/'
 ];
+var LIBRO_CACHE_KEY = 'eunacom_libro_root_v2';   // v2: invalida una raíz vieja cacheada (p. ej. la ruta local)
 var _libroRoot = null;
 function detectLibroRoot() {
   if (_libroRoot) return Promise.resolve(_libroRoot);
@@ -25,21 +31,37 @@ function libroUrl(capDir, file) {
   if (window._libroRootResolved) return window._libroRootResolved + rel;
   return null;
 }
-// detecta la raíz correcta probando fetch de un PDF conocido
+// detecta la raíz correcta probando fetch de PDFs conocidos (varias muestras → robusto a renombres)
 function resolveLibroRoot() {
   if (window._libroRootResolved) return Promise.resolve(window._libroRootResolved);
   try {
-    var guardada = localStorage.getItem('eunacom_libro_root');
+    var guardada = localStorage.getItem(LIBRO_CACHE_KEY);
     if (guardada && LIBRO_ROOTS.indexOf(guardada) >= 0) { window._libroRootResolved = guardada; return Promise.resolve(guardada); }
-  } catch (e) {}
+  } catch (e) { }
+  var muestras = [
+    'Modulo_1_Medicina_Interna/Capitulo_01_Cardiologia/Tema_1.1_Manejo_de_Urgencias_en_Arritmias.pdf',
+    'Modulo_1_Medicina_Interna/Capitulo_02_Diabetes/Tema_2.1_Tipos_de_Diabetes.pdf'
+  ];
   var probe = function (root) {
-    return fetch(root + 'Modulo_1_Medicina_Interna/Capitulo_01_Cardiologia/Tema_1.1_Manejo_de_Urgencias_en_Arritmias.pdf', { method: 'HEAD' })
-      .then(function (r) { return r.ok ? root : null; }).catch(function () { return null; });
+    // basta con que UNA muestra responda 200: la raíz sirve
+    return Promise.all(muestras.map(function (m) {
+      return fetch(root + m, { method: 'HEAD' }).then(function (r) { return r.ok; }).catch(function () { return false; });
+    })).then(function (res) { return res.some(function (x) { return x; }) ? root : null; });
   };
   var intentar = function (i) {
-    if (i >= LIBRO_ROOTS.length) { window._libroRootResolved = LIBRO_ROOTS[0]; return Promise.resolve(LIBRO_ROOTS[0]); }
+    if (i >= LIBRO_ROOTS.length) {
+      // ninguna raíz respondió: se devuelve la de publicación para poder ofrecer «abrir en nueva pestaña»
+      window._libroRootResolved = LIBRO_ROOTS[0];
+      window._libroRootFallo = true;
+      return Promise.resolve(LIBRO_ROOTS[0]);
+    }
     return probe(LIBRO_ROOTS[i]).then(function (ok) {
-      if (ok) { window._libroRootResolved = ok; try { localStorage.setItem('eunacom_libro_root', ok); } catch (e) {} return ok; }
+      if (ok) {
+        window._libroRootResolved = ok;
+        window._libroRootFallo = false;
+        try { localStorage.setItem(LIBRO_CACHE_KEY, ok); } catch (e) { }
+        return ok;
+      }
       return intentar(i + 1);
     });
   };
