@@ -3,7 +3,8 @@
 //   · El contenido NO se inicializa ni se muestra hasta validar la sesión
 //   · Login con CORREO + CÓDIGO (los códigos los asigna la administradora)
 //   · Sesión única en tiempo real + bloqueo automático por uso compartido
-//   · El SDK de Firebase se carga DINÁMICAMENTE (si no hay credenciales → modo demo)
+//   · El SDK de Firebase se carga DINÁMICAMENTE y el MODO DEMO está desactivado
+//     (window.AUTH_MODO_DEMO = false): sin credenciales válidas la puerta queda cerrada
 // Requiere antes: firebase-config.js, email-config.js, auth-policy.js, auth-backend.js
 // ══════════════════════════════════════════════════════════════
 const P = window.AuthPolicy;
@@ -84,9 +85,17 @@ function pantallaConfig() {
 }
 
 
-// ── 1 · carga dinámica del SDK (o modo demo) ──
+// ── 1 · carga dinámica del SDK · el MODO DEMO está desactivado (fail-closed) ──
+// window.AUTH_MODO_DEMO = false  ⇒  NUNCA se simula el acceso con localStorage:
+// si faltan o son inválidas las credenciales, la puerta queda cerrada.
+const DEMO_PERMITIDO = (window.AUTH_MODO_DEMO === true);
 async function cargarSDK() {
-  if (!P.configLista(CFG)) { modo = 'demo'; BK.init('demo'); return 'demo'; }
+  if (!P.configLista(CFG)) {
+    if (DEMO_PERMITIDO) { modo = 'demo'; BK.init('demo'); return 'demo'; }
+    cerrarContenido('credenciales de Firebase ausentes o inválidas (modo demo desactivado)');
+    pantallaConfig();
+    return null;
+  }
   const v = window.FIREBASE_SDK || '11.0.2';
   const base = 'https://www.gstatic.com/firebasejs/' + v + '/';
   try {
@@ -380,8 +389,15 @@ function enlazarUI() {
 async function iniciarPuerta() {
   device = P.asegurarDeviceId(window.localStorage);
   const m = await cargarSDK();
-  if (m === null) { window.__authCargado = true; return; }   // SDK caído: cerrado y con aviso
+  if (m === null) { window.__authCargado = true; return; }   // SDK caído o sin credenciales: cerrado y con aviso
   modo = m;
+  // blindaje: el modo demo no puede activarse si está desactivado en la configuración
+  if (modo === 'demo' && !DEMO_PERMITIDO) {
+    cerrarContenido('modo demo desactivado');
+    pantallaConfig();
+    window.__authCargado = true;
+    return;
+  }
   enlazarUI();
   const aviso = document.getElementById('agDemo'); if (aviso) aviso.hidden = (modo !== 'demo');
   if (modo === 'demo') {

@@ -1,32 +1,38 @@
 /* ══════════════════════════════════════════════════════════════
-   firebase-config.js · Pega aquí TUS credenciales de Firebase
+   firebase-config.js · Credenciales REALES del proyecto EUNACOM
    ------------------------------------------------------------------
-   Cómo obtenerlas (2 minutos):
-     1. https://console.firebase.google.com  →  crea/elegí tu proyecto
-     2. ⚙️ Configuración del proyecto → pestaña «General»
-     3. «Tus apps» → app Web (</>) → copia el objeto firebaseConfig
-     4. Reemplaza los valores de abajo (deja las comillas y las comas)
+   Proyecto Firebase: eunacom-plataforma
+   Antes de publicar, en la consola de Firebase deja habilitado:
+     · Authentication → Sign-in method → Correo electrónico/contraseña  +  Anónimo
+     · Firestore Database → Crear base de datos → publicar firestore.rules
+     · Authentication → Users → crear la cuenta de la administradora (ADMIN_EMAIL)
+   Las credenciales de una app Web NO son un secreto (van en el navegador): la
+   seguridad real la dan las reglas de Firestore + la verificación de la sesión.
    ══════════════════════════════════════════════════════════════ */
 window.FIREBASE_CONFIG = {
-  apiKey: 'PEGA_TU_API_KEY',
-  authDomain: 'PEGA_TU_PROYECTO.firebaseapp.com',
-  projectId: 'PEGA_TU_PROJECT_ID',
-  storageBucket: 'PEGA_TU_PROYECTO.appspot.com',
-  messagingSenderId: 'PEGA_TU_SENDER_ID',
-  appId: 'PEGA_TU_APP_ID',
+  apiKey: 'AIzaSyB5_c4NaT49QWRpPLq5xsCJUzPEAoc9WVc',
+  authDomain: 'eunacom-plataforma.firebaseapp.com',
+  projectId: 'eunacom-plataforma',
+  storageBucket: 'eunacom-plataforma.firebasestorage.app',
+  messagingSenderId: '1077423951373',
+  appId: '1:1077423951373:web:88c7fcc7029f943b778f44',
+  measurementId: 'G-JNXBY4V352',
 };
 
 /* Versión del SDK modular por CDN (10 o 11) */
 window.FIREBASE_SDK = '11.0.2';
 
-/* Correo de la administradora: solo esta cuenta verá el panel de accesos.
-   Debe ser la misma dirección con la que entrarás en Firebase Auth (Authentication → Users). */
+/* Correo de la administradora: solo esta cuenta ve el panel de accesos.
+   Debe ser EXACTAMENTE la misma dirección con la que entrarás en Firebase Auth
+   (Authentication → Users) y la que está en firestore.rules → esAdmin().
+   Si la cambias: cámbiala también en firestore.rules (línea del correo). */
 window.ADMIN_EMAIL = 'cloesalas713@gmail.com';
 
 /* Contraseña de la administradora SOLO para el modo demo (sin Firebase).
-   NUNCA se guarda la contraseña: se guarda su SHA-256 con el pepper de abajo.
-   Para cambiarla:  node tools/hash_admin.cjs "NuevaClave"  y pega aquí el hash.
-   Con Firebase configurado, la contraseña la verifica Firebase Auth (aquí no se usa). */
+   ⚠ EL MODO DEMO ESTÁ DESACTIVADO: este hash ya NO se usa al iniciar sesión
+   (la contraseña la verifica Firebase Auth). Se conserva únicamente como
+   referencia histórica; puedes borrar las dos líneas cuando quieras.
+   Para cambiarla:  node tools/hash_admin.cjs "NuevaClave"  y pega aquí el hash. */
 window.ADMIN_PASS_HASH = 'f392c9ba0b0a36b074cb0b31b11ed029e3b8db4066a1bc7596329fa81f9da998';
 
 /* Política anti-compartición de cuentas */
@@ -42,9 +48,12 @@ window.AUTH_POLICY = {
   pepper: 'eunacom-cambiame-esto',                // ⚠ cámbialo por un texto secreto tuyo y no lo compartas
 };
 
-/* MODO DEMO (solo para probar la interfaz sin Firebase).
-   Se activa únicamente si las credenciales siguen siendo placeholders. */
-window.AUTH_MODO_DEMO = true;
+/* MODO DEMO · DESACTIVADO (fail-closed).
+   false = la puerta NUNCA usa localStorage para simular las credenciales:
+   si falta o es inválida la configuración de Firebase, el contenido queda
+   cerrado y se muestra el aviso de configuración (no se entra en demo).
+   Ponlo en true SOLO si vas a probar la interfaz sin Firebase en tu equipo. */
+window.AUTH_MODO_DEMO = false;
 
 /* ----------------------------------------------------------------
    ¿Cómo debe verse el documento de cada usuario en Firestore?
