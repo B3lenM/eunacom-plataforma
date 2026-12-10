@@ -142,3 +142,6 @@ coverage/
 *.tsbuildinfo
 *.tgz
 *.tar.gz
+
+# Local Netlify folder
+.netlify

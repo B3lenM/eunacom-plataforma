@@ -1,0 +1,6 @@
+# The deployed site is the static study platform in eunacom_web/.
+# It is plain HTML/CSS/JS with pre-generated JSON data, so there is no build step:
+# Netlify publishes the folder as-is.
+[build]
+  publish = "eunacom_web"
+  command = "echo 'Static site: no build step, publishing eunacom_web'"
