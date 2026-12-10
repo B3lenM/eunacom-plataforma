@@ -49,7 +49,7 @@ function tgFormato(r) {
     if (/\.(png|jpe?g|webp|gif|avif|bmp|heic)$/.test(nom)) return 'imagen';
     if (/\.(mp3|ogg|oga|m4a|wav|opus)$/.test(nom)) return 'audio';
     if (r.tipo === 'video' || /\.(mp4|mov|mkv|webm)$/.test(nom)) return 'video';
-    if (/\.(txt|zip)$/.test(nom) || r.textoLocal) return 'texto';
+    if (/\.txt$/.test(nom) || r.textoLocal) return 'texto';
     return 'pdf';
   }
   // 2) sin copia local: se deduce por el contenido
@@ -188,7 +188,23 @@ function tgCuerpo(r) {
   if (f === 'texto') return tgCuerpoTexto(r);
   if (f === 'audio') return tgCuerpoAudio(r);
   if (f === 'video') return tgCuerpoVideo(r);
+  // comprimidos y office: no se intentan previsualizar (serían MB de binario); se descargan
+  if (r.rutaLocal && !/\.pdf$/i.test(r.rutaLocal)) return tgCuerpoDescarga(r);
   return tgCuerpoPdf(r);   // 'pdf' y 'web' (documento nativo del canal)
+}
+// ── archivo que no es PDF (zip, pptx, docx…): tarjeta de descarga directa ──
+function tgCuerpoDescarga(r) {
+  var url = r.rutaLocal || '';
+  var tme = tgUrlTelegram(r);
+  return '<div class="card pract-empty" style="gap:6px"><div>' + ico(tgIconoFmt(r) || 'file-down', 22) + '</div>' +
+    '<b>' + esc(r.titulo || r.nombreArchivo || 'Archivo adjunto') + '</b>' +
+    '<p class="sub" style="margin:4px 0 0">' + (r.peso ? esc(r.peso) + ' · ' : '') +
+    'Este formato no se previsualiza dentro de la plataforma: descárgalo y ábrelo en tu equipo.</p>' +
+    '<div class="row" style="gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap">' +
+    (url ? '<a class="btn mini" href="' + esc(url) + '" download>' + ico('download', 13) + ' Descargar</a>' +
+      '<a class="btn mini soft" href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('external-link', 13) + ' Abrir en nueva pestaña</a>' : '') +
+    (tme ? '<a class="btn mini ghost" href="' + esc(tme) + '" target="_blank" rel="noopener">' + ico('send', 13) + ' Ver el mensaje en Telegram</a>' : '') +
+    '</div></div>';
 }
 function tgCuerpoVideo(r) {
   var media = r.rutaLocal
@@ -500,6 +516,30 @@ function tgCargarTextosExtraidos() {
   });
 }
 // documento PDF: se pinta con el visor de la plataforma (pdf.js) dentro del propio aporte
+// Enlace al mensaje original de Telegram (para abrirlo en la app si algo falla).
+function tgUrlTelegram(r) {
+  return (r && r.postId) ? 'https://t.me/c/' + String(r.postId) : '';
+}
+// Enlace al proxy de Netlify (solo si el registro trae el file_id de la Bot API).
+function tgUrlProxy(r) {
+  if (!r || !r.fileId) return '';
+  return '/.netlify/functions/telegram-pdf?file_id=' + encodeURIComponent(r.fileId) +
+    '&name=' + encodeURIComponent(r.nombreArchivo || 'documento.pdf');
+}
+// Tarjeta de respaldo cuando el documento no se puede previsualizar aquí dentro.
+function tgTarjetaFallo(r, motivo) {
+  var url = (r && r.rutaLocal) || '';
+  var tme = tgUrlTelegram(r), prox = tgUrlProxy(r);
+  return '<div class="card pract-empty" style="gap:6px"><div>' + ico('file-warning', 22) + '</div>' +
+    '<b>No se pudo abrir el documento aquí dentro</b>' +
+    (motivo ? '<p class="sub" style="margin:4px 0 0">' + esc(motivo) + '</p>' : '') +
+    '<div class="row" style="gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap">' +
+    (url ? '<a class="btn mini" href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('external-link', 13) + ' Abrir PDF en nueva pestaña</a>' +
+      '<a class="btn mini soft" href="' + esc(url) + '" download>' + ico('download', 13) + ' Descargar</a>' : '') +
+    (prox ? '<a class="btn mini soft" href="' + esc(prox) + '" target="_blank" rel="noopener">' + ico('cloud', 13) + ' Abrir con el proxy de Telegram</a>' : '') +
+    (tme ? '<a class="btn mini ghost" href="' + esc(tme) + '" target="_blank" rel="noopener">' + ico('send', 13) + ' Ver el mensaje en Telegram</a>' : '') +
+    '</div></div>';
+}
 function tgCargarPdfInline(r) {
   var wrap = document.querySelector('[data-tgpdf-wrap]');
   if (!wrap || !r.rutaLocal) return;
@@ -508,33 +548,55 @@ function tgCargarPdfInline(r) {
     return;
   }
   var msg = wrap.querySelector('[data-tgpdf-msg]');
-  pdfjsLib.getDocument({ url: r.rutaLocal }).promise.then(function (doc) {
-    PDF_STATE = { doc: doc, numPages: doc.numPages, page: 1, scale: 1.2, fit: true,
-      key: 'aporte:' + r.id, url: r.rutaLocal, title: r.titulo || r.nombreArchivo, wrapEl: wrap };
-    var tot = document.querySelector('[data-tgpdf-total]');
-    if (tot) tot.textContent = doc.numPages;
-    var pintar = function (n) {
-      PDF_STATE.page = Math.min(Math.max(1, n), PDF_STATE.numPages);
-      var pg = document.querySelector('[data-tgpdf-page]');
-      if (pg) pg.textContent = PDF_STATE.page;
-      var zv = document.querySelector('[data-tgpdf-zoom]');
-      if (zv) zv.textContent = Math.round(PDF_STATE.scale * 100) + '%';
-      renderPdfPage(PDF_STATE.page);
-    };
-    document.querySelectorAll('[data-tgpdf]').forEach(function (b) {
-      b.onclick = function () {
-        var a = b.getAttribute('data-tgpdf');
-        if (a === '-') { PDF_STATE.fit = false; PDF_STATE.scale = Math.max(0.5, PDF_STATE.scale - 0.2); pintar(PDF_STATE.page); }
-        else if (a === '+') { PDF_STATE.fit = false; PDF_STATE.scale = Math.min(3, PDF_STATE.scale + 0.2); pintar(PDF_STATE.page); }
-        else if (a === 'fit') { PDF_STATE.fit = true; pintar(PDF_STATE.page); }
-        else if (a === 'prev') pintar(PDF_STATE.page - 1);
-        else if (a === 'next') pintar(PDF_STATE.page + 1);
+  var url = r.rutaLocal;
+  var mostrarFallo = function (motivo) {
+    wrap.innerHTML = tgTarjetaFallo(r, motivo);
+    if (typeof refreshIcons === 'function') refreshIcons();
+  };
+  var pintarVisor = function () {
+    return pdfjsLib.getDocument({ url: url }).promise.then(function (doc) {
+      PDF_STATE = { doc: doc, numPages: doc.numPages, page: 1, scale: 1.2, fit: true,
+        key: 'aporte:' + r.id, url: url, title: r.titulo || r.nombreArchivo, wrapEl: wrap };
+      var tot = document.querySelector('[data-tgpdf-total]');
+      if (tot) tot.textContent = doc.numPages;
+      var pintar = function (n) {
+        PDF_STATE.page = Math.min(Math.max(1, n), PDF_STATE.numPages);
+        var pg = document.querySelector('[data-tgpdf-page]');
+        if (pg) pg.textContent = PDF_STATE.page;
+        var zv = document.querySelector('[data-tgpdf-zoom]');
+        if (zv) zv.textContent = Math.round(PDF_STATE.scale * 100) + '%';
+        renderPdfPage(PDF_STATE.page);
       };
+      document.querySelectorAll('[data-tgpdf]').forEach(function (b) {
+        b.onclick = function () {
+          var a = b.getAttribute('data-tgpdf');
+          if (a === '-') { PDF_STATE.fit = false; PDF_STATE.scale = Math.max(0.5, PDF_STATE.scale - 0.2); pintar(PDF_STATE.page); }
+          else if (a === '+') { PDF_STATE.fit = false; PDF_STATE.scale = Math.min(3, PDF_STATE.scale + 0.2); pintar(PDF_STATE.page); }
+          else if (a === 'fit') { PDF_STATE.fit = true; pintar(PDF_STATE.page); }
+          else if (a === 'prev') pintar(PDF_STATE.page - 1);
+          else if (a === 'next') pintar(PDF_STATE.page + 1);
+        };
+      });
+      pintar(1);
+      if (msg) msg.style.display = 'none';
+    }).catch(function (err) {
+      console.error('[telegram-pdf] pdf.js no pudo procesar «' + url + '»:', (err && err.name) + ' · ' + ((err && err.message) || err));
+      mostrarFallo('El documento no se pudo procesar (puede estar dañado o protegido).');
     });
-    pintar(1);
-    if (msg) msg.style.display = 'none';
-  }).catch(function () {
-    wrap.innerHTML = '<div class="empty">No se pudo abrir el documento dentro de la plataforma.</div>';
+  };
+  // comprobación previa: si el archivo no está en el deploy queda registrado con su código HTTP exacto
+  fetch(url, { method: 'HEAD' }).then(function (res) {
+    if (!res.ok && res.status !== 405) {
+      console.error('[telegram-pdf] HTTP ' + res.status + ' al pedir «' + url + '» (' +
+        (res.headers.get('content-type') || 'sin content-type') + '). En Netlify esto significa que el archivo ' +
+        'no se publicó (revisa .gitignore/deploy) o que la ruta no existe.');
+      mostrarFallo('El archivo no está disponible en el servidor (HTTP ' + res.status + ').');
+      return null;
+    }
+    return pintarVisor();
+  }).catch(function (err) {
+    console.error('[telegram-pdf] error de red al pedir «' + url + '»:', (err && err.message) || err);
+    mostrarFallo('No se pudo contactar al servidor para traer el documento.');
   });
 }
 // texto plano: no se convierten urls en enlaces (cero salidas de la plataforma)

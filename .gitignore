@@ -58,7 +58,16 @@ eunacom-app-v2/.env
 *.session
 *.session-journal
 # material pesado traído del grupo de Telegram (se regenera con scripts/descargar_aportes.py)
-eunacom_web/assets/aportes/
+# ⚠ Los PDF/imágenes/office que la app enlaza SÍ se publican (el visor los abre desde
+# eunacom_web/assets/aportes/…). Solo se ignora lo pesado que no aporta a la lectura:
+eunacom_web/assets/aportes/**/*.rar
+eunacom_web/assets/aportes/**/*.7z
+eunacom_web/assets/aportes/**/*.mp4
+eunacom_web/assets/aportes/**/*.mov
+eunacom_web/assets/aportes/**/*.mkv
+eunacom_web/assets/aportes/**/*.webm
+eunacom_web/assets/aportes/**/*.m4a
+!eunacom_web/assets/aportes/**/*.pdf
 telegram_session.session*
 telegram_session_string.txt
 .env
