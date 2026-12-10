@@ -1,0 +1,1236 @@
+RESIDUALES · aportes de Telegram sin especialidad V3: 730
+agrupados en 493 familias temáticas
+
+── spinal cord  (6)
+     02. Spinal Cord-Quiz.pdf
+     02. Spinal Cord.pdf
+     03. Spinal Cord Syndromes-Quiz.pdf
+     03. Spinal Cord Syndromes.pdf
+── lung cancer  (5)
+     04. Lung Cancer-Quiz.pdf
+     04. Lung Cancer.pdf
+     07. Lung Cancer-Quiz.pdf
+     07. Lung Cancer.mp4
+── metabolic acidosis  (5)
+     03. Metabolic Acidosis I-Quiz.pdf
+     04. Metabolic Acidosis II-Quiz.pdf
+     04. Metabolic Acidosis II.pdf
+     02. Metabolic Acidosis-Quiz.pdf
+── substance abuse  (5)
+     02. Substance Abuse I-Quiz.pdf
+     02. Substance Abuse I.mp4
+     02. Substance Abuse I.pdf
+     03. Substance Abuse II-Quiz.pdf
+── atrial fibrillation  (4)
+     03. Atrial Fibrillation and Flutter-Quiz.pdf
+     03. Atrial Fibrillation and Flutter.pdf
+     03. Atrial Fibrillation and Flutter-Quiz.pdf
+     03. Atrial Fibrillation and Flutter.pdf
+── antiarrhythmic drugs  (4)
+     06. Antiarrhythmic Drugs I-Quiz.pdf
+     07. Antiarrhythmic Drugs II-Quiz.pdf
+     07. Antiarrhythmic Drugs II.pdf
+     08. Antiarrhythmic Drugs III-Quiz.pdf
+── pericardial disease  (4)
+     03. Pericardial Disease-Quiz.pdf
+     03. Pericardial Disease.pdf
+     01. Pericardial Disease-Quiz.pdf
+     01. Pericardial Disease.pdf
+── restrictive lung  (4)
+     04. Restrictive Lung Disease-Quiz.pdf
+     04. Restrictive Lung Disease.pdf
+     05. Restrictive Lung Disease-Quiz.pdf
+     05. Restrictive Lung Disease.mp4
+── cystic fibrosis  (4)
+     06. Cystic Fibrosis-Quiz.pdf
+     06. Cystic Fibrosis.pdf
+     04. Cystic Fibrosis-Quiz.pdf
+     04. Cystic Fibrosis.mp4
+── acid base  (4)
+     02. Acid-Base Principles-Quiz.pdf
+     02. Acid-Base Principles.pdf
+     01. Acid Base Principles-Quiz.pdf
+     01. Acid Base Principles.mp4
+── nephrotic syndrome  (4)
+     03. Nephrotic Syndrome-Quiz.pdf
+     03. Nephrotic Syndrome.pdf
+     01. Nephrotic Syndrome-Quiz.pdf
+     01. Nephrotic Syndrome.pdf
+── gastric disorders  (4)
+     08. Gastric Disorders-Quiz.pdf
+     08. Gastric Disorders.pdf
+     03. Gastric Disorders-Quiz.pdf
+     03. Gastric Disorders.pdf
+── inflammatory bowel  (4)
+     13. Inflammatory Bowel Disease-Quiz.pdf
+     13. Inflammatory Bowel Disease.pdf
+     04. Inflammatory Bowel Disease-Quiz.pdf
+     04. Inflammatory Bowel Disease.pdf
+── extrinsic hemolysis  (4)
+     02. Extrinsic Hemolysis-Quiz.pdf
+     02. Extrinsic Hemolysis.pdf
+     05. Extrinsic Hemolysis-Quiz.pdf
+     05. Extrinsic Hemolysis.pdf
+── sickle cell  (4)
+     08. Sickle Cell Disease-Quiz.pdf
+     08. Sickle Cell Disease.pdf
+     07. Sickle Cell Disease-Quiz.pdf
+     07. Sickle Cell Disease.pdf
+── secondary amenorrhea  (4)
+     07. Secondary Amenorrhea-Quiz.pdf
+     07. Secondary Amenorrhea.pdf
+     04. Secondary Amenorrhea-Quiz.pdf
+     04. Secondary Amenorrhea.pdf
+── muscle disorders  (4)
+     07. Muscle Disorders-Quiz.pdf
+     07. Muscle Disorders.pdf
+     08. Muscle Disorders-Quiz.pdf
+     08. Muscle Disorders.pdf
+── skin disorders  (4)
+     03. Skin Disorders I-Quiz.pdf
+     03. Skin Disorders I.pdf
+     04. Skin Disorders II-Quiz.pdf
+     04. Skin Disorders II.pdf
+── cranial nerves  (4)
+     06. Cranial Nerves I-Quiz.pdf
+     06. Cranial Nerves I.pdf
+     07. Cranial Nerves II-Quiz.pdf
+     07. Cranial Nerves II.pdf
+── intracranial bleeding  (4)
+     04. Intracranial Bleeding-Quiz.pdf
+     04. Intracranial Bleeding.pdf
+     03. Intracranial Bleeding-Quiz.pdf
+     03. Intracranial Bleeding.pdf
+── autonomic nervous  (4)
+     01. Autonomic Nervous System I-Quiz.pdf
+     01. Autonomic Nervous System I.pdf
+     02. Autonomic Nervous System II-Quiz.pdf
+     02. Autonomic Nervous System II.pdf
+── cardiovascular pharmacology  (4)
+     01. Cardiovascular Pharmacology I-Quiz.pdf
+     01. Cardiovascular Pharmacology I.mp4
+     01. Cardiovascular Pharmacology I.pdf
+     02. Cardiovascular Pharmacology II-Quiz.pdf
+── hypothesis testing  (3)
+     02. Hypothesis Testing-Quiz.pdf
+     02. Hypothesis Testing-Quiz.pdf
+     02. Hypothesis Testing.pdf
+── clinical trials  (3)
+     07. Clinical Trials-Quiz.pdf
+     11. Clinical Trials-Quiz.pdf
+     11. Clinical Trials.pdf
+── beta lactams  (3)
+     02. Beta Lactams-Quiz.pdf
+     02. Beta Lactams-Quiz.pdf
+     02. Beta Lactams.pdf
+── protein synthesis  (3)
+     04. Protein Synthesis Inhibitors-Quiz.pdf
+     03. Protein Synthesis Inhibitors-Quiz.pdf
+     03. Protein Synthesis Inhibitors.pdf
+── viral hepatitis  (3)
+     05. Viral Hepatitis-Quiz.pdf
+     04. Viral Hepatitis-Quiz.pdf
+     04. Viral Hepatitis.pdf
+── metabolic alkalosis  (3)
+     05. Metabolic Alkalosis-Quiz.pdf
+     03. Metabolic Alkalosis-Quiz.pdf
+     03. Metabolic Alkalosis.mp4
+── potassium disorders  (3)
+     03. Potassium Disorders-Quiz.pdf
+     04. Potassium Disorders-Quiz.pdf
+     04. Potassium Disorders.mp4
+── nephritic syndrome  (3)
+     02. Nephritic Syndrome-Quiz.pdf
+     02. Nephritic Syndrome.pdf
+     02. Nephritic Syndrome-Quiz.pdf
+── esophageal disorders  (3)
+     01. Esophageal Disorders-Quiz.pdf
+     01. Esophageal Disorders-Quiz.pdf
+     01. Esophageal Disorders.pdf
+── intrinsic hemolysis  (3)
+     03. Intrinsic Hemolysis-Quiz.pdf
+     03. Intrinsic Hemolysis.pdf
+     06. Intrinsic Hemolysis-Quiz.pdf
+── plasma cell  (3)
+     05. Plasma Cell Disorders-Quiz.pdf
+     05. Plasma Cell Disorders.pdf
+     01. Plasma Cell Disorders-Quiz.pdf
+── myeloproliferative disorders  (3)
+     07. Myeloproliferative Disorders-Quiz.pdf
+     07. Myeloproliferative Disorders.pdf
+     02. Myeloproliferative Disorders-Quiz.pdf
+── primary amenorrhea  (3)
+     06. Primary Amenorrhea-Quiz.pdf
+     06. Primary Amenorrhea.pdf
+     03. Primary Amenorrhea-Quiz.pdf
+── torch infections  (3)
+     09. TORCH Infections-Quiz.pdf
+     06. TORCH Infections-Quiz.pdf
+     06. TORCH Infections.pdf
+── cervical cancer  (3)
+     02. Cervical Cancer-Quiz.pdf
+     09. Cervical Cancer-Quiz.pdf
+     09. Cervical Cancer.pdf
+── movement disorders  (3)
+     15. Movement Disorders-Quiz.pdf
+     02. Movement Disorders-Quiz.pdf
+     02. Movement Disorders.pdf
+── child abuse  (3)
+     01. Child Abuse and Neglect-Quiz.pdf
+     01. Child Abuse-Quiz.pdf
+     01. Child Abuse.mp4
+── psychotic disorders  (3)
+     06. Psychotic Disorders-Quiz.pdf
+     04. Psychotic Disorders-Quiz.pdf
+     04. Psychotic Disorders.pdf
+── dna replication  (2)
+     01. DNA Replication-Quiz.pdf
+     01. DNA Replication.pdf
+── connective tissue  (2)
+     04. Connective Tissue-Quiz.pdf
+     04. Connective Tissue.pdf
+── b vitamins  (2)
+     01. B Vitamins-Quiz.pdf
+     01. B Vitamins.pdf
+── other vitamins  (2)
+     03. Other Vitamins-Quiz.pdf
+     03. Other Vitamins.pdf
+── hyperlipidemia quiz  (2)
+     02. Hyperlipidemia-Quiz.pdf
+     03. Hyperlipidemia-Quiz.pdf
+── lysosomal storage  (2)
+     01. Lysosomal Storage Diseases-Quiz.pdf
+     01. Lysosomal Storage Diseases.pdf
+── cellular adaptations  (2)
+     01. Cellular Adaptations-Quiz.pdf
+     01. Cellular Adaptations.pdf
+── quality and  (2)
+     06. Quality and Safety-Quiz.pdf
+     06. Quality and Safety.pdf
+── statistics quiz  (2)
+     01. Statistics-Quiz.pdf
+     01. Statistics-Quiz.pdf
+── tests of  (2)
+     03. Tests of Significance-Quiz.pdf
+     03. Tests of Significance-Quiz.pdf
+── correlations quiz  (2)
+     04. Correlations-Quiz.pdf
+     04. Correlations-Quiz.pdf
+── study designs  (2)
+     01. Study Designs-Quiz.pdf
+     05. Study Designs-Quiz.pdf
+── risk quantification  (2)
+     02. Risk Quantification-Quiz.pdf
+     06. Risk Quantification-Quiz.pdf
+── sensitivity and  (2)
+     03. Sensitivity and Specificity-Quiz.pdf
+     07. Sensitivity and Specificity-Quiz.pdf
+── predictive values  (2)
+     04. Predictive Values-Quiz.pdf
+     08. Predictive Values-Quiz.pdf
+── diagnostic tests  (2)
+     05. Diagnostic Tests-Quiz.pdf
+     09. Diagnostic Tests-Quiz.pdf
+── bias quiz  (2)
+     06. Bias-Quiz.pdf
+     10. Bias-Quiz.pdf
+── evidence based  (2)
+     08. Evidence-based Medicine-Quiz.pdf
+     12. Evidence Based Medicine-Quiz.pdf
+── gout quiz  (2)
+     01. Gout-Quiz.pdf
+     03. Gout-Quiz.pdf
+── other gram  (2)
+     03. Other Gram Positives-Quiz.pdf
+     05. Other Gram Negatives-Quiz.pdf
+── penicillins quiz  (2)
+     01. Penicillins-Quiz.pdf
+     01. Penicillins-Quiz.pdf
+── penicillins pdf  (2)
+     01. Penicillins.pdf
+     01. Penicillins.pdf
+── antifungal drugs  (2)
+     04. Antifungal Drugs-Quiz.pdf
+     02. Antifungal Drugs-Quiz.pdf
+── malaria quiz  (2)
+     01. Malaria-Quiz.pdf
+     04. Malaria-Quiz.pdf
+── hiv drugs  (2)
+     07. HIV Drugs-Quiz.pdf
+     02. HIV Drugs-Quiz.pdf
+── stemi quiz  (2)
+     04. STEMI-Quiz.pdf
+     02. STEMI-Quiz.pdf
+── stemi pdf  (2)
+     04. STEMI.pdf
+     02. STEMI.pdf
+── high yield  (2)
+     02. High Yield EKGs-Quiz.pdf
+     02. High Yield EKGs.pdf
+── av and  (2)
+     02. AV and Bundle Branch Blocks-Quiz.pdf
+     02. AV and Bundle Branch Blocks.pdf
+── heart murmurs  (2)
+     01_Heart_Murmurs_Quiz_use_Adobe_Acrobat_Reader_or_Foxit_PDF_Reader.pdf
+     01_Heart_Murmurs_Quiz_use_Adobe_Acrobat_Reader_or_Foxit_PDF_Reader.pdf
+── heart sounds  (2)
+     02. Heart Sounds-Quiz.pdf
+     02_Heart_Sounds_Quiz_use_Adobe_Acrobat_Reader_or_Foxit_PDF_Reader.pdf
+── restrictive cardiomyopathy  (2)
+     03. Restrictive Cardiomyopathy-Quiz.pdf
+     03. Restrictive Cardiomyopathy.pdf
+── aortic disease  (2)
+     04. Aortic Disease-Quiz.pdf
+     06. Aortic Disease-Quiz.pdf
+── infective endocarditis  (2)
+     07. Infective Endocarditis-Quiz.pdf
+     07. Infective Endocarditis.pdf
+── carbon dioxide  (2)
+     13. Carbon Dioxide-Quiz.pdf
+     13. Carbon Dioxide.pdf
+── acid excretion  (2)
+     01. Acid Excretion-Quiz.pdf
+     01. Acid Excretion.pdf
+── hyponatremia quiz  (2)
+     01. Hyponatremia-Quiz.pdf
+     02. Hyponatremia-Quiz.pdf
+── calcium phosphate  (2)
+     04. Calcium, Phosphate and Magnesium-Quiz.pdf
+     04. Calcium, Phosphate and Magnesium.pdf
+── tubulointerstitial disease  (2)
+     05. Tubulointerstitial Disease-Quiz.pdf
+     05. Tubulointerstitial Disease.pdf
+── diuretics quiz  (2)
+     02. Diuretics-Quiz.pdf
+     08. Diuretics-Quiz.pdf
+── cirrhosis quiz  (2)
+     03. Cirrhosis-Quiz.pdf
+     03. Cirrhosis-Quiz.pdf
+── wilson s  (2)
+     05. Wilson's Disease and Hemochromatosis-Quiz.pdf
+     06. Wilson's Disease-Quiz.pdf
+── malabsorption quiz  (2)
+     09. Malabsorption-Quiz.pdf
+     04. Malabsorption-Quiz.pdf
+── malabsorption pdf  (2)
+     09. Malabsorption.pdf
+     04. Malabsorption.pdf
+── acute pancreatitis  (2)
+     10. Acute Pancreatitis-Quiz.pdf
+     10. Acute Pancreatitis.pdf
+── hypercoagulable states  (2)
+     04. Hypercoagulable States-Quiz.pdf
+     03. Hypercoagulable States-Quiz.pdf
+── thrombotic microangiopathy  (2)
+     07. Thrombotic Microangiopathy-Quiz.pdf
+     07. Thrombotic Microangiopathy.pdf
+── anticoagulants quiz  (2)
+     09. Anticoagulants-Quiz.pdf
+     05. Anticoagulants-Quiz.pdf
+── hemolysis basics  (2)
+     01. Hemolysis Basics-Quiz.pdf
+     01. Hemolysis Basics.pdf
+── blood groups  (2)
+     10. Blood Groups-Quiz.pdf
+     10. Blood Groups.pdf
+── amyloidosis quiz  (2)
+     06. Amyloidosis-Quiz.pdf
+     07. Amyloidosis-Quiz.pdf
+── amyloidosis pdf  (2)
+     06. Amyloidosis.pdf
+     07. Amyloidosis.pdf
+── alkylating and  (2)
+     02. Alkylating and Platinum Agents-Quiz.pdf
+     02. Alkylating and Platinum Agents.pdf
+── microtubule inhibitors  (2)
+     04. Microtubule Inhibitors-Quiz.pdf
+     04. Microtubule Inhibitors.pdf
+── other cancer  (2)
+     05. Other Cancer Drugs-Quiz.pdf
+     05. Other Cancer Drugs.pdf
+── hyperaldosteronism quiz  (2)
+     04. Hyperaldosteronism-Quiz.pdf
+     01. Hyperaldosteronism-Quiz.pdf
+── male reproductive  (2)
+     02. Male Reproductive Hormones-Quiz.pdf
+     02. Male Reproductive Hormones.pdf
+── female reproductive  (2)
+     03. Female Reproductive Hormones-Quiz.pdf
+     03. Female Reproductive Hormones.pdf
+── signaling pathways  (2)
+     06. Signaling Pathways-Quiz.pdf
+     06. Signaling Pathways.pdf
+── pharyngeal arches  (2)
+     07. Pharyngeal Arches-Quiz.pdf
+     07. Pharyngeal Arches.pdf
+── genital embryology  (2)
+     10. Genital Embryology-Quiz.pdf
+     10. Genital Embryology.pdf
+── ovarian epithelial  (2)
+     02. Ovarian Epithelial Tumors-Quiz.pdf
+     02. Ovarian Epithelial Tumors.pdf
+── breast disorders  (2)
+     02. Breast Disorders-Quiz.pdf
+     02. Breast Disorders.pdf
+── shoulder and  (2)
+     02. Shoulder and Elbow-Quiz.pdf
+     02. Shoulder and Elbow.pdf
+── brachial plexus  (2)
+     03. Brachial Plexus-Quiz.pdf
+     03. Brachial Plexus.pdf
+── lumbosacral plexus  (2)
+     06. Lumbosacral Plexus-Quiz.pdf
+     06. Lumbosacral Plexus.pdf
+── lumbar radiculopathy  (2)
+     07. Lumbar Radiculopathy-Quiz.pdf
+     07. Lumbar Radiculopathy.pdf
+── skeletal muscle  (2)
+     01. Skeletal Muscle-Quiz.pdf
+     01. Skeletal Muscle.pdf
+── smooth muscle  (2)
+     03. Smooth Muscle-Quiz.pdf
+     03. Smooth Muscle.pdf
+── bone disorders  (2)
+     01. Bone Disorders-Quiz.pdf
+     01. Bone Disorders.pdf
+── benign bone  (2)
+     04. Benign Bone Tumors-Quiz.pdf
+     04. Benign Bone Tumors.pdf
+── malignant bone  (2)
+     05. Malignant Bone Tumors-Quiz.pdf
+     05. Malignant Bone Tumors.pdf
+── common musculoskeletal  (2)
+     08. Common Musculoskeletal Conditions-Quiz.pdf
+     08. Common Musculoskeletal Conditions.pdf
+── epithelial cells  (2)
+     02. Epithelial Cells-Quiz.pdf
+     02. Epithelial Cells.pdf
+── skin infections  (2)
+     07. Skin Infections-Quiz.pdf
+     07. Skin Infections.pdf
+── hypersensitivity disorders  (2)
+     09. Hypersensitivity Disorders-Quiz.pdf
+     09. Hypersensitivity Disorders.pdf
+── cells of  (2)
+     01. Cells of the Nervous System-Quiz.pdf
+     01. Cells of the Nervous System.pdf
+── brain injury  (2)
+     06. Brain Injury-Quiz.pdf
+     06. Brain Injury.pdf
+── cerebral cortex  (2)
+     01. Cerebral Cortex-Quiz.pdf
+     01. Cerebral Cortex.pdf
+── auditory system  (2)
+     08. Auditory System-Quiz.pdf
+     08. Auditory System.pdf
+── vestibular system  (2)
+     09. Vestibular System-Quiz.pdf
+     09. Vestibular System.pdf
+── thalamus hypothalamus  (2)
+     10. Thalamus, Hypothalamus, Limbic System-Quiz.pdf
+     10. Thalamus, Hypothalamus, Limbic System.pdf
+── ventricles and  (2)
+     13. Ventricles and Sinuses-Quiz.pdf
+     13. Ventricles and Sinuses.pdf
+── autonomic receptors  (2)
+     03. Autonomic Receptors-Quiz.pdf
+     03. Autonomic Receptors.pdf
+── cholinergic drugs  (2)
+     06. Cholinergic Drugs-Quiz.pdf
+     06. Cholinergic Drugs.pdf
+── meningitis ii  (2)
+     02. Meningitis II-Quiz.pdf
+     02. Meningitis II.pdf
+── seizures quiz  (2)
+     03. Seizures-Quiz.pdf
+     01. Seizures-Quiz.pdf
+── demyelinating diseases  (2)
+     09. Demyelinating Diseases-Quiz.pdf
+     09. Demyelinating Diseases.pdf
+── adult brain  (2)
+     12. Adult Brain Tumors-Quiz.pdf
+     12. Adult Brain Tumors.pdf
+── sleep disorders  (2)
+     17. Sleep Disorders-Quiz.pdf
+     17. Sleep Disorders.pdf
+── dissociative disorders  (2)
+     07. Dissociative Disorders-Quiz.pdf
+     07. Dissociative Disorders-Quiz.pdf
+── personality disorders  (2)
+     09. Personality Disorders-Quiz.pdf
+     02. Personality Disorders-Quiz.pdf
+── eating disorders  (2)
+     12. Eating Disorders-Quiz.pdf
+     05. Eating Disorders-Quiz.pdf
+── antidepressants quiz  (2)
+     01. Antidepressants-Quiz.pdf
+     01. Antidepressants-Quiz.pdf
+── antipsychotics quiz  (2)
+     03. Antipsychotics-Quiz.pdf
+     02. Antipsychotics-Quiz.pdf
+── eye anatomy  (2)
+     01. Eye Anatomy-Quiz.pdf
+     01. Eye Anatomy.pdf
+── eye disorders  (2)
+     02. Eye Disorders-Quiz.pdf
+     02. Eye Disorders.pdf
+── gaze disorders  (2)
+     09. Gaze Disorders-Quiz.pdf
+     09. Gaze Disorders.pdf
+── ekg interpretation  (2)
+     01. EKG Interpretation-Quiz.pdf
+     01. EKG Interpretation.pdf
+── peripheral vascular  (2)
+     05. Peripheral Vascular Disease-Quiz.pdf
+     05. Peripheral Vascular Disease.pdf
+── common emergencies  (2)
+     03. Common Emergencies-Quiz.pdf
+     03. Common Emergencies.pdf
+── gerd and  (2)
+     02. GERD and Esophageal Cancer-Quiz.pdf
+     02. GERD and Esophageal Cancer.pdf
+── gastric cancer  (2)
+     04. Gastric Cancer-Quiz.pdf
+     04. Gastric Cancer.pdf
+── gallstone disease  (2)
+     02. Gallstone Disease-Quiz.pdf
+     02. Gallstone Disease.pdf
+── colorectal disease  (2)
+     02. Colorectal Disease-Quiz.pdf
+     02. Colorectal Disease.pdf
+── small bowel  (2)
+     03. Small Bowel Disease-Quiz.pdf
+     03. Small Bowel Disease.pdf
+── fungal infections  (2)
+     01. Fungal Infections-Quiz.pdf
+     01. Fungal Infections.pdf
+── protozoal infections  (2)
+     03. Protozoal Infections-Quiz.pdf
+     03. Protozoal Infections.pdf
+── hiv infection  (2)
+     01. HIV Infection-Quiz.pdf
+     01. HIV Infection.pdf
+── hiv complications  (2)
+     03. HIV Complications-Quiz.pdf
+     03. HIV Complications.pdf
+── sexually transmitted  (2)
+     02. Sexually-transmitted Infections-Quiz.pdf
+     02. Sexually-transmitted Infections.pdf
+── blood products  (2)
+     08. Blood Products-Quiz.pdf
+     08. Blood Products.pdf
+── scleroderma and  (2)
+     05. Scleroderma and Sjogren's Syndrome-Quiz.pdf
+     05. Scleroderma and Sjogren's Syndrome.pdf
+── low back  (2)
+     09. Low Back Pain-Quiz.pdf
+     09. Low Back Pain.pdf
+── seizure treatment  (2)
+     02. Seizure Treatment-Quiz.pdf
+     02. Seizure Treatment.pdf
+── demyelinating disorders  (2)
+     02. Demyelinating Disorders-Quiz.pdf
+     02. Demyelinating Disorders.pdf
+── cerebellar disorders  (2)
+     01. Cerebellar Disorders-Quiz.pdf
+     01. Cerebellar Disorders.pdf
+── cns malignancy  (2)
+     12. CNS Malignancy-Quiz.pdf
+     12. CNS Malignancy.pdf
+── placental pathology  (2)
+     11. Placental Pathology-Quiz.pdf
+     11. Placental Pathology.pdf
+── uterine masses  (2)
+     10. Uterine Masses & Cancer-Quiz.pdf
+     10. Uterine Masses & Cancer.pdf
+── ovarian neoplasia  (2)
+     12. Ovarian Neoplasia-Quiz.pdf
+     12. Ovarian Neoplasia.pdf
+── breast cancer  (2)
+     02. Breast Cancer-Quiz.pdf
+     02. Breast Cancer.pdf
+── defense mechanisms  (2)
+     01. Defense Mechanisms-Quiz.pdf
+     01. Defense Mechanisms.mp4
+── somatic disorders  (2)
+     06. Somatic Disorders-Quiz.pdf
+     06. Somatic Disorders.mp4
+── copd diagnosis  (2)
+     03. COPD Diagnosis-Quiz.pdf
+     03. COPD Diagnosis.mp4
+── copd treatment  (2)
+     04. COPD Treatment-Quiz.pdf
+     04. COPD Treatment.mp4
+── calcium magnesium  (2)
+     05. Calcium, Magnesium, and Phosphate Disorders-Quiz.pdf
+     05. Calcium, Magnesium, and Phosphate Disorders.mp4
+── urinary tract  (2)
+     07. Urinary Tract Malignancy-Quiz.pdf
+     07. Urinary Tract Malignancy.pdf
+── pre operative  (2)
+     01. Pre-operative Evaluation-Quiz.pdf
+     01. Pre-operative Evaluation.pdf
+── post operative  (2)
+     02. Post-Operative Complications-Quiz.pdf
+     02. Post-Operative Complications.pdf
+── dna mutations  (1)
+     02. DNA Mutations-Quiz.pdf
+── dna repair  (1)
+     03. DNA Repair-Quiz.pdf
+── transcription quiz  (1)
+     04. Transcription-Quiz.pdf
+── blotting quiz  (1)
+     02. Blotting-Quiz.pdf
+── elisa quiz  (1)
+     04. ELISA-Quiz.pdf
+── cell cycle  (1)
+     01. Cell Cycle-Quiz.pdf
+── cell structure  (1)
+     02. Cell Structure-Quiz.pdf
+── cytoskeleton quiz  (1)
+     03. Cytoskeleton-Quiz.pdf
+── cytoskeleton pdf  (1)
+     03. Cytoskeleton.pdf
+── cellbiologyslidebook online  (1)
+     CellBiologySlideBook2022-Online.pdf
+── cellbiologyslides fullsize  (1)
+     CellBiologySlides2022-FullSize.pdf
+── dna structure  (1)
+     01. DNA Structure-Quiz.pdf
+── purine metabolism  (1)
+     02. Purine Metabolism-Quiz.pdf
+── pyrimidine metabolism  (1)
+     03. Pyrimidine Metabolism-Quiz.pdf
+── glucose quiz  (1)
+     01. Glucose-Quiz.pdf
+── glycolysis quiz  (1)
+     02. Glycolysis-Quiz.pdf
+── gluconeogenesis quiz  (1)
+     03. Gluconeogenesis-Quiz.pdf
+── glycogen quiz  (1)
+     04. Glycogen-Quiz.pdf
+── hmp shunt  (1)
+     05. HMP Shunt-Quiz.pdf
+── fructose and  (1)
+     06. Fructose and Galactose-Quiz.pdf
+── pyruvate dehydrogenase  (1)
+     07. Pyruvate Dehydrogenase-Quiz.pdf
+── tca cycle  (1)
+     08. TCA Cycle-Quiz.pdf
+── electron transport  (1)
+     09. Electron Transport Chain-Quiz.pdf
+── fatty acids  (1)
+     10. Fatty Acids-Quiz.pdf
+── ketone bodies  (1)
+     11. Ketone Bodies-Quiz.pdf
+── ethanol metabolism  (1)
+     12. Ethanol Metabolism-Quiz.pdf
+── exercise and  (1)
+     13. Exercise and Starvation-Quiz.pdf
+── inborn errors  (1)
+     14. Inborn Errors of Metabolism-Quiz.pdf
+── amino acids  (1)
+     01. Amino Acids-Quiz.pdf
+── phenylalanine and  (1)
+     02. Phenylalanine and Tyrosine-Quiz.pdf
+── other amino  (1)
+     03. Other Amino Acids-Quiz.pdf
+── ammonia quiz  (1)
+     04. Ammonia-Quiz.pdf
+── b and  (1)
+     02. B12 and Folate-Quiz.pdf
+── lipid metabolism  (1)
+     01. Lipid Metabolism-Quiz.pdf
+── lipid drugs  (1)
+     03. Lipid Drugs-Quiz.pdf
+── biochemistryslidebook online  (1)
+     BiochemistrySlideBook2022-Online-1.pdf
+── biochemistryslides fullsize  (1)
+     BiochemistrySlides2022-FullSize-1.pdf
+── genetic principles  (1)
+     01. Genetic Principles-Quiz.pdf
+── gene mapping  (1)
+     02. Gene Mapping-Quiz.pdf
+── meiosis quiz  (1)
+     03. Meiosis-Quiz.pdf
+── hardy weinberg  (1)
+     04. Hardy-Weinberg Law-Quiz.pdf
+── pedigrees quiz  (1)
+     05. Pedigrees-Quiz.pdf
+── imprinting quiz  (1)
+     06. Imprinting-Quiz.pdf
+── down syndrome  (1)
+     01. Down Syndrome-Quiz.pdf
+── trisomy disorders  (1)
+     02. Trisomy Disorders-Quiz.pdf
+── muscular dystrophy  (1)
+     03. Muscular Dystrophy-Quiz.pdf
+── trinucleotide repeat  (1)
+     04. Trinucleotide Repeat Disorders-Quiz.pdf
+── deletion syndromes  (1)
+     05. Deletion Syndromes-Quiz.pdf
+── turner and  (1)
+     06. Turner and Klinefelter Syndromes-Quiz.pdf
+── geneticsslidebook online  (1)
+     GeneticsSlideBook2022-Online.pdf
+── geneticsslides fullsize  (1)
+     GeneticsSlides2022-FullSize.pdf
+── cell injury  (1)
+     02. Cell Injury-Quiz.pdf
+── free radicals  (1)
+     03. Free Radicals-Quiz.pdf
+── apoptosis quiz  (1)
+     04. Apoptosis-Quiz.pdf
+── necrosis quiz  (1)
+     05. Necrosis-Quiz.pdf
+── necrosis pdf  (1)
+     05. Necrosis.pdf
+── inflammation principles  (1)
+     06. Inflammation Principles-Quiz.pdf
+── acute and  (1)
+     07. Acute and Chronic Inflammation-Quiz.pdf
+── granulomatous inflammation  (1)
+     08. Granulomatous Inflammation-Quiz.pdf
+── wound healing  (1)
+     09. Wound Healing and Scar-Quiz.pdf
+── pathologic calcification  (1)
+     10. Pathologic Calcification-Quiz.pdf
+── neoplasia quiz  (1)
+     11. Neoplasia-Quiz.pdf
+── pathologyslidebook online  (1)
+     PathologySlideBook2020-Online-2.pdf
+── pathologyslides fullsize  (1)
+     PathologySlides2020-FullSize-2.pdf
+── enzymes quiz  (1)
+     01. Enzymes-Quiz.pdf
+── enzyme inhibitors  (1)
+     02. Enzyme Inhibitors-Quiz.pdf
+── dose response  (1)
+     03. Dose-Response-Quiz.pdf
+── drug elimination  (1)
+     04. Drug Elimination-Quiz.pdf
+── pharmacokinetics quiz  (1)
+     05. Pharmacokinetics-Quiz.pdf
+── ethics principles  (1)
+     01. Ethics Principles-Quiz.pdf
+── informed consent  (1)
+     02. Informed Consent-Quiz.pdf
+── confidentiality quiz  (1)
+     03. Confidentiality-Quiz.pdf
+── decision making  (1)
+     04. Decision-Making Capacity-Quiz.pdf
+── the healthy  (1)
+     07. The Healthy Patient-Quiz.pdf
+── behavioralscienceslidebook online  (1)
+     BehavioralScienceSlideBook2022-Online.pdf
+── behavioralscienceslides fullsize  (1)
+     BehavioralScienceSlides2022-FullSize.pdf
+── innate immunity  (1)
+     01. Innate Immunity-Quiz.pdf
+── t cells  (1)
+     02. T-cells-Quiz.pdf
+── b cells  (1)
+     03. B-cells-Quiz.pdf
+── the complement  (1)
+     04. The Complement System-Quiz.pdf
+── lymph nodes  (1)
+     05. Lymph Nodes and Spleen-Quiz.pdf
+── hypersensitivity quiz  (1)
+     01. Hypersensitivity-Quiz.pdf
+── transplants quiz  (1)
+     02. Transplants-Quiz.pdf
+── immune deficiency  (1)
+     03. Immune Deficiency Syndromes-Quiz.pdf
+── glucocorticoids and  (1)
+     01. Glucocorticoids and NSAIDs-Quiz.pdf
+── immunosuppressive drugs  (1)
+     02. Immunosuppressive Drugs-Quiz.pdf
+── scleroderma quiz  (1)
+     03. Scleroderma-Quiz.pdf
+── sjogren s  (1)
+     04. Sjogren's Syndrome-Quiz.pdf
+── gout drugs  (1)
+     02. Gout Drugs-Quiz.pdf
+── cppd quiz  (1)
+     03. CPPD-Quiz.pdf
+── bacteria quiz  (1)
+     01. Bacteria-Quiz.pdf
+── shapes and  (1)
+     02. Shapes and Stains-Quiz.pdf
+── bacterial culture  (1)
+     03. Bacterial Culture-Quiz.pdf
+── special growth  (1)
+     04. Special Growth Requirements-Quiz.pdf
+── virulence quiz  (1)
+     05. Virulence-Quiz.pdf
+── growth and  (1)
+     06. Growth and Genetics-Quiz.pdf
+── bacterial identification  (1)
+     07. Bacterial Identification-Quiz.pdf
+── staphylococci quiz  (1)
+     01. Staphylococci-Quiz.pdf
+── streptococci quiz  (1)
+     02. Streptococci-Quiz.pdf
+── gram negative  (1)
+     04. Gram Negative Rods-Quiz.pdf
+── spirochetes quiz  (1)
+     06. Spirochetes-Quiz.pdf
+── zoonotic infections  (1)
+     07. Zoonotic Infections-Quiz.pdf
+── mycobacteria quiz  (1)
+     08. Mycobacteria-Quiz.pdf
+── sulfonamides quiz  (1)
+     03. Sulfonamides-Quiz.pdf
+── fungal skin  (1)
+     02. Fungal Skin Infections-Quiz.pdf
+── opportunistic fungal  (1)
+     03. Opportunistic Fungal Infections-Quiz.pdf
+── protozoa quiz  (1)
+     02. Protozoa-Quiz.pdf
+── helminths quiz  (1)
+     03. Helminths-Quiz.pdf
+── virus structure  (1)
+     01. Virus Structure-Quiz.pdf
+── dna viruses  (1)
+     02. DNA Viruses-Quiz.pdf
+── herpes viruses  (1)
+     03. Herpes Viruses-Quiz.pdf
+── rna viruses  (1)
+     04. RNA Viruses-Quiz.pdf
+── hiv quiz  (1)
+     06. HIV-Quiz.pdf
+── antiviral drugs  (1)
+     08. Antiviral Drugs-Quiz.pdf
+── hiv cns  (1)
+     09. HIV CNS Infections-Quiz.pdf
+── cv response  (1)
+     03. CV Response to Exercise-Quiz.pdf
+── blood flow  (1)
+     04. Blood Flow Mechanics-Quiz.pdf
+── regulation of  (1)
+     05. Regulation of Blood Pressure-Quiz.pdf
+── pressure volume  (1)
+     06. Pressure Volume Loops-Quiz.pdf
+── wiggers diagram  (1)
+     07. Wiggers' Diagram-Quiz.pdf
+── venous pressure  (1)
+     08. Venous Pressure Tracings-Quiz.pdf
+── starling curve  (1)
+     09. Starling Curve-Quiz.pdf
+── atherosclerosis quiz  (1)
+     01. Atherosclerosis-Quiz.pdf
+── ekg basics  (1)
+     01. EKG Basics-Quiz.pdf
+── paroxysmal supraventricular  (1)
+     04. Paroxysmal supraventricular tachycardia-Quiz.pdf
+── shunts quiz  (1)
+     02. Shunts-Quiz.pdf
+── cyanotic congenital  (1)
+     03. Cyanotic Congenital Heart Disease-Quiz.pdf
+── coarctation of  (1)
+     04. Coarctation of the Aorta-Quiz.pdf
+── antihypertensives i  (1)
+     03. Antihypertensives I-Quiz.pdf
+── antihypertensives ii  (1)
+     04. Antihypertensives II-Quiz.pdf
+── valve disease  (1)
+     01. Valve Disease-Quiz.pdf
+── hypertrophic cardiomyopathy  (1)
+     06. Hypertrophic Cardiomyopathy-Quiz.pdf
+── hemoglobin quiz  (1)
+     06. Hemoglobin-Quiz.pdf
+── ventilation and  (1)
+     09. Ventilation and Perfusion-Quiz.pdf
+── dead space  (1)
+     10. Dead Space-Quiz.pdf
+── hypoxia quiz  (1)
+     11. Hypoxia-Quiz.pdf
+── hypoxemia quiz  (1)
+     12. Hypoxemia-Quiz.pdf
+── lung physical  (1)
+     14. Lung Physical Exam-Quiz.pdf
+── copd quiz  (1)
+     02. COPD-Quiz.pdf
+── copd pdf  (1)
+     02. COPD.pdf
+── sleep apnea  (1)
+     05. Sleep Apnea-Quiz.pdf
+── sarcoidosis quiz  (1)
+     09. Sarcoidosis-Quiz.pdf
+── chest x  (1)
+     11. Chest X-Rays-Quiz.pdf
+── fluid compartments  (1)
+     03. Fluid Compartments-Quiz.pdf
+── clearance quiz  (1)
+     05. Clearance-Quiz.pdf
+── secretion and  (1)
+     06. Secretion and Absorption-Quiz.pdf
+── proximal tubule  (1)
+     07. Proximal Tubule-Quiz.pdf
+── loop of  (1)
+     08. Loop of Henle and Distal Tubule-Quiz.pdf
+── collecting duct  (1)
+     09. Collecting Duct-Quiz.pdf
+── renin angiotensin  (1)
+     10. Renin-Angiotensin-Aldosterone System-Quiz.pdf
+── hyponatremia pdf  (1)
+     01. Hyponatremia.pdf
+── mpgn quiz  (1)
+     04. MPGN-Quiz.pdf
+── diuretics pdf  (1)
+     02. Diuretics.pdf
+── salivary glands  (1)
+     06. Salivary Glands-Quiz.pdf
+── bile quiz  (1)
+     01. Bile-Quiz.pdf
+── bilirubin quiz  (1)
+     02. Bilirubin-Quiz.pdf
+── gallstones quiz  (1)
+     06. Gallstones-Quiz.pdf
+── biliary disorders  (1)
+     07. Biliary Disorders-Quiz.pdf
+── chronic pancreatitis  (1)
+     11. Chronic Pancreatitis & Pancreatic Cancer-Quiz.pdf
+── intestinal disorders  (1)
+     12. Intestinal Disorders-Quiz.pdf
+── carcinoid tumors  (1)
+     15. Carcinoid Tumors-Quiz.pdf
+── coagulopathies quiz  (1)
+     05. Coagulopathies-Quiz.pdf
+── coagulopathies pdf  (1)
+     05. Coagulopathies.pdf
+── alpha thalassemias  (1)
+     06. Alpha Thalassemias-Quiz.pdf
+── beta thalassemia  (1)
+     07. Beta Thalassemia-Quiz.pdf
+── porphyrias quiz  (1)
+     11. Porphyrias-Quiz.pdf
+── porphyrias pdf  (1)
+     11. Porphyrias.pdf
+── antimetabolites quiz  (1)
+     01. Antimetabolites-Quiz.pdf
+── reproductive hormones  (1)
+     01. Reproductive Hormones-Quiz.pdf
+── contraceptives quiz  (1)
+     04. Contraceptives-Quiz.pdf
+── men syndromes  (1)
+     05. MEN Syndromes-Quiz.pdf
+── embryonic genes  (1)
+     01. Embryonic Genes-Quiz.pdf
+── embryogenesis quiz  (1)
+     02. Embryogenesis-Quiz.pdf
+── germ layers  (1)
+     03. Germ Layers-Quiz.pdf
+── errors in  (1)
+     04. Errors in Morphogenesis-Quiz.pdf
+── teratogens i  (1)
+     05. Teratogens I-Quiz.pdf
+── teratogens ii  (1)
+     06. Teratogens II-Quiz.pdf
+── pharyngeal pouches  (1)
+     09. Pharyngeal Pouches and Clefts-Quiz.pdf
+── spermatogenesis and  (1)
+     01. Spermatogenesis and Oogenesis-Quiz.pdf
+── placenta quiz  (1)
+     02. Placenta-Quiz.pdf
+── twins quiz  (1)
+     03. Twins-Quiz.pdf
+── maternal fetal  (1)
+     05. Maternal-Fetal Disorders-Quiz.pdf
+── placental complications  (1)
+     07. Placental Complications-Quiz.pdf
+── gestational tumors  (1)
+     08. Gestational Tumors-Quiz.pdf
+── vaginal cancer  (1)
+     01. Vaginal Cancer-Quiz.pdf
+── endometrial disorders  (1)
+     03. Endometrial Disorders-Quiz.pdf
+── endometrial cancer  (1)
+     05. Endometrial Cancer-Quiz.pdf
+── ovarian cysts  (1)
+     01. Ovarian Cysts-Quiz.pdf
+── ovarian stromal  (1)
+     03. Ovarian Stromal Tumors-Quiz.pdf
+── ovarian germ  (1)
+     04. Ovarian Germ Cell Tumors-Quiz.pdf
+── breast tissue  (1)
+     01. Breast Tissue-Quiz.pdf
+── breast carcinoma  (1)
+     03. Breast Carcinoma-Quiz.pdf
+── penile disorders  (1)
+     01. Penile Disorders-Quiz.pdf
+── scrotal disorders  (1)
+     02. Scrotal Disorders-Quiz.pdf
+── disorders of  (1)
+     01. Disorders of Sexual Development-Quiz.pdf
+── hypogonadism quiz  (1)
+     02. Hypogonadism-Quiz.pdf
+── reproductiveslidebook online  (1)
+     ReproductiveSlideBook2020-Online-8.pdf
+── reproductiveslides fullsize  (1)
+     ReproductiveSlides2020-FullSize-8.pdf
+── knee quiz  (1)
+     01. Knee-Quiz.pdf
+── knee pdf  (1)
+     01. Knee.pdf
+── wrist quiz  (1)
+     04. Wrist-Quiz.pdf
+── wrist pdf  (1)
+     04. Wrist.pdf
+── hand quiz  (1)
+     05. Hand-Quiz.pdf
+── hand pdf  (1)
+     05. Hand.pdf
+── hip quiz  (1)
+     08. Hip-Quiz.pdf
+── hip pdf  (1)
+     08. Hip.pdf
+── bone quiz  (1)
+     04. Bone-Quiz.pdf
+── bone pdf  (1)
+     04. Bone.pdf
+── musculoskeletal slides  (1)
+     Musculoskeletal Slides_1P_2025_2.pdf
+── skin quiz  (1)
+     01. Skin-Quiz.pdf
+── skin pdf  (1)
+     01. Skin.pdf
+── pigment disorders  (1)
+     05. Pigment Disorders-Quiz.pdf
+── vascular lesions  (1)
+     06. Vascular Lesions-Quiz.pdf
+── blistering disorders  (1)
+     08. Blistering Disorders-Quiz.pdf
+── skin cance  (1)
+     10. Skin Cance-Quiz.pdf
+── skin cancer  (1)
+     10. Skin Cancer.pdf
+── nerve damage  (1)
+     02. Nerve Damage-Quiz.pdf
+── blood brain  (1)
+     03. Blood Brain Barrier-Quiz.pdf
+── brainstem quiz  (1)
+     04. Brainstem-Quiz.pdf
+── brainstem pdf  (1)
+     04. Brainstem.pdf
+── rule of  (1)
+     05. Rule of Fours-Quiz.pdf
+── cerebellum quiz  (1)
+     11. Cerebellum-Quiz.pdf
+── cerebellum pdf  (1)
+     11. Cerebellum.pdf
+── basal ganglia  (1)
+     12. Basal Ganglia-Quiz.pdf
+── intracranial aneurysms  (1)
+     03. Intracranial Aneurysms-Quiz.pdf
+── adrenergic drugs  (1)
+     04. Adrenergic Drugs I-Quiz.pdf
+── cholinergic toxidromes  (1)
+     07. Cholinergic Toxidromes-Quiz.pdf
+── meningitis i  (1)
+     01. Meningitis I-Quiz.pdf
+── seizures pdf  (1)
+     03. Seizures.pdf
+── anticonvulsants i  (1)
+     04. Anticonvulsants I-Quiz.pdf
+── anticonvulsants ii  (1)
+     05. Anticonvulsants II-Quiz.pdf
+── delirium quiz  (1)
+     07. Delirium-Quiz.pdf
+── delirium pdf  (1)
+     07. Delirium.pdf
+── sleep physiology  (1)
+     16. Sleep Physiology-Quiz.pdf
+── conditioning and  (1)
+     01. Conditioning and Transference-Quiz.pdf
+── ego defenses  (1)
+     02. Ego Defenses-Quiz.pdf
+── adhd and  (1)
+     03. ADHD and Autism-Quiz.pdf
+── cognitive disorders  (1)
+     04. Cognitive Disorders-Quiz.pdf
+── somatic and  (1)
+     08. Somatic and Factitious Disorders-Quiz.pdf
+── mood disorders  (1)
+     10. Mood Disorders-Quiz.pdf
+── opioids quiz  (1)
+     02. Opioids-Quiz.pdf
+── stimulants quiz  (1)
+     03. Stimulants-Quiz.pdf
+── other drugs  (1)
+     04. Other Drugs-Quiz.pdf
+── lithium quiz  (1)
+     02. Lithium-Quiz.pdf
+── lens quiz  (1)
+     03. Lens-Quiz.pdf
+── lens pdf  (1)
+     03. Lens.pdf
+── optic nerve  (1)
+     08. Optic Nerve-Quiz.pdf
+── visual field  (1)
+     10. Visual Field Defects-Quiz.pdf
+── acls and  (1)
+     02. ACLS and Tachycardias-Quiz.pdf
+── bradycardia quiz  (1)
+     04. Bradycardia-Quiz.pdf
+── coronary artery  (1)
+     01. Coronary Artery Disease-Quiz.pdf
+── hyperlipidemia pdf  (1)
+     03. Hyperlipidemia.pdf
+── burns quiz  (1)
+     01. Burns-Quiz.pdf
+── chest pain  (1)
+     04. Chest Pain and Dyspnea-Quiz.pdf
+── emergencymedicineslides c  (1)
+     EmergencyMedicineSlides-23C-2022-FullSIze.pdf
+── diabetic ketoacidosis  (1)
+     03. Diabetic Ketoacidosis-Quiz.pdf
+── bias pdf  (1)
+     10. Bias.pdf
+── cirrhosis pdf  (1)
+     03. Cirrhosis.pdf
+── hyperbilirubinemia quiz  (1)
+     05. Hyperbilirubinemia-Quiz.pdf
+── hemochromatosis quiz  (1)
+     07. Hemochromatosis-Quiz.pdf
+── biliary disease  (1)
+     01. Biliary Disease-Quiz.pdf
+── pancreatic cancer  (1)
+     03. Pancreatic Cancer-Quiz.pdf
+── pancreatitis quiz  (1)
+     04. Pancreatitis-Quiz.pdf
+── pancreatitis pdf  (1)
+     04. Pancreatitis.pdf
+── diarrhea quiz  (1)
+     01. Diarrhea-Quiz.pdf
+── diarrhea pdf  (1)
+     01. Diarrhea.pdf
+── tick borne  (1)
+     01. Tick-borne Illnesses-Quiz.pdf
+── meningitis quiz  (1)
+     03. Meningitis-Quiz.pdf
+── meningitis pdf  (1)
+     03. Meningitis.pdf
+── adult vaccinations  (1)
+     05. Adult Vaccinations-Quiz.pdf
+── thalassemias quiz  (1)
+     03. Thalassemias-Quiz.pdf
+── thalassemias pdf  (1)
+     03. Thalassemias.pdf
+── thrombocytopenia quiz  (1)
+     01. Thrombocytopenia-Quiz.pdf
+── thrombocytopenia pdf  (1)
+     01. Thrombocytopenia.pdf
+── coagulopathy quiz  (1)
+     02. Coagulopathy-Quiz.pdf
+── anticoagulants pdf  (1)
+     05. Anticoagulants.pdf
+── gout pdf  (1)
+     03. Gout.pdf
+── musculoskeletalslides c  (1)
+     MusculoskeletalSlides-23C-2022-FullSlides.pdf
+── ventricular pathology  (1)
+     05. Ventricular Pathology-Quiz.pdf
+── altered mental  (1)
+     07. Altered Mental Status-Quiz.pdf
+── syncope quiz  (1)
+     10. Syncope-Quiz.pdf
+── antepartum fetal  (1)
+     04. Antepartum Fetal Surveillance-Quiz.pdf
+── teratogens quiz  (1)
+     05. Teratogens-Quiz.pdf
+── teratogens pdf  (1)
+     05. Teratogens.pdf
+── perinatal infections  (1)
+     07. Perinatal Infections-Quiz.pdf
+── abortion quiz  (1)
+     08. Abortion-Quiz.pdf
+── gestational trophoblastic  (1)
+     10. Gestational Trophoblastic Disease-Quiz.pdf
+── multiple gestation  (1)
+     12. Multiple Gestation-Quiz.pdf
+── intrapartum fetal  (1)
+     15. Intrapartum Fetal Monitoring-Quiz.pdf
+── contraception quiz  (1)
+     02. Contraception-Quiz.pdf
+── dysmenorrhea quiz  (1)
+     05. Dysmenorrhea-Quiz.pdf
+── abnormal uterine  (1)
+     06. Abnormal Uterine Bleeding-Quiz.pdf
+── vaginitis quiz  (1)
+     07. Vaginitis-Quiz.pdf
+── pelvic inflammatory  (1)
+     08. Pelvic Inflammatory Disease-Quiz.pdf
+── adnexal masses  (1)
+     11. Adnexal Masses-Quiz.pdf
+── breast masses  (1)
+     01. Breast Masses-Quiz.pdf
+── developmental milestones  (1)
+     01. Developmental Milestones-Quiz.pdf
+── adolescent medicine  (1)
+     04. Adolescent Medicine-Quiz.pdf
+── ear infections  (1)
+     05. Ear Infections and Fevers-Quiz.pdf
+── vaccination quiz  (1)
+     07. Vaccination-Quiz.pdf
+── vaccination pdf  (1)
+     07. Vaccination.pdf
+── mania quiz  (1)
+     02. Mania-Quiz.pdf
+── mania mp  (1)
+     02. Mania.mp4
+── mania pdf  (1)
+     02. Mania.pdf
+── antidepressants mp  (1)
+     01. Antidepressants.mp4
+── antidepressants pdf  (1)
+     01. Antidepressants.pdf
+── antipsychotics mp  (1)
+     02. Antipsychotics.mp4
+── antipsychotics pdf  (1)
+     02. Antipsychotics.pdf
+── bronchiectasis quiz  (1)
+     08. Bronchiectasis-Quiz.pdf
+── bronchiectasis mp  (1)
+     08. Bronchiectasis.mp4
+── fluids quiz  (1)
+     01. Fluids-Quiz.pdf
+── fluids mp  (1)
+     01. Fluids.mp4
+── hyponatremia mp  (1)
+     02. Hyponatremia.mp4
+── hypernatremia quiz  (1)
+     03. Hypernatremia-Quiz.pdf
+── hypernatremia mp  (1)
+     03. Hypernatremia.mp4
+── rpgn quiz  (1)
+     03. RPGN-Quiz.pdf
+── nephrolithiasis quiz  (1)
+     01. Nephrolithiasis-Quiz.pdf
+── hematuria quiz  (1)
+     02. Hematuria-Quiz.pdf
+── urinary infections  (1)
+     03. Urinary Infections-Quiz.pdf
+── urinary incontinence  (1)
+     04. Urinary Incontinence-Quiz.pdf
+── tubulointerstitial disorders  (1)
+     05. Tubulointerstitial Disorders-Quiz.pdf
+── rhabdomyolysis quiz  (1)
+     09. Rhabdomyolysis-Quiz.pdf
+── white coat  (1)
+     White Coat Companion 2024-2025.pdf
+
+RESIDUALES · cuestionarios sin especialidad: 13
+   Prueba final módulo 2  [47 preguntas]
+   Prueba final módulo 3 - 1  [40 preguntas]
+   Prueba final módulo 3 - 2  [43 preguntas]
+   Prueba final módulo 3 - 3  [40 preguntas]
+   Prueba final módulo 3 - 4  [42 preguntas]
+   Reconstrucción eunacom 2021 parte 1  [45 preguntas]
+   Reconstrucción eunacom 2021 parte 2  [37 preguntas]
+   Repaso módulo 1 prueba 70 preg N2  [44 preguntas]
+   ENACOM 2017  [88 preguntas]
+   EUNACOM 2013  [88 preguntas]
+   EUNACOM 2016  [82 preguntas]
+   EUNACOM 2018  [85 preguntas]
+   EUNACOM JULIO 2024 PARTE 1  [6 preguntas]

@@ -1,0 +1,62 @@
+{
+ "generado": "2026-12-10T16:31:33.945Z",
+ "arbol": {
+  "modulos": 3,
+  "secciones": 20,
+  "temas": 547,
+  "bloques": 95
+ },
+ "antes": {
+  "telegram": {
+   "total": 1132,
+   "enEspecialidad": 402,
+   "general": 730
+  },
+  "videos": {
+   "total": 886,
+   "especialidades": 22,
+   "grupos": [
+    {
+     "grupo": "ensayos",
+     "n": 10
+    },
+    {
+     "grupo": "documentos",
+     "n": 8
+    },
+    {
+     "grupo": "notas",
+     "n": 13
+    },
+    {
+     "grupo": "repasos",
+     "n": 12
+    },
+    {
+     "grupo": "recon_repasos",
+     "n": 15
+    },
+    {
+     "grupo": "pediatria_pruebas",
+     "n": 22
+    }
+   ]
+  },
+  "apuntes": {
+   "temasWeb": 544,
+   "apuntes": 544,
+   "pdfsTema": 544,
+   "videosTema": 457
+  },
+  "libroV3": {
+   "temas": 547,
+   "capitulos": 20
+  },
+  "cuestionarios": {
+   "total": 50,
+   "banco": 28,
+   "general": 13
+  },
+  "enGeneralPct": 62.9
+ }
+}

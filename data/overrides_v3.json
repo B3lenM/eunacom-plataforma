@@ -1,0 +1,72 @@
+{
+ "Eunacom2026-18": {
+  "seccionV3": "cardio",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Semiología Cardíaca (1).pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-20": {
+  "seccionV3": "cardio",
+  "capituloV3": "1. Arritmias y Paro Cardiorrespiratorio",
+  "temaV3": null,
+  "regla": "telegram: EKG resumen.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-33": {
+  "seccionV3": "cardio",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Semiología Cardíaca.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-43": {
+  "seccionV3": "cardio",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Selección diapositivas cardiología.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-181": {
+  "seccionV3": "hemato",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Hemogramas con patologías.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-535": {
+  "seccionV3": "cardio",
+  "capituloV3": "1. Arritmias y Paro Cardiorrespiratorio",
+  "temaV3": null,
+  "regla": "telegram: Manual EKG.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-536": {
+  "seccionV3": "neuro",
+  "capituloV3": "1.",
+  "temaV3": null,
+  "regla": "telegram: Tomografía de cráneo.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-634": {
+  "seccionV3": "infecto",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Resumen bacterias y antibióticos.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-1099": {
+  "seccionV3": "diabetes",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Guia de Preguntas Diabetes 2026.pdf",
+  "fuente": "sync_telegram"
+ },
+ "Eunacom2026-1972": {
+  "seccionV3": "pediatria",
+  "capituloV3": null,
+  "temaV3": null,
+  "regla": "telegram: Vacunas del Programa Nacional de Inmunizacione",
+  "fuente": "sync_telegram"
+ }
+}

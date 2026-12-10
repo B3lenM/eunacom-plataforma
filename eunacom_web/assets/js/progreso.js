@@ -1,0 +1,288 @@
+// ══════════════════════════════════════════════════════════════
+// Mi Progreso y Analítica: puntuaciones, áreas de mejora, banco de errores, respaldo
+// ══════════════════════════════════════════════════════════════
+function progAgg() {
+  // agrega respuestas y errores globales por especialidad
+  const c = cuestProg();
+  const porEsp = {};
+  Object.keys(c.resp).forEach(function (qid) {
+    const r = c.resp[qid] || {};
+    const e = r.esp || 'general';
+    porEsp[e] = porEsp[e] || { ok: 0, n: 0, mal: 0 };
+    if (r.letra) { porEsp[e].n++; if (r.ok) porEsp[e].ok++; else if (r.ok === false) porEsp[e].mal++; }
+  });
+  const areas = Object.keys(porEsp).map(function (k) {
+    const a = porEsp[k];
+    return { esp: k, ok: a.ok, n: a.n, mal: a.mal, pct: a.n ? Math.round(a.ok / a.n * 100) : 0 };
+  }).sort(function (x, y) { return x.pct - y.pct; });
+  let respondidas = 0, ok = 0;
+  Object.keys(c.resp).forEach(function (qid) { const r = c.resp[qid]; if (r.letra) { respondidas++; if (r.ok) ok++; } });
+  return { areas: areas, respondidas: respondidas, ok: ok, pct: respondidas ? Math.round(ok / respondidas * 100) : 0 };
+}
+function progHoy() {
+  const c = cuestProg();
+  const hoy = hoyISO();
+  return Object.keys(c.resp).filter(function (k) { return (c.resp[k].t || 0) >= new Date(hoy + 'T00:00:00').getTime(); }).length;
+}
+function progMejor(cid) {
+  const c = cuestProg();
+  const hs = c.hist.filter(function (h) { return h.cid === cid; });
+  if (!hs.length) return null;
+  return hs.reduce(function (a, b) { return (b.pct > a.pct ? b : a); });
+}
+function renderProgreso(tab) {
+  tab = tab || state.progTab || 'resumen';
+  state.progTab = tab;
+  setCrumb('Mi progreso y analítica');
+  const c = cuestProg();
+  const agg = progAgg();
+  const m = cuestMeta();
+  const meta = c.meta.diaria || 20;
+  const hoy = progHoy();
+  let h = '<div class="h2">' + ico('chart-line', 20) + ' Mi progreso y analítica</div>' +
+    '<div class="sub">Puntuaciones, áreas de mejora, banco de errores y respaldo de tu avance.</div>';
+  h += '<div class="chips" style="margin-bottom:16px">' +
+    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
+      .map(function (t) { return '<button class="chip' + (tab === t[0] ? ' on' : '') + '" data-ptab="' + t[0] + '">' + ico(t[2], 13) + ' ' + t[1] + '</button>'; }).join('') +
+    '<button class="btn mini soft" style="margin-left:auto" data-nav="cuest">' + ico('clipboard-list', 13) + ' Ir a cuestionarios</button></div>';
+  if (tab === 'resumen') {
+    const metaPct = Math.min(100, Math.round(hoy / meta * 100));
+    h += '<div class="cuest-hero">' +
+      '<div class="kpi"><b>' + rachaDias() + '</b><span>días de racha</span></div>' +
+      '<div class="kpi"><b>' + agg.respondidas.toLocaleString('es-CL') + '</b><span>preguntas respondidas</span></div>' +
+      '<div class="kpi"><b>' + agg.pct + '%</b><span>acierto global</span></div>' +
+      '<div class="kpi"><b>' + c.hist.length + '</b><span>cuestionarios rendidos</span></div>' +
+      '<div class="kpi"><b>' + Object.keys(c.flags).length + '</b><span>marcadas para repasar</span></div>' +
+      '<div class="kpi"><b>' + agg.areas.filter(function (a) { return a.pct < 60 && a.n >= 3; }).length + '</b><span>áreas críticas</span></div>' +
+      '<div class="kpi"><b>' + tgStats().vistos + '/' + tgStats().total + '</b><span>aportes del canal</span></div>' +
+      '</div>';
+    h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">';
+    h += '<div class="card"><h3>' + ico('target', 16) + ' Meta diaria</h3>' +
+      '<p class="sub" style="margin:8px 0">Hoy: <b>' + hoy + '</b> de <b>' + meta + '</b> preguntas</p>' +
+      '<div class="progress" style="height:10px"><i style="width:' + metaPct + '%"></i></div>' +
+      '<div class="row" style="margin-top:12px"><label style="font-size:13.5px">Meta: <input id="metaDia" type="number" min="5" max="300" value="' + meta + '" style="width:90px;padding:7px 10px;border-radius:10px;border:1px solid var(--line)"></label>' +
+      '<button class="btn mini" id="metaGo">Guardar</button>' + (hoy >= meta ? '<span class="pill ok">¡Meta cumplida!</span>' : '<span class="pill">Faltan ' + (meta - hoy) + '</span>') + '</div></div>';
+    h += '<div class="card"><h3>' + ico('flame', 16) + ' Constancia (14 días)</h3><div id="chartRacha" style="margin-top:8px"><canvas class="chart" id="cvRacha" height="150"></canvas></div></div>';
+    h += '<div class="card"><h3>' + ico('pie-chart', 16) + ' Distribución de respuestas</h3><div id="chartDonut" style="margin-top:8px"><canvas class="chart" id="cvDonut" height="180"></canvas></div></div>';
+    h += '<div class="card"><h3>' + ico('trending-down', 16) + ' Tus 5 áreas más débiles</h3>';
+    agg.areas.slice(0, 5).forEach(function (a) {
+      const cls = a.pct < 60 ? 'crit' : a.pct <= 75 ? 'med' : 'bien';
+      h += '<div class="area-row"><span class="nm">' + esc(espNombre(a.esp)) + '</span><div class="area-bar"><i class="' + cls + '" style="width:' + a.pct + '%"></i></div><span class="pill">' + a.pct + '%</span>' +
+        '<button class="btn mini soft" data-nav="cuestcfg|@errores">Practicar</button></div>';
+    });
+    if (!agg.areas.length) h += '<p class="sub">Aún no hay datos: responde tu primer cuestionario.</p>';
+    h += '</div></div>';
+  }
+  if (tab === 'historial') {
+    h += '<div class="card"><div class="h2" style="font-size:17px">' + ico('list-checks', 16) + ' Historial de cuestionarios</div>';
+    if (!c.hist.length) h += '<div class="empty">Todavía no has rendido ningún cuestionario.</div>';
+    else {
+      h += '<div style="overflow-x:auto"><table class="hist-table"><thead><tr><th>Cuestionario</th><th>Fecha</th><th>Modo</th><th>Puntaje</th><th>%</th><th>Tiempo</th><th>Estado</th><th>Mejor</th><th></th></tr></thead><tbody>';
+      c.hist.forEach(function (x) {
+        const mejor = progMejor(x.cid);
+        const f = new Date(x.fecha);
+        const fecha = f.toLocaleDateString('es-CL') + ' ' + f.toLocaleTimeString('es-CL').slice(0, 5);
+        h += '<tr><td><b>' + esc(x.nombre) + '</b></td><td>' + fecha + '</td>' +
+          '<td><span class="pill ' + (x.modo === 'simulacro' ? 'peach' : 'lav') + '">' + (x.modo === 'simulacro' ? 'Simulacro' : 'Estudio') + '</span></td>' +
+          '<td>' + x.ok + ' / ' + x.total + '</td><td><b>' + x.pct + '%</b></td>' +
+          '<td>' + Math.floor(x.seg / 60) + ' min ' + (x.seg % 60) + ' s</td>' +
+          '<td><span class="pill ' + (x.aprobado ? 'ok' : 'peach') + '">' + (x.aprobado ? 'Aprobado' : 'Por reforzar') + '</span></td>' +
+          '<td>' + (mejor ? mejor.pct + '%' : '—') + '</td>' +
+          '<td class="row" style="gap:6px"><button class="btn mini ghost" data-ver="' + esc(x.id) + '">Revisión</button>' +
+          '<button class="btn mini soft" data-nav="cuestcfg|' + esc(x.cid) + '">Reintentar</button>' +
+          '<button class="btn mini soft" data-nav="cuestcfg|@errores">Errores</button></td></tr>';
+      });
+      h += '</tbody></table></div>';
+    }
+    h += '</div>';
+  }
+  if (tab === 'areas') {
+    h += '<div class="card" style="margin-bottom:16px"><div class="h2" style="font-size:17px">' + ico('activity', 16) + ' Dominio por especialidad</div>' +
+      '<p class="sub">Ordenado de menor a mayor rendimiento. <span class="pill peach">menos de 60% área crítica</span> <span class="pill">60–75% en proceso</span> <span class="pill ok">más de 75% dominada</span></p>';
+    if (!agg.areas.length) h += '<div class="empty">Responde preguntas para ver tu diagnóstico.</div>';
+    agg.areas.forEach(function (a) {
+      const cls = a.pct < 60 ? 'crit' : a.pct <= 75 ? 'med' : 'bien';
+      const tag = a.pct < 60 ? 'Área crítica' : a.pct <= 75 ? 'En proceso' : 'Dominada';
+      h += '<div class="area-row"><span class="nm">' + esc(espNombre(a.esp)) + '</span>' +
+        '<div class="area-bar"><i class="' + cls + '" style="width:' + a.pct + '%"></i></div>' +
+        '<span class="pill ' + (a.pct < 60 ? 'peach' : a.pct <= 75 ? '' : 'ok') + '">' + a.pct + '% · ' + tag + '</span>' +
+        '<span class="pill">' + a.ok + '/' + a.n + '</span>' +
+        '<button class="btn mini soft" data-nav="cuestcfg|@errores">Practicar mis errores</button>' +
+        '<button class="btn mini ghost" data-nav="sec|' + esc(a.esp) + '">Ir al estudio</button></div>';
+    });
+    h += '</div>' +
+      '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">' +
+      '<div class="card"><h3>' + ico('bar-chart-3', 16) + ' Rendimiento por especialidad</h3><canvas class="chart" id="cvBarras" height="260"></canvas></div>' +
+      '<div class="card"><h3>' + ico('radar', 16) + ' Perfil de dominio</h3><canvas class="chart" id="cvRadar" height="260"></canvas></div></div>';
+  }
+  if (tab === 'banco') {
+    const errIds = Object.keys(c.err).filter(function (k) { return (c.err[k] || {}).veces > 0; });
+    const marcadas = Object.keys(c.flags).filter(function (k) { return c.flags[k]; });
+    const idx = cuestIdxMap();
+    h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">';
+    h += '<div class="card"><h3>' + ico('target', 16) + ' Banco de errores (' + errIds.length + ')</h3>' +
+      '<p class="sub">Se alimenta solo con lo que fallaste; al acertarla en un repaso posterior se limpia automáticamente.</p>' +
+      '<div class="row" style="margin-bottom:10px">' +
+      (errIds.length ? '<button class="btn" data-nav="cuestcfg|@errores">Practicar los ' + errIds.length + '</button>' +
+        '<button class="btn mini soft" id="errClean">Marcar todos como repasados</button>' : '<span class="pill ok">Sin errores pendientes</span>') + '</div>';
+    errIds.slice(0, 12).forEach(function (qid) {
+      const it = idx[qid]; if (!it) return;
+      h += '<div class="area-row"><span class="nm" style="font-weight:500;font-size:13px">' + esc(it.q.enunciado.slice(0, 82)) + '…</span>' +
+        '<span class="pill peach">' + (c.err[qid].veces || 1) + ' fallo(s)</span>' +
+        '<span class="pill lav">' + esc(espNombre(it.q.especialidad)) + '</span>' +
+        '<button class="btn mini ghost" data-revisar="' + esc(qid) + '">Ver</button></div>';
+    });
+    h += '</div>';
+    h += '<div class="card"><h3>' + ico('flag', 16) + ' Preguntas marcadas (' + marcadas.length + ')</h3>' +
+      '<p class="sub">Marca con <span class="kbd">F</span> durante la práctica para volver a ellas.</p>' +
+      '<div class="row" style="margin-bottom:10px">' + (marcadas.length ? '<button class="btn" data-nav="cuestcfg|@marcadas">Practicar las ' + marcadas.length + '</button>' : '<span class="pill">Ninguna marcada</span>') + '</div>';
+    marcadas.slice(0, 12).forEach(function (qid) {
+      const it = idx[qid]; if (!it) return;
+      h += '<div class="area-row"><span class="nm" style="font-weight:500;font-size:13px">' + esc(it.q.enunciado.slice(0, 82)) + '…</span>' +
+        '<span class="pill lav">' + esc(espNombre(it.q.especialidad)) + '</span>' +
+        '<button class="btn mini ghost" data-revisar="' + esc(qid) + '">Ver</button></div>';
+    });
+    h += '</div></div>';
+    h += '<div class="card" style="margin-top:16px"><h3>' + ico('notebook-pen', 16) + ' Mis notas de estudio (' + Object.keys(c.notas).length + ')</h3>';
+    const nk = Object.keys(c.notas);
+    if (!nk.length) h += '<p class="sub">Aún no escribes notas por pregunta.</p>';
+    nk.slice(0, 20).forEach(function (qid) {
+      const it = idx[qid];
+      h += '<div class="area-row"><span class="nm" style="font-weight:500;font-size:13px">' + esc((it ? it.q.enunciado.slice(0, 68) : qid) + '…') + '</span>' +
+        '<span class="pill lav">' + esc(c.notas[qid].slice(0, 70)) + '</span></div>';
+    });
+    h += '</div>';
+  }
+  if (tab === 'datos') {
+    const bytes = JSON.stringify(PROG).length;
+    h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">' +
+      '<div class="card"><h3>' + ico('download', 16) + ' Respaldo portátil</h3>' +
+      '<p class="sub">Exporta todo tu progreso (cuestionarios, notas, marcadas, errores, videos vistos, PDFs leídos) a un archivo <b>.json</b> y restáuralo en otro navegador o computador.</p>' +
+      '<div class="row"><button class="btn" id="expAll">' + ico('download', 14) + ' Exportar mi progreso (.json)</button>' +
+      '<label class="btn soft" style="cursor:pointer">' + ico('upload', 14) + ' Importar respaldo (.json)<input id="impFile" type="file" accept="application/json,.json" style="display:none"></label></div>' +
+      '<p class="sub" style="margin-top:10px">Tamaño actual del progreso: <b>' + (bytes / 1024).toFixed(1) + ' KB</b></p></div>' +
+      '<div class="card"><h3>' + ico('shield-alert', 16) + ' Reiniciar estadísticas</h3>' +
+      '<p class="sub">Borra puntajes, historial, banco de errores y notas. También puedes reiniciar todo el avance de la plataforma.</p>' +
+      '<div class="row"><button class="btn soft" id="rstCuest">' + ico('rotate-ccw', 14) + ' Reiniciar solo cuestionarios</button>' +
+      '<button class="btn soft" id="rstAll">' + ico('trash-2', 14) + ' Reiniciar todo</button></div></div>' +
+      '<div class="card"><h3>' + ico('info', 16) + ' Resumen del progreso</h3><table class="t">' +
+      '<tr><td>Preguntas respondidas</td><td><b>' + agg.respondidas + '</b></td></tr>' +
+      '<tr><td>Acierto global</td><td><b>' + agg.pct + '%</b></td></tr>' +
+      '<tr><td>Cuestionarios rendidos</td><td><b>' + c.hist.length + '</b></td></tr>' +
+      '<tr><td>Errores en banco</td><td><b>' + Object.keys(c.err).filter(function (k) { return (c.err[k] || {}).veces > 0; }).length + '</b></td></tr>' +
+      '<tr><td>Notas guardadas</td><td><b>' + Object.keys(c.notas).length + '</b></td></tr>' +
+      '<tr><td>Videos vistos</td><td><b>' + Object.keys(PROG.videos || {}).length + '</b></td></tr>' +
+      '<tr><td>PDFs leídos</td><td><b>' + Object.keys(PROG.pdfRead || {}).length + '</b></td></tr>' +
+      '<tr><td>Aportes de Telegram revisados</td><td><b>' + tgStats().vistos + ' / ' + tgStats().total + '</b></td></tr>' +
+      '</table></div></div>';
+  }
+  $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
+  refreshIcons();
+  $$('[data-ptab]').forEach(function (b) { b.onclick = function () { renderProgreso(b.getAttribute('data-ptab')); }; });
+  $$('[data-ver]').forEach(function (b) { b.onclick = function () { state.cuestHistId = b.getAttribute('data-ver'); navigate('res'); }; });
+  $$('[data-revisar]').forEach(function (b) { b.onclick = function () { cuestVerPregunta(b.getAttribute('data-revisar')); }; });
+  const mg = $('#metaGo');
+  if (mg) mg.onclick = function () { const v = +($('#metaDia') || {}).value || 20; cuestProg().meta.diaria = v; save(); renderProgreso('resumen'); };
+  const ec = $('#errClean');
+  if (ec) ec.onclick = function () { const cc = cuestProg(); Object.keys(cc.err).forEach(function (k) { cc.err[k] = { veces: 0 }; }); save(); renderProgreso('banco'); };
+  const ex = $('#expAll'); if (ex) ex.onclick = function () { exportarProgreso(); };
+  const im = $('#impFile'); if (im) im.onchange = function (e) { importarProgreso(e.target.files[0]); };
+  const rc = $('#rstCuest');
+  if (rc) rc.onclick = function () {
+    if (confirm('¿Borrar historial, errores, notas y marcadas de cuestionarios? No se puede deshacer.')) {
+      PROG.cuest = { hist: [], resp: {}, flags: {}, tach: {}, notas: {}, err: {}, resalt: {}, racha: {}, run: null, meta: { diaria: 20 } };
+      save(); renderProgreso('datos');
+    }
+  };
+  const ra = $('#rstAll');
+  if (ra) ra.onclick = function () {
+    if (confirm('¿Reiniciar TODO el progreso (cuestionarios, videos, libro, exámenes)? No se puede deshacer.')) {
+      PROG = { seen: {}, fav: {}, quiz: {}, exams: {}, fc: {}, rec: {}, videos: {}, hecho: {}, pdf: {}, pdfRead: {}, tema: {}, tg: {} };
+      save(); renderProgreso('datos');
+    }
+  };
+  dibujarGraficos(tab);
+}
+
+// ── respaldo portátil ──
+function exportarProgreso() {
+  const payload = {
+    app: 'eunacom-web', version: 1, exportado: new Date().toISOString(),
+    progreso: PROG,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'eunacom-progreso-' + hoyISO() + '.json';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function () { URL.revokeObjectURL(a.href); }, 3000);
+}
+function importarProgreso(file) {
+  if (!file) return;
+  const rd = new FileReader();
+  rd.onload = function () {
+    try {
+      const data = JSON.parse(rd.result);
+      const p = data && (data.progreso || data);
+      if (!p || typeof p !== 'object') throw new Error('formato inválido');
+      if (!confirm('Se reemplazará el progreso actual por el del respaldo (' + Object.keys(p.cuest && p.cuest.hist || []).length + ' cuestionarios). ¿Continuar?')) return;
+      PROG = p;
+      ['seen', 'fav', 'quiz', 'exams', 'fc', 'rec', 'videos', 'hecho', 'pdf', 'pdfRead', 'tema'].forEach(function (k) { if (!PROG[k]) PROG[k] = {}; });
+      save();
+      alert('Respaldo importado correctamente.');
+      renderProgreso('datos');
+    } catch (e) {
+      alert('No se pudo importar el archivo: ' + e.message);
+    }
+  };
+  rd.readAsText(file);
+}
+// ── gráficos (Chart.js, paleta pastel) ──
+function pastel(i) {
+  const pal = ['#E598B2', '#C3A8E0', '#F0B48C', '#9FD3B8', '#F2A8B8', '#A8C8E8', '#E0CFA8', '#B8A8E0'];
+  return pal[i % pal.length];
+}
+function dibujarGraficos(tab) {
+  if (typeof Chart === 'undefined') return;
+  const agg = progAgg();
+  const c = cuestProg();
+  const grid = { color: 'rgba(120,72,92,.08)' }, ticks = { color: '#6E5A65', font: { size: 11 } };
+  if (tab === 'resumen') {
+    const cv = document.getElementById('cvRacha');
+    if (cv) {
+      const dias = [], vals = [];
+      for (let i = 13; i >= 0; i--) {
+        const d = new Date(); d.setDate(d.getDate() - i);
+        const iso = d.toISOString().slice(0, 10);
+        dias.push(d.toLocaleDateString('es-CL', { day: '2-digit', month: '2-digit' }));
+        vals.push(c.racha[iso] || 0);
+      }
+      new Chart(cv, { type: 'bar', data: { labels: dias, datasets: [{ label: 'Preguntas respondidas', data: vals, backgroundColor: '#E598B2', borderRadius: 6, maxBarThickness: 22 }] },
+        options: { plugins: { legend: { display: false } }, scales: { x: { grid: { display: false }, ticks: ticks }, y: { beginAtZero: true, grid: grid, ticks: ticks } } } });
+    }
+    const dv = document.getElementById('cvDonut');
+    if (dv) {
+      const top = agg.areas.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 6);
+      new Chart(dv, { type: 'doughnut', data: { labels: top.map(function (a) { return espNombre(a.esp); }),
+        datasets: [{ data: top.map(function (a) { return a.n; }), backgroundColor: top.map(function (_, i) { return pastel(i); }), borderColor: '#fff', borderWidth: 2 }] },
+        options: { plugins: { legend: { position: 'bottom', labels: { color: '#6E5A65', font: { size: 11 }, boxWidth: 12 } } }, cutout: '58%' } });
+    }
+  }
+  if (tab === 'areas') {
+    const bv = document.getElementById('cvBarras');
+    if (bv) {
+      const a = agg.areas.slice(0, 12);
+      new Chart(bv, { type: 'bar', data: { labels: a.map(function (x) { return espNombre(x.esp); }),
+        datasets: [{ label: '% de acierto', data: a.map(function (x) { return x.pct; }),
+          backgroundColor: a.map(function (x) { return x.pct < 60 ? '#E88AA6' : x.pct <= 75 ? '#E9B57F' : '#8FC7A8'; }), borderRadius: 8, maxBarThickness: 24 }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: {} } }, scales: { x: { beginAtZero: true, max: 100, grid: grid, ticks: ticks }, y: { grid: { display: false }, ticks: ticks } } } });
+    }
+    const rv = document.getElementById('cvRadar');
+    if (rv) {
+      const a = agg.areas.slice(0, 9);
+      new Chart(rv, { type: 'radar', data: { labels: a.map(function (x) { return espNombre(x.esp); }),
+        datasets: [{ label: 'Dominio', data: a.map(function (x) { return x.pct; }), backgroundColor: 'rgba(229,152,178,.28)', borderColor: '#E598B2', pointBackgroundColor: '#D47A99', borderWidth: 2 }] },
+        options: { plugins: { legend: { display: false } }, scales: { r: { beginAtZero: true, max: 100, grid: { color: 'rgba(120,72,92,.12)' }, angleLines: { color: 'rgba(120,72,92,.12)' }, pointLabels: { color: '#6E5A65', font: { size: 10 } }, ticks: { display: false } } } } });
+    }
+  }
+}

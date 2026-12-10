@@ -1,0 +1,92 @@
+{
+ "https://docs.google.com/forms/d/e/1FAIpQLSd8Qe82bfwz7gP3OPlP4bLey-xMt9ZCvtgyc0JYajHW77bGYg/viewform": {
+  "id": "gform-prueba-diagnostica-reconstruccion-eunacom-2018-limite-de-t",
+  "nombre": "Prueba diagnóstica: Reconstrucción Eunacom 2018 Límite de tiempo: 4 horas, Pregunta 90 des",
+  "nPreguntas": 180,
+  "requiereAcceso": false
+ },
+ "https://docs.google.com/forms/d/e/1FAIpQLSfsOvl5KrgFOiwNbz6Viq6Jl0qsblW7eBzDnx2ZHMQBYcyOiQ/viewform": {
+  "id": "gform-3-cuestionario-diabetes-3-intentos-15-minutos-aprobacion-5",
+  "nombre": "3. Cuestionario diabetes: 3 Intentos 15 minutos aprobación 51 a 100%",
+  "nPreguntas": 14,
+  "requiereAcceso": false
+ },
+ "https://docs.google.com/forms/d/e/1FAIpQLSeVuCjVWENqloXjAXxKocAGfkudiD6epqvF3TXKvX_2YjYmYA/viewform": {
+  "id": "gform-julio-2024",
+  "nombre": "Julio 2024",
+  "nPreguntas": 89,
+  "requiereAcceso": false
+ },
+ "https://docs.google.com/forms/d/e/1FAIpQLSebKFaMak3T7BGgAKPIvh1Jt8oPY4TLD2vKhQmVMuIiJJ-xnA/viewform": {
+  "id": "gform-julio-2024-2",
+  "nombre": "Julio 2024 2",
+  "nPreguntas": 90,
+  "requiereAcceso": false
+ },
+ "https://forms.gle/b8GNnTzHiTogjYhMA": {
+  "id": "gform-examen-seccion-diabetes-seccionnombre",
+  "nombre": "Formulario no accesible #5",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/HjJ1dTZjpmtW6SPq5": {
+  "id": "gform-examen-seccion-diabetes-seccionnombre",
+  "nombre": "Formulario no accesible #6",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/bQNgWMAnxpFESBs76": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #7",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/TuhHhF76eN8kNSbi9": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #8",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/XstrKP4bbTQeGrYT9": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #9",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/iJoGmgezHYWBv8n8A": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #10",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/cAxA1xmysa4x3iNP8": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #11",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/qjDM3shpR4gqmez89": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #12",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/kahKdVw6BcRTPzXN8": {
+  "id": "gform-examen-seccion-respiratorio-seccionno",
+  "nombre": "Formulario no accesible #13",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/JuLXtBMLa74jWGDa6": {
+  "id": "gform-examen-seccion-gastro-seccionnombre",
+  "nombre": "Formulario no accesible #14",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ },
+ "https://forms.gle/RyCQx5iSi7Z2pZa76": {
+  "id": "gform-examen-seccion-gastro-seccionnombre",
+  "nombre": "Formulario no accesible #15",
+  "nPreguntas": 0,
+  "requiereAcceso": true
+ }
+}

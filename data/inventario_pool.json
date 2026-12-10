@@ -1,0 +1,26 @@
+{
+ "totalBruto": 9935,
+ "totalUnicas": 7943,
+ "porTipoBruto": {
+  "ensayo": 338,
+  "prueba_especialidad": 476,
+  "prueba_pediatria": 420,
+  "reconstruccion": 349,
+  "repaso": 204,
+  "banco": 6459,
+  "form": 373,
+  "pdf": 1316
+ },
+ "porTipoUnicas": {
+  "ensayo": 333,
+  "prueba_pediatria": 238,
+  "reconstruccion": 347,
+  "repaso": 202,
+  "banco": 6317,
+  "form": 236,
+  "pdf": 4,
+  "prueba_especialidad": 266
+ },
+ "conClave": 7425,
+ "conExplicacion": 7562
+}

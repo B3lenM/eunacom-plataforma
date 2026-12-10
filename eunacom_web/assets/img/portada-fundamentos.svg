@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400" role="img" aria-label="Fundamentos · ciencias básicas">
+  <defs>
+    <linearGradient id="fgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9FA"/>
+      <stop offset=".5" stop-color="#FCEBF0"/>
+      <stop offset="1" stop-color="#F3EEFA"/>
+    </linearGradient>
+    <linearGradient id="fgAc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9D8E3"/>
+      <stop offset="1" stop-color="#D47A99"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#fgBg)"/>
+  <rect x="16" y="16" width="268" height="368" rx="18" fill="none" stroke="#E598B2" stroke-opacity=".35"/>
+  <!-- doble hélice -->
+  <g stroke="url(#fgAc)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".95">
+    <path d="M96 96c34 26 74 26 108 0"/>
+    <path d="M96 140c34-26 74-26 108 0"/>
+    <path d="M96 184c34 26 74 26 108 0"/>
+    <path d="M96 228c34-26 74-26 108 0"/>
+    <path d="M96 272c34 26 74 26 108 0"/>
+  </g>
+  <g stroke="#D47A99" stroke-opacity=".45" stroke-width="4" stroke-linecap="round">
+    <path d="M118 106v28"/><path d="M146 100v40"/><path d="M174 106v28"/>
+    <path d="M118 196v28"/><path d="M146 190v40"/><path d="M174 196v28"/>
+  </g>
+  <!-- célula -->
+  <circle cx="150" cy="320" r="34" fill="none" stroke="url(#fgAc)" stroke-width="6"/>
+  <circle cx="150" cy="320" r="12" fill="#E598B2" fill-opacity=".55"/>
+  <text x="150" y="58" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="600" fill="#2D1F27">Fundamentos</text>
+  <text x="150" y="376" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="600" letter-spacing="2" fill="#B08C9B">CIENCIAS BÁSICAS</text>
+</svg>

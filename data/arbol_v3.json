@@ -1,0 +1,4665 @@
+{
+ "modulos": 3,
+ "capitulos": 20,
+ "temas": 547,
+ "caps": {
+  "cardiologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Cardiologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_01_Cardiologia",
+   "nPdfs": 47,
+   "temas": [
+    "Fibrilación Auricular de Reciente Comienzo",
+    "Flutter Auricular",
+    "Taquicardia Paroxística Supraventricular",
+    "Taquicardia Ventricular y Canalopatías",
+    "Extrasístoles",
+    "Angina Crónica",
+    "Dolor Torácico",
+    "Electrocardiograma en Síndrome Coronario Agudo",
+    "Marcadores de Isquemia Miocárdica",
+    "Síndrome Coronario Agudo",
+    "Manejo de Urgencias en Arritmias",
+    "Complicaciones Mecánicas del Infarto Miocárdico",
+    "Arritmias en el Infarto",
+    "Infarto del Ventrículo Derecho",
+    "Insuficiencia Cardíaca: Generalidades",
+    "Insuficiencia Cardíaca: Tratamiento",
+    "Cardiopatía Coronaria",
+    "Cor Pulmonale",
+    "Valvulopatías Generalidades",
+    "Valvulopatías Izquierdas",
+    "Valvulopatías Derechas",
+    "Paro Cardiorespiratorio",
+    "Miocardiopatías",
+    "Foramen Oval Permeable",
+    "Soplo Funcional",
+    "Enfermedades del Pericardio",
+    "Miocarditis Aguda",
+    "Fiebre Reumática",
+    "Clasificación de Shock",
+    "Cardiopatías Congénitas",
+    "Cardiopatías Congénitas Semiología",
+    "Disección Aórtica",
+    "RCP - Reanimación Cardiopulmonar",
+    "Aneurisma de Aorta Abdominal",
+    "Isquemia Aguda de Extremidades Inferiores",
+    "Isquemia Crónica de Extremidades Inferiores",
+    "Estenosis Carotídea",
+    "Trombosis Venosa Profunda",
+    "Tromboembolismo Pulmonar",
+    "Tromboembolismo Pulmonar Masivo",
+    "Insuficiencia Venosa de Extremidades Inferiores",
+    "Bradiarritmias y Bloqueos Cardíacos",
+    "Fibrilación Auricular",
+    "Fibrilación Auricular: Antiarrítmicos",
+    "Fármacos Anticoagulantes",
+    "Fibrilación Auricular: Manejo",
+    "Fibrilación Auricular Crónica"
+   ]
+  },
+  "diabetes": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Diabetes",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_02_Diabetes",
+   "nPdfs": 24,
+   "temas": [
+    "Control de la Diabetes en el Embarazo",
+    "Indicaciones de Insulina",
+    "Diabetes e Hipertensión Arterial",
+    "Nefropatía Diabética",
+    "Ejercicio y Diabetes",
+    "Retinopatía Diabética",
+    "Pie Diabético",
+    "Neuropatía Diabética",
+    "Cetoacidosis Diabética vs Estado Hiperosmolar",
+    "Tratamiento de la CAD y el Estado Hiperosmolar",
+    "Tipos de Diabetes",
+    "Hipoglicemias - Generalidades",
+    "Causas de Hipoglicemias",
+    "Tratamiento de las Dislipidemias",
+    "Miopatías por Estatinas",
+    "Dislipidemias Genéticas",
+    "Diagnostico de Diabetes",
+    "Diabetes en el Embarazo",
+    "Insulinoterapia",
+    "Ajustes de Insulina",
+    "Objetivos del Control Metabolico",
+    "Hipoglucemiantes Orales",
+    "Tratamiento de la Diabetes Mellitus Tipo 2",
+    "Tratamiento de la Diabetes en Embarazadas"
+   ]
+  },
+  "endocrinologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Endocrinologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_03_Endocrinologia",
+   "nPdfs": 16,
+   "temas": [
+    "Enfermedad de Basedow-Graves Neonatal",
+    "Nódulo Tiroideo",
+    "Amenorrea",
+    "Manejo del Cáncer de Tiroides",
+    "Tiroiditis",
+    "Síndrome de Cushing",
+    "Insuficiencia Suprarrenal",
+    "Eje Hipotalámico-Hipofisiario",
+    "Hipopituitarismo",
+    "Generalidades de Fisiología Tiroidea",
+    "Hipotiroidismo",
+    "Hipotiroidismo Subclínico",
+    "Coma Mixedematoso",
+    "Hipotiroidismo Congénito",
+    "Hipotiroidismo en el Embarazo",
+    "Hipertiroidismo"
+   ]
+  },
+  "gastroenterologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Gastroenterologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_04_Gastroenterologia",
+   "nPdfs": 23,
+   "temas": [
+    "Ictericia",
+    "Hepatitis Aguda y Crónica",
+    "Daño Hepático Crónico",
+    "Lesiones Hep ticas",
+    "Abdomen Agudo",
+    "Patolog a Biliar",
+    "Abdomen Agudo de Origen Vascular",
+    "Hernia Hiatal Hernia Diafragm tica y Tumores del Mediastino",
+    "Patolog a Perianal",
+    "Trauma Abdominal y Tor cico",
+    "Trastornos Digestivos Funcionales",
+    "Cuerpo Extra o Digestivo",
+    "Diarrea en Ni os",
+    "Reflujo del Lactante Dolor Abdominal Cr nico en Ni os Constipaci n y Fecaloma",
+    "Cirug a Pedi trica",
+    "Diarrea Aguda, Crónica y Constipación",
+    "Malabsorción Intestinal, Enfermedad Celíaca e Intolerancia a la Lactosa",
+    "Enfermedad Inflamatoria Intestinal",
+    "Hemorragias Digestivas",
+    "Disfagia",
+    "RGE, Úlcera Gastroduodenal, Dispepsia Funcional y H. pylori",
+    "Úlcera Perforada, Perforación Esofágica e Ingesta de Soda Cáustica",
+    "Cáncer de Esófago, Gástrico, Colon y Recto"
+   ]
+  },
+  "hematologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Hematologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_05_Hematologia",
+   "nPdfs": 18,
+   "temas": [
+    "Anemia en Niños",
+    "Alteraciones de la Hemostasia",
+    "Púrpura",
+    "Púrpura Trombocitopénica Inmune (PTI)",
+    "Púrpura Trombocitopénica Trombótica (PTT)",
+    "Púrpura de Schonlein-Henoch",
+    "Patologías Genéticas de la Hemostasia Primaria",
+    "Hemofilia",
+    "Coagulación Intravascular Diseminada (CID)",
+    "Anemia: Generalidades",
+    "Perfil de Hierro",
+    "Anemia Ferropénica",
+    "Anemia por Enfermedades Crónicas",
+    "Anemia Hemolítica",
+    "Anemia por Déficit de Vitamina B12 y Folatos",
+    "Hemoglobinopatías",
+    "Anemia en Insuficiencia Renal Crónica",
+    "Transfusión en Anemias"
+   ]
+  },
+  "infectologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Infectologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_06_Infectologia",
+   "nPdfs": 24,
+   "temas": [
+    "Amigdalitis, Difteria y Anginas Infecciosas",
+    "Chagas, Malaria, Dengue, Zika, Chikungunya, Fiebre Amarilla y Hanta",
+    "Enfermedades de Transmisión Sexual - Primera Parte",
+    "Enfermedades de Transmisión Sexual - Segunda Parte",
+    "Exantemas - Primera Parte",
+    "Exantemas - Segunda Parte",
+    "Brucelosis, Leptospirosis, Bartonelosis, Fiebre Tifoidea y Fiebre Paratifoidea",
+    "Intoxicación Alimentaria, Diarrea y Microorganismos, Cólera",
+    "Varicela y Herpes Zóster",
+    "VIH",
+    "Sepsis",
+    "Infecciones Oportunistas",
+    "Parasitosis - Primera Parte",
+    "Parasitosis - Segunda Parte",
+    "Tuberculosis",
+    "Infección de Piel y Partes Blandas",
+    "Manejo de Contactos",
+    "Síndrome Mononucleósico, Síndrome Retroviral Agudo y TORCH",
+    "Meningitis",
+    "Infecciones Intrahospitalarias y Aislamientos",
+    "Rabia y Tétanos",
+    "Fiebre sin Foco y Fiebre de Origen Desconocido",
+    "Adenitis Infecciosa, Adenitis Submandibular y Flemón del Piso de la Boca",
+    "Ántrax o Carbunco"
+   ]
+  },
+  "nefrologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Nefrologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_07_Nefrologia",
+   "nPdfs": 26,
+   "temas": [
+    "Glomerulonefritis y Síndrome Nefrítico",
+    "Tipos de Glomerulonefritis",
+    "Casos de Glomerulonefritis",
+    "Nefritis Intersticial",
+    "Síndrome Nefrótico",
+    "Síndrome Nefrótico - Patologías Específicas",
+    "Síndrome Polidípsico Poliúrico",
+    "SIADH (Síndrome de Secreción Inadecuada de ADH)",
+    "Trastornos Hidroelectrolíticos",
+    "Alteraciones del Sodio - Manejo",
+    "Conceptos de Nefrología",
+    "Alteraciones del Potasio - Manejo",
+    "Alteraciones del Calcio",
+    "Manejo de las Alteraciones del Calcio",
+    "Diuréticos",
+    "Sueroterapia",
+    "Hipertensión Arterial",
+    "Antihipertensivos",
+    "Insuficiencia Renal Aguda o Crónica",
+    "Insuficiencia Renal Aguda",
+    "Necrosis Tubular Aguda",
+    "Cilindros en Sedimento Urinario",
+    "Síndrome Hemolítico Urémico (SHU)",
+    "Insuficiencia Renal Crónica",
+    "Hipertensión e Hipervolemia en la Insuficiencia Renal Crónica",
+    "Hiperparatiroidismo Secundario a la Insuficiencia Renal Crónica"
+   ]
+  },
+  "neurologiaygeriatria": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Neurologia y Geriatria",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_08_Neurologia_y_Geriatria",
+   "nPdfs": 11,
+   "temas": [
+    "Polineuropat as Neuralgias y Neuropat as por Atrapamiento",
+    "S ndromes Motores",
+    "Demencia y Delirium",
+    "Traumatismo Encéfalo Craneano (TEC)",
+    "Trastornos del Sueño",
+    "Compromiso de Conciencia Apraxias Agnosias y Afasias",
+    "Accidente Vascular Encef lico AVE",
+    "Cefalea Tumor Cerebral y Hemorragia Subaracnoidea",
+    "Cefaleas Cr nicas",
+    "ELA y Esclerosis M ltiple",
+    "Convulsiones Epilepsia y Estatus Convulsivo"
+   ]
+  },
+  "respiratorio": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Respiratorio",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_09_Respiratorio",
+   "nPdfs": 67,
+   "temas": [
+    "Coqueluche",
+    "Manejo de contactos de coqueluche",
+    "Neumonía adquirida en la comunidad",
+    "Tratamiento en las neumonías",
+    "Absceso pulmonar",
+    "Neumonía atípica",
+    "Neumonía por Pneumocystis jirovecii",
+    "Neumonía viral",
+    "Radiografías de tórax en infecciones respiratorias",
+    "Síndrome de Apnea Hipopnea Obstructiva del Sueño (SAHOS)",
+    "Infecciones Respiratorias Altas",
+    "Intoxicación por Monóxido de Carbono",
+    "Asfixia por Inmersión",
+    "Asma: Clínica y Diagnóstico",
+    "Tratamiento Farmacológico del Asma",
+    "Manejo Crónico del Asma",
+    "Manejo de la Crisis Asmática",
+    "Enfermedad Pulmonar Obstructiva Crónica (EPOC)",
+    "Manejo del EPOC",
+    "Manejo del EPOC Descompensado",
+    "Diferencias entre EPOC y Asma",
+    "Influenza",
+    "Espirometría",
+    "Ejercicios de Espirometría",
+    "Gasometría Arterial - Parte 1: Función Respiratoria",
+    "Gasometría Arterial - Parte 2: Equilibrio Ácido-Base",
+    "Ejercicios de Ácido-Base",
+    "Trombosis Venosa Profunda",
+    "Tromboembolismo Pulmonar",
+    "Tromboembolismo Pulmonar Masivo",
+    "Detalles de Tromboembolia Pulmonar",
+    "Insuficiencia Venosa y Várices",
+    "COVID-19",
+    "Derrame Pleural",
+    "N dulo Pulmonar C ncer Pulmonar Bronquitis Cr nica Bronquiectasias y Hemoptisis",
+    "Neumot rax Trauma de T rax Hemot rax y Mediastinitis",
+    "Enfermedades Intersticiales Neumoconiosis Hipertensi n Pulmonar y Cor Pulmonale",
+    "Tuberculosis",
+    "Tabaquismo",
+    "Amigdalitis Aguda",
+    "Amigdalitis Aguda",
+    "Complicaciones de la Amigdalitis Pult cea",
+    "Amigdalectom a",
+    "Otras infecciones respiratorias virales",
+    "Hipertrofia de Adenoides",
+    "Respirador Bucal",
+    "C ncer de Cabeza y Cuello",
+    "C ncer de Faringe y Laringe",
+    "C ncer Nasosinusal y de Boca",
+    "Generalidades de Cuerpo Extrano",
+    "Generalidades de Cuerpo Extrano",
+    "Estridor Congenito",
+    "Disfonias Cronicas",
+    "Laringitis Aguda",
+    "Síndrome bronquial obstructivo",
+    "Otras Causas de Disfonia Aguda",
+    "Sinusitis",
+    "Rinitis",
+    "Rinitis",
+    "Manejo de la Rinitis Alergica",
+    "Prick Test",
+    "Terapia Biologica en Alergias Graves",
+    "Alergia y Resistencia a la Penicilina",
+    "Manejo del síndrome bronquial obstructivo",
+    "Score de Tal",
+    "Síndrome bronquial obstructivo recurrente",
+    "SBOR secundario"
+   ]
+  },
+  "reumatologia": {
+   "modulo": "Módulo 1 · Medicina Interna",
+   "capitulo": "Reumatologia",
+   "dir": "Modulo_1_Medicina_Interna/Capitulo_10_Reumatologia",
+   "nPdfs": 36,
+   "temas": [
+    "Artritis Reumatoide vs Artrosis",
+    "Artritis Juvenil Idiopática",
+    "Lupus Eritematoso Sistémico",
+    "Lupus Cutáneo Subagudo y Crónico",
+    "Síndrome Antifosfolípido",
+    "Polimiositis y Dermatomiositis",
+    "Otras Miopatías",
+    "Esclerodermia",
+    "Fenómeno de Raynaud",
+    "Síndrome de Sjögren",
+    "Esquema General de Reumatología",
+    "Enfermedad Mixta del Tejido Conectivo",
+    "Fibromialgia",
+    "Enfermedades Reumatológicas en Niños",
+    "Esquema General de Vasculitis",
+    "Arteritis de Células Gigantes",
+    "Arteritis de Takayasu",
+    "Enfermedad de Kawasaki",
+    "Poliarteritis Nodosa",
+    "Vasculitis de Vaso Pequeño ANCA Positivo",
+    "Pelvispondiloartropatías - Generalidades",
+    "Resumen de Marcadores de Reumatología",
+    "Espondiloartritis Anquilosante",
+    "Artritis Psoriásica y Artritis Asociada a EII",
+    "Artritis Reactiva",
+    "Enfermedad de Beh et",
+    "Osteoporosis",
+    "Lumbago Mecánico y Cervicalgia Mecánica",
+    "Raíces Nerviosas en Cervicobraquialgia y Lumbociática",
+    "Marcadores en Reumatología: Casos Clínicos",
+    "Monoartritis Aguda: Enfrentamiento Diagnóstico",
+    "Artritis por Cristales: Gota y Condrocalcinosis",
+    "Artritis Séptica",
+    "Artrosis",
+    "Artritis Reumatoide: Clínica y Diagnóstico",
+    "Artritis Reumatoide: Tratamiento"
+   ]
+  },
+  "cirugiageneralyanestesia": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Cirugia General y Anestesia",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_01_Cirugia_General_y_Anestesia",
+   "nPdfs": 14,
+   "temas": [
+    "Trauma Cervical y Raquimedular",
+    "Cáncer de Mama",
+    "C ncer de Mama",
+    "Patolog a Benigna de Mama",
+    "Anestesia I",
+    "Complicaciones Postquir rgicas",
+    "Fiebre Postquirurgica",
+    "Clasificaci n De La Herida Operatoria",
+    "Herida Escaras Cicatrices Patol gicas",
+    "Fur nculos Abscesos Flegmones Panadizos Onicocriptosis",
+    "Hernias",
+    "Mordeduras y Quemaduras",
+    "Patolog a Pilonidal",
+    "Tumores de Partes Blandas"
+   ]
+  },
+  "traumatologia": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Traumatologia",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_02_Traumatologia",
+   "nPdfs": 15,
+   "temas": [
+    "Fractura de Cadera",
+    "Lesiones de Partes Blandas",
+    "Tumores seos",
+    "Traumatologia Infantil",
+    "Artrosis Y Monoartritis",
+    "Lumbago Cervicalgia Hombro Doloroso Codo Doloroso Tendinitis Bursitis Fibromialgia",
+    "Fracturas: Generalidades",
+    "Fracturas Expuestas",
+    "Complicaciones de las Fracturas I",
+    "Complicaciones de las Fracturas II",
+    "Complicaciones de las Fracturas III",
+    "Politraumatismos y Fractura de Pelvis",
+    "Lesiones de Extremidades Superiores",
+    "Lesiones de Extremidades Superiores",
+    "Lesiones de Rodilla"
+   ]
+  },
+  "urologia": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Urologia",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_03_Urologia",
+   "nPdfs": 15,
+   "temas": [
+    "Testículo Agudo",
+    "Orquiepididimitis",
+    "Patología Escrotal Crónica",
+    "Tumor Renal",
+    "Quiste Renal Simple y Ri n Poliqu stico",
+    "Estudio de la Hematuria",
+    "Litiasis Urológica",
+    "Uropatía Obstructiva Baja",
+    "Vejiga Neurogénica",
+    "Retención Urinaria Aguda",
+    "Cáncer de Próstata: Screening, Clínica y Diagnóstico",
+    "Cáncer de Próstata: Tratamiento",
+    "Prostatitis Aguda y Crónica",
+    "Incontinencia Urinaria: Clínica y Causas",
+    "Incontinencia Urinaria: Tratamiento"
+   ]
+  },
+  "dermatologia": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Dermatologia",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_04_Dermatologia",
+   "nPdfs": 24,
+   "temas": [
+    "Dermatitis Atópica",
+    "Dermatitis Seborreica",
+    "Dermatitis de Contacto",
+    "Eccema Dishidrótico",
+    "Eritema Pernio",
+    "Urticaria",
+    "Prurigo",
+    "Dermatosis Asociadas a la Luz Solar",
+    "Enfermedades Ampollares",
+    "Enfermedades Autoinmunes con Im genes",
+    "Generalidades de Dermatología",
+    "Enfermedades Autoinmunes con Imágenes",
+    "Tumores Cut neos Vasculares Benignos",
+    "Lesiones Cut neas Premalignas",
+    "Carcinomas Cut neos",
+    "Melanoma Maligno",
+    "Psoriasis Vulgar",
+    "Exantemas Eritematodescamativos",
+    "Liquen Simple Crónico, Liquen Plano y Liquen Escleroso",
+    "Acn",
+    "Rosácea",
+    "Alopecias",
+    "Vitíligo",
+    "Tests Diagnósticos"
+   ]
+  },
+  "oftalmologia": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Oftalmologia",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_05_Oftalmologia",
+   "nPdfs": 24,
+   "temas": [
+    "pérdida súbita de visión - resumen",
+    "p rdida s bita de visi n - resumen",
+    "vicios de refracci n",
+    "traumatismo ocular",
+    "cuerpo extra o ocular",
+    "s ndrome de ojo seco",
+    "misceláneos 2",
+    "miscel neos 2",
+    "retinopat a hipertensiva",
+    "neuroftalmología 2",
+    "ojo rojo",
+    "neuroftalmología 3",
+    "neuroftalmolog a 3",
+    "oftalmología pediátrica 2",
+    "oftalmolog a pedi trica 2",
+    "Retinopat a del Prematuro",
+    "ojo rojo superficial",
+    "conjuntivitis especiales",
+    "patología inflamatoria de párpados",
+    "patolog a inflamatoria de p rpados",
+    "ojo rojo profundo 2",
+    "ojo rojo profundo 2",
+    "celulitis preorbitaria",
+    "pérdida súbita de visión"
+   ]
+  },
+  "otorrinolaringologia": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Otorrinolaringologia",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_06_Otorrinolaringologia",
+   "nPdfs": 47,
+   "temas": [
+    "Patologías De Glándulas Salivales",
+    "Tumores Salivales",
+    "Generalidades De Cuerpo Extraño",
+    "Cuerpo Extraño Nasal Y Auditivo",
+    "Cuerpo Extraño Laríngeo Y Bronquial",
+    "Cuerpo Extra o En Heridas",
+    "Traumatismo ORL",
+    "Traumatismo ORL",
+    "Disfon as Cr nicas",
+    "Estridor Cong nito",
+    "Amigdalitis Aguda",
+    "Laringitis Aguda",
+    "Otras Causas De Disfon as Aguda",
+    "Heridas De Cara Y Cuero Cabelludo",
+    "Generalidades Hipoacusia",
+    "Audiometr a Y Test De Diapasones",
+    "Hipoacusia De Conducci n",
+    "Impedanciometr a",
+    "Hipoacusias Sensorioneurales",
+    "Hipoacusia Cong nita",
+    "Trastorno De La Degluci n",
+    "Casos De Amigdalitis",
+    "Trastorno Del Habla",
+    "Vertigo",
+    "Vertigo",
+    "Par lisis Facial",
+    "Parálisis Facial",
+    "Sinusitis",
+    "Rinitis",
+    "Rinitis",
+    "Manejo De La Rinitis Alérgica",
+    "Prick Test",
+    "Complicaciones De Amigdalitis Pultacea",
+    "Terapia Biol gica En Alergias Graves",
+    "Poliposis Nasal",
+    "Epistaxis",
+    "Casos Rinologia",
+    "Alergia Y Resistencia a La Penicilina",
+    "Otitis Media Aguda",
+    "Otitis Media Aguda",
+    "Otitis Media Cronica",
+    "Amigdalectomia",
+    "Hipertrofia De Adenoides",
+    "Respirador Bucal",
+    "Cáncer De Cabeza Y Cuello",
+    "Cáncer Nasosinusal Y Boca",
+    "Cáncer De Faringe Y Laringe"
+   ]
+  },
+  "psiquiatriageneral": {
+   "modulo": "Módulo 2 · Cirugia y Especialidades",
+   "capitulo": "Psiquiatria General",
+   "dir": "Modulo_2_Cirugia_y_Especialidades/Capitulo_07_Psiquiatria_General",
+   "nPdfs": 24,
+   "temas": [
+    "Trastornos del Ánimo: Intento Suicida y Suicidio",
+    "Intoxicaciones: Síndromes Clínicos y Manejo",
+    "Trastornos Ansiosos I: Generalidades y Crisis de Pánico",
+    "Trastornos Ansiosos: TAG, Agorafobia y Fobia Social",
+    "Trastornos Ansiosos: TOC, TEPT y Fobia Específica",
+    "Psiquiatría Infantil: Trastornos del Ánimo y Trastornos Ansiosos",
+    "Trastornos Psicóticos: Esquizofrenia",
+    "Trastornos Psicóticos: Trastorno Delirante, Esquizoafectivo y Psicosis Breve",
+    "Consumo de Sustancias: Dependencia, Abuso y Entrevista Motivacional",
+    "Consumo de Alcohol: Alcoholismo y Síndromes de Abstinencia",
+    "Psiquiatría Infantil: Trastorno del Espectro Autista",
+    "Trastornos Conversivos y Disociativos",
+    "Trastornos de Personalidad: Clúster A y B",
+    "Trastornos de Personalidad: Clúster C y Casos Clínicos",
+    "Trastornos Somatomorfos",
+    "Trastornos de la Alimentación: Anorexia y Bulimia Nervosa",
+    "Psiquiatría Infantil: TDA e Discapacidad Intelectual",
+    "Psiquiatría Infantil: Conducta y Trastornos del Comportamiento",
+    "Maltrato Infantil y Violencia Intrafamiliar",
+    "Psiquiatría Adultos: Generalidades y Clasificación",
+    "Trastornos del Ánimo: Depresión Mayor",
+    "Trastornos del Ánimo: Antidepresivos",
+    "Trastornos del Ánimo: Trastorno Adaptativo y Distimia",
+    "Trastornos del Ánimo: Trastorno Bipolar"
+   ]
+  },
+  "pediatria": {
+   "modulo": "Módulo 3 · Pediatria y Gineco Obstetricia",
+   "capitulo": "Pediatria",
+   "dir": "Modulo_3_Pediatria_y_Gineco_Obstetricia/Capitulo_01_Pediatria",
+   "nPdfs": 18,
+   "temas": [
+    "Muerte Súbita del Lactante y ALTE",
+    "Diarrea en Pediatría",
+    "Reflujo, Dolor Abdominal y Constipación en Pediatría",
+    "Púrpura y Anemia en Pediatría",
+    "Diagnóstico Nutricional y Talla Baja en Pediatría",
+    "Nefrología en Pediatría",
+    "Infecciones Respiratorias en Pediatría",
+    "Síndrome Bronquial Obstructivo (SBO) en Pediatría",
+    "Vacunas y Alimentación en Pediatría",
+    "Ictericia Neonatal",
+    "Síndrome de Distress Respiratorio del Recién Nacido (SDR)",
+    "Tipos de Recién Nacido",
+    "Patología Neonatal General",
+    "Microcefalia, Macrocefalia y Cefalea en Niños",
+    "Temas de Neurología Pediátrica",
+    "Síndrome de Down (Trisomía 21)",
+    "Inmunodeficiencias en Pediatría",
+    "Fiebre en Pediatría"
+   ]
+  },
+  "ginecologia": {
+   "modulo": "Módulo 3 · Pediatria y Gineco Obstetricia",
+   "capitulo": "Ginecologia",
+   "dir": "Modulo_3_Pediatria_y_Gineco_Obstetricia/Capitulo_02_Ginecologia",
+   "nPdfs": 20,
+   "temas": [
+    "Patolog a Maligna del Cuello Uterino NIC y CCU",
+    "Tumor Ov rico Tumor Anexial",
+    "Algias P lvicas Agudas APA",
+    "Proceso Inflamatorio P lvico PIP EIP",
+    "Algias P lvicas Cr nicas APC y Dismenorrea",
+    "Endometriosis",
+    "Infertilidad",
+    "M todos Anticonceptivos",
+    "Climaterio y Menopausia",
+    "Prolapso Genital",
+    "Amenorrea",
+    "Ginecología Infantil",
+    "Amenorrea",
+    "Oligomenorrea y S ndrome de Ovario Poliqu stico SOP",
+    "Sangrado Uterino Anormal SUA",
+    "Patolog a Benigna del tero",
+    "Patolog a Maligna del tero Endometrio",
+    "Leucorrea",
+    "Quiste y Absceso de Gl ndula de Bartolino",
+    "Prevenci n del C ncer de Cuello Uterino"
+   ]
+  },
+  "obstetricia": {
+   "modulo": "Módulo 3 · Pediatria y Gineco Obstetricia",
+   "capitulo": "Obstetricia",
+   "dir": "Modulo_3_Pediatria_y_Gineco_Obstetricia/Capitulo_03_Obstetricia",
+   "nPdfs": 54,
+   "temas": [
+    "Aborto Retenido",
+    "Óbito Fetal",
+    "Aborto Completo vs. Embarazo Ectópico Roto",
+    "Aborto Séptico",
+    "Causales de Aborto en Chile (Ley 21.030)",
+    "Embarazo Ectópico — Definición y Diagnóstico",
+    "Embarazo Ectópico — Tratamiento",
+    "Embarazo Ectópico — Casos Clínicos",
+    "Enfermedad Trofoblástica Gestacional (ETG)",
+    "Metrorragia de la Segunda Mitad del Embarazo",
+    "Control Antenatal y Embarazo Fisiológico",
+    "Placenta Previa Asintomática",
+    "Espectro de la Placenta Acreta",
+    "Síndrome Hipertensivo del Embarazo — Diagnóstico y Clasificación",
+    "Atención Inmediata del Recién Nacido y Asfixia Neonatal",
+    "Tratamiento del Síndrome Hipertensivo del Embarazo",
+    "Eclampsia",
+    "Prevención de la Preeclampsia",
+    "Colestasis Intrahepática del Embarazo (CIE)",
+    "Hígado Graso Agudo del Embarazo (HGAE)",
+    "Síndrome de HELLP",
+    "Determinación de la Edad Gestacional (EG)",
+    "Hepatopatías del Embarazo — Resumen Comparativo",
+    "Embarazo Gemelar — Clasificación y Diagnóstico",
+    "Embarazo Gemelar — Manejo y Complicaciones Generales",
+    "Manejo de la Muerte de un Gemelo",
+    "Complicaciones del Embarazo Gemelar Monocorial",
+    "RCIU — Definición y Clasificación",
+    "Doppler Fetal — Interpretación",
+    "RCIU — Momentos y Vía de Interrupción",
+    "Parto Prematuro vs. RPM — Paralelo",
+    "Trabajo de Parto Prematuro — Manejo",
+    "Anemia en el Embarazo",
+    "Rotura Prematura de Membranas (RPM)",
+    "Corioamnionitis / Infección Intraamniótica",
+    "Profilaxis de Streptococcus agalactiae (SGB / Grupo B)",
+    "Parto Vaginal",
+    "Distocias de Presentación",
+    "Metrorragias del Parto (Intraparto)",
+    "Detección de Hipoxia Fetal Intraparto — MEFI",
+    "Detección de Hipoxia Fetal Anteparto",
+    "SHE — Casos Clínicos Tipo EUNACOM",
+    "Puerperio Normal",
+    "Hiperemesis Gravídica",
+    "Puerperio Patológico — Endometritis y Trombosis",
+    "Metrorragias Puerperales (Hemorragia Postparto)",
+    "Patología Mamaria en el Puerperio",
+    "Lactancia Materna",
+    "Psiquiatría Obstétrica",
+    "Diabetes en el Embarazo — Diagnóstico y Clasificación",
+    "Tratamiento de la Diabetes en el Embarazo",
+    "Control Obstétrico de la Diabetes en el Embarazo",
+    "Metrorragia de la Primera Mitad del Embarazo (< 20 semanas)",
+    "Aborto Espontáneo"
+   ]
+  }
+ },
+ "listaTemas": [
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fibrilación Auricular de Reciente Comienzo",
+   "file": "Tema_1.10_Fibrilaci_n_Auricular_de_Reciente_Comienzo.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Flutter Auricular",
+   "file": "Tema_1.11_Flutter_Auricular.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Taquicardia Paroxística Supraventricular",
+   "file": "Tema_1.12_Taquicardia_Parox_stica_Supraventricular.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Taquicardia Ventricular y Canalopatías",
+   "file": "Tema_1.13_Taquicardia_Ventricular_y_Canalopat_as.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Extrasístoles",
+   "file": "Tema_1.14_Extras_stoles.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Angina Crónica",
+   "file": "Tema_1.15_Angina_Cr_nica.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Dolor Torácico",
+   "file": "Tema_1.16_Dolor_Tor_cico.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Electrocardiograma en Síndrome Coronario Agudo",
+   "file": "Tema_1.17_Electrocardiograma_en_S_ndrome_Coronario_Agudo.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Marcadores de Isquemia Miocárdica",
+   "file": "Tema_1.18_Marcadores_de_Isquemia_Mioc_rdica.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Síndrome Coronario Agudo",
+   "file": "Tema_1.19_S_ndrome_Coronario_Agudo.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Manejo de Urgencias en Arritmias",
+   "file": "Tema_1.1_Manejo_de_Urgencias_en_Arritmias.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Complicaciones Mecánicas del Infarto Miocárdico",
+   "file": "Tema_1.20_Complicaciones_Mec_nicas_del_Infarto_Mioc_rdico.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Arritmias en el Infarto",
+   "file": "Tema_1.21_Arritmias_en_el_Infarto.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Infarto del Ventrículo Derecho",
+   "file": "Tema_1.22_Infarto_del_Ventr_culo_Derecho.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Insuficiencia Cardíaca: Generalidades",
+   "file": "Tema_1.23_Insuficiencia_Card_aca_Generalidades.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Insuficiencia Cardíaca: Tratamiento",
+   "file": "Tema_1.24_Insuficiencia_Card_aca_Tratamiento.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Cardiopatía Coronaria",
+   "file": "Tema_1.25_Cardiopat_a_Coronaria.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Cor Pulmonale",
+   "file": "Tema_1.26_Cor_Pulmonale.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Valvulopatías Generalidades",
+   "file": "Tema_1.27_Valvulopat_as_Generalidades.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Valvulopatías Izquierdas",
+   "file": "Tema_1.28_Valvulopat_as_Izquierdas.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Valvulopatías Derechas",
+   "file": "Tema_1.29_Valvulopat_as_Derechas.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Paro Cardiorespiratorio",
+   "file": "Tema_1.2_Paro_Cardiorespiratorio.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Miocardiopatías",
+   "file": "Tema_1.30_Miocardiopat_as.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Foramen Oval Permeable",
+   "file": "Tema_1.31_Foramen_Oval_Permeable.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Soplo Funcional",
+   "file": "Tema_1.32_Soplo_Funcional.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Enfermedades del Pericardio",
+   "file": "Tema_1.33_Enfermedades_del_Pericardio.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Miocarditis Aguda",
+   "file": "Tema_1.34_Miocarditis_Aguda.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fiebre Reumática",
+   "file": "Tema_1.35_Fiebre_Reum_tica.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Clasificación de Shock",
+   "file": "Tema_1.36_Clasificaci_n_de_Shock.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Cardiopatías Congénitas",
+   "file": "Tema_1.37_Cardiopat_as_Cong_nitas.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Cardiopatías Congénitas Semiología",
+   "file": "Tema_1.38_Cardiopat_as_Cong_nitas_Semiolog_a.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Disección Aórtica",
+   "file": "Tema_1.39_Disecci_n_A_rtica.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "RCP - Reanimación Cardiopulmonar",
+   "file": "Tema_1.3_RCP_-_Reanimaci_n_Cardiopulmonar.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Aneurisma de Aorta Abdominal",
+   "file": "Tema_1.40_Aneurisma_de_Aorta_Abdominal.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Isquemia Aguda de Extremidades Inferiores",
+   "file": "Tema_1.41_Isquemia_Aguda_de_Extremidades_Inferiores.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Isquemia Crónica de Extremidades Inferiores",
+   "file": "Tema_1.42_Isquemia_Cr_nica_de_Extremidades_Inferiores.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Estenosis Carotídea",
+   "file": "Tema_1.43_Estenosis_Carot_dea.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Trombosis Venosa Profunda",
+   "file": "Tema_1.44_Trombosis_Venosa_Profunda.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Tromboembolismo Pulmonar",
+   "file": "Tema_1.45_Tromboembolismo_Pulmonar.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Tromboembolismo Pulmonar Masivo",
+   "file": "Tema_1.46_Tromboembolismo_Pulmonar_Masivo.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Insuficiencia Venosa de Extremidades Inferiores",
+   "file": "Tema_1.47_Insuficiencia_Venosa_de_Extremidades_Inferiores.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Bradiarritmias y Bloqueos Cardíacos",
+   "file": "Tema_1.4_Bradiarritmias_y_Bloqueos_Card_acos.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fibrilación Auricular",
+   "file": "Tema_1.5_Fibrilaci_n_Auricular.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fibrilación Auricular: Antiarrítmicos",
+   "file": "Tema_1.6_Fibrilaci_n_Auricular_Antiarr_tmicos.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fármacos Anticoagulantes",
+   "file": "Tema_1.7_F_rmacos_Anticoagulantes.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fibrilación Auricular: Manejo",
+   "file": "Tema_1.8_Fibrilaci_n_Auricular_Manejo.pdf"
+  },
+  {
+   "key": "cardiologia",
+   "capitulo": "Cardiologia",
+   "titulo": "Fibrilación Auricular Crónica",
+   "file": "Tema_1.9_Fibrilaci_n_Auricular_Cr_nica.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Control de la Diabetes en el Embarazo",
+   "file": "Tema_2.10_Control_de_la_Diabetes_en_el_Embarazo.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Indicaciones de Insulina",
+   "file": "Tema_2.11_Indicaciones_de_Insulina.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Diabetes e Hipertensión Arterial",
+   "file": "Tema_2.12_Diabetes_e_Hipertensi_n_Arterial.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Nefropatía Diabética",
+   "file": "Tema_2.13_Nefropat_a_Diab_tica.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Ejercicio y Diabetes",
+   "file": "Tema_2.14_Ejercicio_y_Diabetes.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Retinopatía Diabética",
+   "file": "Tema_2.15_Retinopat_a_Diab_tica.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Pie Diabético",
+   "file": "Tema_2.16_Pie_Diab_tico.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Neuropatía Diabética",
+   "file": "Tema_2.17_Neuropat_a_Diab_tica.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Cetoacidosis Diabética vs Estado Hiperosmolar",
+   "file": "Tema_2.18_Cetoacidosis_Diab_tica_vs_Estado_Hiperosmolar.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Tratamiento de la CAD y el Estado Hiperosmolar",
+   "file": "Tema_2.19_Tratamiento_de_la_CAD_y_el_Estado_Hiperosmolar.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Tipos de Diabetes",
+   "file": "Tema_2.1_Tipos_de_Diabetes.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Hipoglicemias - Generalidades",
+   "file": "Tema_2.20_Hipoglicemias_-_Generalidades.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Causas de Hipoglicemias",
+   "file": "Tema_2.21_Causas_de_Hipoglicemias.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Tratamiento de las Dislipidemias",
+   "file": "Tema_2.22_Tratamiento_de_las_Dislipidemias.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Miopatías por Estatinas",
+   "file": "Tema_2.23_Miopat_as_por_Estatinas.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Dislipidemias Genéticas",
+   "file": "Tema_2.24_Dislipidemias_Gen_ticas.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Diagnostico de Diabetes",
+   "file": "Tema_2.2_Diagnostico_de_Diabetes.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Diabetes en el Embarazo",
+   "file": "Tema_2.3_Diabetes_en_el_Embarazo.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Insulinoterapia",
+   "file": "Tema_2.4_Insulinoterapia.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Ajustes de Insulina",
+   "file": "Tema_2.5_Ajustes_de_Insulina.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Objetivos del Control Metabolico",
+   "file": "Tema_2.6_Objetivos_del_Control_Metabolico.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Hipoglucemiantes Orales",
+   "file": "Tema_2.7_Hipoglucemiantes_Orales.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Tratamiento de la Diabetes Mellitus Tipo 2",
+   "file": "Tema_2.8_Tratamiento_de_la_Diabetes_Mellitus_Tipo_2.pdf"
+  },
+  {
+   "key": "diabetes",
+   "capitulo": "Diabetes",
+   "titulo": "Tratamiento de la Diabetes en Embarazadas",
+   "file": "Tema_2.9_Tratamiento_de_la_Diabetes_en_Embarazadas.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Enfermedad de Basedow-Graves Neonatal",
+   "file": "Tema_3.10_Enfermedad_de_Basedow-Graves_Neonatal.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Nódulo Tiroideo",
+   "file": "Tema_3.11_N_dulo_Tiroideo.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Amenorrea",
+   "file": "Tema_3.12_Amenorrea.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Manejo del Cáncer de Tiroides",
+   "file": "Tema_3.13_Manejo_del_C_ncer_de_Tiroides.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Tiroiditis",
+   "file": "Tema_3.14_Tiroiditis.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Síndrome de Cushing",
+   "file": "Tema_3.15_S_ndrome_de_Cushing.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Insuficiencia Suprarrenal",
+   "file": "Tema_3.16_Insuficiencia_Suprarrenal.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Eje Hipotalámico-Hipofisiario",
+   "file": "Tema_3.1_Eje_Hipotal_mico-Hipofisiario.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Hipopituitarismo",
+   "file": "Tema_3.2_Hipopituitarismo.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Generalidades de Fisiología Tiroidea",
+   "file": "Tema_3.3_Generalidades_de_Fisiolog_a_Tiroidea.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Hipotiroidismo",
+   "file": "Tema_3.4_Hipotiroidismo.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Hipotiroidismo Subclínico",
+   "file": "Tema_3.5_Hipotiroidismo_Subcl_nico.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Coma Mixedematoso",
+   "file": "Tema_3.6_Coma_Mixedematoso.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Hipotiroidismo Congénito",
+   "file": "Tema_3.7_Hipotiroidismo_Cong_nito.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Hipotiroidismo en el Embarazo",
+   "file": "Tema_3.8_Hipotiroidismo_en_el_Embarazo.pdf"
+  },
+  {
+   "key": "endocrinologia",
+   "capitulo": "Endocrinologia",
+   "titulo": "Hipertiroidismo",
+   "file": "Tema_3.9_Hipertiroidismo.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Ictericia",
+   "file": "Tema_4.10_Ictericia.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Hepatitis Aguda y Crónica",
+   "file": "Tema_4.11_Hepatitis_Aguda_y_Cr_nica.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Daño Hepático Crónico",
+   "file": "Tema_4.12_Da_o_Hep_tico_Cr_nico.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Lesiones Hep ticas",
+   "file": "Tema_4.13_Lesiones_Hep_ticas.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Abdomen Agudo",
+   "file": "Tema_4.14_Abdomen_Agudo.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Patolog a Biliar",
+   "file": "Tema_4.15_Patolog_a_Biliar.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Abdomen Agudo de Origen Vascular",
+   "file": "Tema_4.16_Abdomen_Agudo_de_Origen_Vascular.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Hernia Hiatal Hernia Diafragm tica y Tumores del Mediastino",
+   "file": "Tema_4.17_Hernia_Hiatal_Hernia_Diafragm_tica_y_Tumores_del_Mediastino.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Patolog a Perianal",
+   "file": "Tema_4.18_Patolog_a_Perianal.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Trauma Abdominal y Tor cico",
+   "file": "Tema_4.19_Trauma_Abdominal_y_Tor_cico.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Trastornos Digestivos Funcionales",
+   "file": "Tema_4.1_Trastornos_Digestivos_Funcionales.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Cuerpo Extra o Digestivo",
+   "file": "Tema_4.20_Cuerpo_Extra_o_Digestivo.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Diarrea en Ni os",
+   "file": "Tema_4.21_Diarrea_en_Ni_os.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Reflujo del Lactante Dolor Abdominal Cr nico en Ni os Constipaci n y Fecaloma",
+   "file": "Tema_4.22_Reflujo_del_Lactante_Dolor_Abdominal_Cr_nico_en_Ni_os_Constipaci_n_y_Fecaloma.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Cirug a Pedi trica",
+   "file": "Tema_4.23_Cirug_a_Pedi_trica.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Diarrea Aguda, Crónica y Constipación",
+   "file": "Tema_4.2_Diarrea_Aguda_Cr_nica_y_Constipaci_n.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Malabsorción Intestinal, Enfermedad Celíaca e Intolerancia a la Lactosa",
+   "file": "Tema_4.3_Malabsorci_n_Intestinal_Enfermedad_Cel_aca_e_Intolerancia_a_la_Lactosa.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Enfermedad Inflamatoria Intestinal",
+   "file": "Tema_4.4_Enfermedad_Inflamatoria_Intestinal.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Hemorragias Digestivas",
+   "file": "Tema_4.5_Hemorragias_Digestivas.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Disfagia",
+   "file": "Tema_4.6_Disfagia.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "RGE, Úlcera Gastroduodenal, Dispepsia Funcional y H. pylori",
+   "file": "Tema_4.7_RGE_lcera_Gastroduodenal_Dispepsia_Funcional_y_H._pylori.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Úlcera Perforada, Perforación Esofágica e Ingesta de Soda Cáustica",
+   "file": "Tema_4.8__lcera_Perforada_Perforaci_n_Esof_gica_e_Ingesta_de_Soda_C_ustica.pdf"
+  },
+  {
+   "key": "gastroenterologia",
+   "capitulo": "Gastroenterologia",
+   "titulo": "Cáncer de Esófago, Gástrico, Colon y Recto",
+   "file": "Tema_4.9_C_ncer_de_Es_fago_G_strico_Colon_y_Recto.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia en Niños",
+   "file": "Tema_5.10_Anemia_en_Ni_os.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Alteraciones de la Hemostasia",
+   "file": "Tema_5.11_Alteraciones_de_la_Hemostasia.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Púrpura",
+   "file": "Tema_5.12_P_rpura.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Púrpura Trombocitopénica Inmune (PTI)",
+   "file": "Tema_5.13_P_rpura_Trombocitop_nica_Inmune_PTI_.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Púrpura Trombocitopénica Trombótica (PTT)",
+   "file": "Tema_5.14_P_rpura_Trombocitop_nica_Tromb_tica_PTT_.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Púrpura de Schonlein-Henoch",
+   "file": "Tema_5.15_P_rpura_de_Schonlein-Henoch.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Patologías Genéticas de la Hemostasia Primaria",
+   "file": "Tema_5.16_Patolog_as_Gen_ticas_de_la_Hemostasia_Primaria.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Hemofilia",
+   "file": "Tema_5.17_Hemofilia.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Coagulación Intravascular Diseminada (CID)",
+   "file": "Tema_5.18_Coagulaci_n_Intravascular_Diseminada_CID_.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia: Generalidades",
+   "file": "Tema_5.1_Anemia_Generalidades.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Perfil de Hierro",
+   "file": "Tema_5.2_Perfil_de_Hierro.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia Ferropénica",
+   "file": "Tema_5.3_Anemia_Ferrop_nica.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia por Enfermedades Crónicas",
+   "file": "Tema_5.4_Anemia_por_Enfermedades_Cr_nicas.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia Hemolítica",
+   "file": "Tema_5.5_Anemia_Hemol_tica.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia por Déficit de Vitamina B12 y Folatos",
+   "file": "Tema_5.6_Anemia_por_D_ficit_de_Vitamina_B12_y_Folatos.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Hemoglobinopatías",
+   "file": "Tema_5.7_Hemoglobinopat_as.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Anemia en Insuficiencia Renal Crónica",
+   "file": "Tema_5.8_Anemia_en_Insuficiencia_Renal_Cr_nica.pdf"
+  },
+  {
+   "key": "hematologia",
+   "capitulo": "Hematologia",
+   "titulo": "Transfusión en Anemias",
+   "file": "Tema_5.9_Transfusi_n_en_Anemias.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Amigdalitis, Difteria y Anginas Infecciosas",
+   "file": "Tema_6.10_Amigdalitis_Difteria_y_Anginas_Infecciosas.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Chagas, Malaria, Dengue, Zika, Chikungunya, Fiebre Amarilla y Hanta",
+   "file": "Tema_6.11_Chagas_Malaria_Dengue_Zika_Chikungunya_Fiebre_Amarilla_y_Hanta.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Enfermedades de Transmisión Sexual - Primera Parte",
+   "file": "Tema_6.12_Enfermedades_de_Transmisi_n_Sexual_-_Primera_Parte.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Enfermedades de Transmisión Sexual - Segunda Parte",
+   "file": "Tema_6.13_Enfermedades_de_Transmisi_n_Sexual_-_Segunda_Parte.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Exantemas - Primera Parte",
+   "file": "Tema_6.14_Exantemas_-_Primera_Parte.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Exantemas - Segunda Parte",
+   "file": "Tema_6.15_Exantemas_-_Segunda_Parte.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Brucelosis, Leptospirosis, Bartonelosis, Fiebre Tifoidea y Fiebre Paratifoidea",
+   "file": "Tema_6.16_Brucelosis_Leptospirosis_Bartonelosis_Fiebre_Tifoidea_y_Fiebre_Paratifoidea.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Intoxicación Alimentaria, Diarrea y Microorganismos, Cólera",
+   "file": "Tema_6.17_Intoxicaci_n_Alimentaria_Diarrea_y_Microorganismos_C_lera.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Varicela y Herpes Zóster",
+   "file": "Tema_6.18_Varicela_y_Herpes_Z_ster.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "VIH",
+   "file": "Tema_6.19_VIH.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Sepsis",
+   "file": "Tema_6.1_Sepsis.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Infecciones Oportunistas",
+   "file": "Tema_6.20_Infecciones_Oportunistas.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Parasitosis - Primera Parte",
+   "file": "Tema_6.21_Parasitosis_-_Primera_Parte.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Parasitosis - Segunda Parte",
+   "file": "Tema_6.22_Parasitosis_-_Segunda_Parte.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Tuberculosis",
+   "file": "Tema_6.23_Tuberculosis.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Infección de Piel y Partes Blandas",
+   "file": "Tema_6.24_Infecci_n_de_Piel_y_Partes_Blandas.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Manejo de Contactos",
+   "file": "Tema_6.2_Manejo_de_Contactos.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Síndrome Mononucleósico, Síndrome Retroviral Agudo y TORCH",
+   "file": "Tema_6.3_S_ndrome_Mononucle_sico_S_ndrome_Retroviral_Agudo_y_TORCH.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Meningitis",
+   "file": "Tema_6.4_Meningitis.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Infecciones Intrahospitalarias y Aislamientos",
+   "file": "Tema_6.5_Infecciones_Intrahospitalarias_y_Aislamientos.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Rabia y Tétanos",
+   "file": "Tema_6.6_Rabia_y_T_tanos.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Fiebre sin Foco y Fiebre de Origen Desconocido",
+   "file": "Tema_6.7_Fiebre_sin_Foco_y_Fiebre_de_Origen_Desconocido.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Adenitis Infecciosa, Adenitis Submandibular y Flemón del Piso de la Boca",
+   "file": "Tema_6.8_Adenitis_Infecciosa_Adenitis_Submandibular_y_Flem_n_del_Piso_de_la_Boca.pdf"
+  },
+  {
+   "key": "infectologia",
+   "capitulo": "Infectologia",
+   "titulo": "Ántrax o Carbunco",
+   "file": "Tema_6.9__ntrax_o_Carbunco.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Glomerulonefritis y Síndrome Nefrítico",
+   "file": "Tema_7.10_Glomerulonefritis_y_S_ndrome_Nefr_tico.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Tipos de Glomerulonefritis",
+   "file": "Tema_7.11_Tipos_de_Glomerulonefritis.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Casos de Glomerulonefritis",
+   "file": "Tema_7.12_Casos_de_Glomerulonefritis.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Nefritis Intersticial",
+   "file": "Tema_7.13_Nefritis_Intersticial.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Síndrome Nefrótico",
+   "file": "Tema_7.14_S_ndrome_Nefr_tico.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Síndrome Nefrótico - Patologías Específicas",
+   "file": "Tema_7.15_S_ndrome_Nefr_tico_-_Patolog_as_Espec_ficas.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Síndrome Polidípsico Poliúrico",
+   "file": "Tema_7.16_S_ndrome_Polid_psico_Poli_rico.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "SIADH (Síndrome de Secreción Inadecuada de ADH)",
+   "file": "Tema_7.17_SIADH_S_ndrome_de_Secreci_n_Inadecuada_de_ADH_.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Trastornos Hidroelectrolíticos",
+   "file": "Tema_7.18_Trastornos_Hidroelectrol_ticos.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Alteraciones del Sodio - Manejo",
+   "file": "Tema_7.19_Alteraciones_del_Sodio_-_Manejo.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Conceptos de Nefrología",
+   "file": "Tema_7.1_Conceptos_de_Nefrolog_a.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Alteraciones del Potasio - Manejo",
+   "file": "Tema_7.20_Alteraciones_del_Potasio_-_Manejo.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Alteraciones del Calcio",
+   "file": "Tema_7.21_Alteraciones_del_Calcio.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Manejo de las Alteraciones del Calcio",
+   "file": "Tema_7.22_Manejo_de_las_Alteraciones_del_Calcio.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Diuréticos",
+   "file": "Tema_7.23_Diur_ticos.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Sueroterapia",
+   "file": "Tema_7.24_Sueroterapia.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Hipertensión Arterial",
+   "file": "Tema_7.25_Hipertensi_n_Arterial.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Antihipertensivos",
+   "file": "Tema_7.26_Antihipertensivos.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Insuficiencia Renal Aguda o Crónica",
+   "file": "Tema_7.2_Insuficiencia_Renal_Aguda_o_Cr_nica.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Insuficiencia Renal Aguda",
+   "file": "Tema_7.3_Insuficiencia_Renal_Aguda.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Necrosis Tubular Aguda",
+   "file": "Tema_7.4_Necrosis_Tubular_Aguda.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Cilindros en Sedimento Urinario",
+   "file": "Tema_7.5_Cilindros_en_Sedimento_Urinario.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Síndrome Hemolítico Urémico (SHU)",
+   "file": "Tema_7.6_S_ndrome_Hemol_tico_Ur_mico_SHU_.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Insuficiencia Renal Crónica",
+   "file": "Tema_7.7_Insuficiencia_Renal_Cr_nica.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Hipertensión e Hipervolemia en la Insuficiencia Renal Crónica",
+   "file": "Tema_7.8_Hipertensi_n_e_Hipervolemia_en_la_Insuficiencia_Renal_Cr_nica.pdf"
+  },
+  {
+   "key": "nefrologia",
+   "capitulo": "Nefrologia",
+   "titulo": "Hiperparatiroidismo Secundario a la Insuficiencia Renal Crónica",
+   "file": "Tema_7.9_Hiperparatiroidismo_Secundario_a_la_Insuficiencia_Renal_Cr_nica.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Polineuropat as Neuralgias y Neuropat as por Atrapamiento",
+   "file": "Tema_8.10_Polineuropat_as_Neuralgias_y_Neuropat_as_por_Atrapamiento.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "S ndromes Motores",
+   "file": "Tema_8.11_S_ndromes_Motores.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Demencia y Delirium",
+   "file": "Tema_8.1_Demencia_y_Delirium.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Traumatismo Encéfalo Craneano (TEC)",
+   "file": "Tema_8.2_Traumatismo_Enc_falo_Craneano_TEC_.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Trastornos del Sueño",
+   "file": "Tema_8.3_Trastornos_del_Sue_o.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Compromiso de Conciencia Apraxias Agnosias y Afasias",
+   "file": "Tema_8.4_Compromiso_de_Conciencia_Apraxias_Agnosias_y_Afasias.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Accidente Vascular Encef lico AVE",
+   "file": "Tema_8.5_Accidente_Vascular_Encef_lico_AVE_.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Cefalea Tumor Cerebral y Hemorragia Subaracnoidea",
+   "file": "Tema_8.6_Cefalea_Tumor_Cerebral_y_Hemorragia_Subaracnoidea.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Cefaleas Cr nicas",
+   "file": "Tema_8.7_Cefaleas_Cr_nicas.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "ELA y Esclerosis M ltiple",
+   "file": "Tema_8.8_ELA_y_Esclerosis_M_ltiple.pdf"
+  },
+  {
+   "key": "neurologiaygeriatria",
+   "capitulo": "Neurologia y Geriatria",
+   "titulo": "Convulsiones Epilepsia y Estatus Convulsivo",
+   "file": "Tema_8.9_Convulsiones_Epilepsia_y_Estatus_Convulsivo.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Coqueluche",
+   "file": "Tema_9.10_Coqueluche.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo de contactos de coqueluche",
+   "file": "Tema_9.11_Manejo_de_contactos_de_coqueluche.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Neumonía adquirida en la comunidad",
+   "file": "Tema_9.12_Neumon_a_adquirida_en_la_comunidad.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Tratamiento en las neumonías",
+   "file": "Tema_9.13_Tratamiento_en_las_neumon_as.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Absceso pulmonar",
+   "file": "Tema_9.14_Absceso_pulmonar.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Neumonía atípica",
+   "file": "Tema_9.15_Neumon_a_at_pica.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Neumonía por Pneumocystis jirovecii",
+   "file": "Tema_9.16_Neumon_a_por_Pneumocystis_jirovecii.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Neumonía viral",
+   "file": "Tema_9.17_Neumon_a_viral.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Radiografías de tórax en infecciones respiratorias",
+   "file": "Tema_9.18_Radiograf_as_de_t_rax_en_infecciones_respiratorias.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Síndrome de Apnea Hipopnea Obstructiva del Sueño (SAHOS)",
+   "file": "Tema_9.19_S_ndrome_de_Apnea_Hipopnea_Obstructiva_del_Sue_o_SAHOS_.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Infecciones Respiratorias Altas",
+   "file": "Tema_9.1_Infecciones_Respiratorias_Altas.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Intoxicación por Monóxido de Carbono",
+   "file": "Tema_9.20_Intoxicaci_n_por_Mon_xido_de_Carbono.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Asfixia por Inmersión",
+   "file": "Tema_9.21_Asfixia_por_Inmersi_n.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Asma: Clínica y Diagnóstico",
+   "file": "Tema_9.22_Asma_Cl_nica_y_Diagn_stico.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Tratamiento Farmacológico del Asma",
+   "file": "Tema_9.23_Tratamiento_Farmacol_gico_del_Asma.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo Crónico del Asma",
+   "file": "Tema_9.24_Manejo_Cr_nico_del_Asma.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo de la Crisis Asmática",
+   "file": "Tema_9.25_Manejo_de_la_Crisis_Asm_tica.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Enfermedad Pulmonar Obstructiva Crónica (EPOC)",
+   "file": "Tema_9.26_Enfermedad_Pulmonar_Obstructiva_Cr_nica_EPOC_.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo del EPOC",
+   "file": "Tema_9.27_Manejo_del_EPOC.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo del EPOC Descompensado",
+   "file": "Tema_9.28_Manejo_del_EPOC_Descompensado.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Diferencias entre EPOC y Asma",
+   "file": "Tema_9.29_Diferencias_entre_EPOC_y_Asma.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Influenza",
+   "file": "Tema_9.2_Influenza.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Espirometría",
+   "file": "Tema_9.30_Espirometr_a.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Ejercicios de Espirometría",
+   "file": "Tema_9.31_Ejercicios_de_Espirometr_a.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Gasometría Arterial - Parte 1: Función Respiratoria",
+   "file": "Tema_9.32_Gasometr_a_Arterial_-_Parte_1_Funci_n_Respiratoria.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Gasometría Arterial - Parte 2: Equilibrio Ácido-Base",
+   "file": "Tema_9.33_Gasometr_a_Arterial_-_Parte_2_Equilibrio_cido-Base.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Ejercicios de Ácido-Base",
+   "file": "Tema_9.34_Ejercicios_de_cido-Base.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Trombosis Venosa Profunda",
+   "file": "Tema_9.35_Trombosis_Venosa_Profunda.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Tromboembolismo Pulmonar",
+   "file": "Tema_9.36_Tromboembolismo_Pulmonar.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Tromboembolismo Pulmonar Masivo",
+   "file": "Tema_9.37_Tromboembolismo_Pulmonar_Masivo.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Detalles de Tromboembolia Pulmonar",
+   "file": "Tema_9.38_Detalles_de_Tromboembolia_Pulmonar.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Insuficiencia Venosa y Várices",
+   "file": "Tema_9.39_Insuficiencia_Venosa_y_V_rices.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "COVID-19",
+   "file": "Tema_9.3_COVID-19.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Derrame Pleural",
+   "file": "Tema_9.40_Derrame_Pleural.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "N dulo Pulmonar C ncer Pulmonar Bronquitis Cr nica Bronquiectasias y Hemoptisis",
+   "file": "Tema_9.41_N_dulo_Pulmonar_C_ncer_Pulmonar_Bronquitis_Cr_nica_Bronquiectasias_y_Hemoptisis.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Neumot rax Trauma de T rax Hemot rax y Mediastinitis",
+   "file": "Tema_9.42_Neumot_rax_Trauma_de_T_rax_Hemot_rax_y_Mediastinitis.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Enfermedades Intersticiales Neumoconiosis Hipertensi n Pulmonar y Cor Pulmonale",
+   "file": "Tema_9.43_Enfermedades_Intersticiales_Neumoconiosis_Hipertensi_n_Pulmonar_y_Cor_Pulmonale.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Tuberculosis",
+   "file": "Tema_9.44_Tuberculosis.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Tabaquismo",
+   "file": "Tema_9.45_Tabaquismo.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Amigdalitis Aguda",
+   "file": "Tema_9.46_Amigdalitis_Aguda.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Amigdalitis Aguda",
+   "file": "Tema_9.47_Casos_de_Amigdalitis.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Complicaciones de la Amigdalitis Pult cea",
+   "file": "Tema_9.48_Complicaciones_de_la_Amigdalitis_Pult_cea.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Amigdalectom a",
+   "file": "Tema_9.49_Amigdalectom_a.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Otras infecciones respiratorias virales",
+   "file": "Tema_9.4_Otras_infecciones_respiratorias_virales.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Hipertrofia de Adenoides",
+   "file": "Tema_9.50_Hipertrofia_de_Adenoides.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Respirador Bucal",
+   "file": "Tema_9.51_Respirador_Bucal.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "C ncer de Cabeza y Cuello",
+   "file": "Tema_9.52_C_ncer_de_Cabeza_y_Cuello.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "C ncer de Faringe y Laringe",
+   "file": "Tema_9.53_C_ncer_de_Faringe_y_Laringe.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "C ncer Nasosinusal y de Boca",
+   "file": "Tema_9.54_C_ncer_Nasosinusal_y_de_Boca.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Generalidades de Cuerpo Extrano",
+   "file": "Tema_9.55_Generalidades_de_Cuerpo_Extrano.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Generalidades de Cuerpo Extrano",
+   "file": "Tema_9.56_Cuerpo_Extrano_Laringeo_y_Bronquial.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Estridor Congenito",
+   "file": "Tema_9.57_Estridor_Congenito.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Disfonias Cronicas",
+   "file": "Tema_9.58_Disfonias_Cronicas.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Laringitis Aguda",
+   "file": "Tema_9.59_Laringitis_Aguda.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Síndrome bronquial obstructivo",
+   "file": "Tema_9.5_S_ndrome_bronquial_obstructivo.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Otras Causas de Disfonia Aguda",
+   "file": "Tema_9.60_Otras_Causas_de_Disfonia_Aguda.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Sinusitis",
+   "file": "Tema_9.61_Sinusitis.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Rinitis",
+   "file": "Tema_9.62_Rinitis.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Rinitis",
+   "file": "Tema_9.63_Manejo_de_la_Rinitis_Alergica.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo de la Rinitis Alergica",
+   "file": "Tema_9.64_Rinitis_No_Alergicas.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Prick Test",
+   "file": "Tema_9.65_Prick_Test.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Terapia Biologica en Alergias Graves",
+   "file": "Tema_9.66_Terapia_Biologica_en_Alergias_Graves.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Alergia y Resistencia a la Penicilina",
+   "file": "Tema_9.67_Alergia_y_Resistencia_a_la_Penicilina.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Manejo del síndrome bronquial obstructivo",
+   "file": "Tema_9.6_Manejo_del_s_ndrome_bronquial_obstructivo.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Score de Tal",
+   "file": "Tema_9.7_Score_de_Tal.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "Síndrome bronquial obstructivo recurrente",
+   "file": "Tema_9.8_S_ndrome_bronquial_obstructivo_recurrente.pdf"
+  },
+  {
+   "key": "respiratorio",
+   "capitulo": "Respiratorio",
+   "titulo": "SBOR secundario",
+   "file": "Tema_9.9_SBOR_secundario.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Reumatoide vs Artrosis",
+   "file": "Tema_10.10_Artritis_Reumatoide_vs_Artrosis.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Juvenil Idiopática",
+   "file": "Tema_10.11_Artritis_Juvenil_Idiop_tica.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Lupus Eritematoso Sistémico",
+   "file": "Tema_10.12_Lupus_Eritematoso_Sist_mico.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Lupus Cutáneo Subagudo y Crónico",
+   "file": "Tema_10.13_Lupus_Cut_neo_Subagudo_y_Cr_nico.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Síndrome Antifosfolípido",
+   "file": "Tema_10.14_S_ndrome_Antifosfol_pido.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Polimiositis y Dermatomiositis",
+   "file": "Tema_10.15_Polimiositis_y_Dermatomiositis.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Otras Miopatías",
+   "file": "Tema_10.16_Otras_Miopat_as.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Esclerodermia",
+   "file": "Tema_10.17_Esclerodermia.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Fenómeno de Raynaud",
+   "file": "Tema_10.18_Fen_meno_de_Raynaud.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Síndrome de Sjögren",
+   "file": "Tema_10.19_S_ndrome_de_Sj_gren.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Esquema General de Reumatología",
+   "file": "Tema_10.1_Esquema_General_de_Reumatolog_a.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Enfermedad Mixta del Tejido Conectivo",
+   "file": "Tema_10.20_Enfermedad_Mixta_del_Tejido_Conectivo.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Fibromialgia",
+   "file": "Tema_10.21_Fibromialgia.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Enfermedades Reumatológicas en Niños",
+   "file": "Tema_10.22_Enfermedades_Reumatol_gicas_en_Ni_os.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Esquema General de Vasculitis",
+   "file": "Tema_10.23_Esquema_General_de_Vasculitis.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Arteritis de Células Gigantes",
+   "file": "Tema_10.24_Arteritis_de_C_lulas_Gigantes.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Arteritis de Takayasu",
+   "file": "Tema_10.25_Arteritis_de_Takayasu.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Enfermedad de Kawasaki",
+   "file": "Tema_10.26_Enfermedad_de_Kawasaki.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Poliarteritis Nodosa",
+   "file": "Tema_10.27_Poliarteritis_Nodosa.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Vasculitis de Vaso Pequeño ANCA Positivo",
+   "file": "Tema_10.28_Vasculitis_de_Vaso_Peque_o_ANCA_Positivo.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Pelvispondiloartropatías - Generalidades",
+   "file": "Tema_10.29_Pelvispondiloartropat_as_-_Generalidades.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Resumen de Marcadores de Reumatología",
+   "file": "Tema_10.2_Resumen_de_Marcadores_de_Reumatolog_a.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Espondiloartritis Anquilosante",
+   "file": "Tema_10.30_Espondiloartritis_Anquilosante.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Psoriásica y Artritis Asociada a EII",
+   "file": "Tema_10.31_Artritis_Psori_sica_y_Artritis_Asociada_a_EII.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Reactiva",
+   "file": "Tema_10.32_Artritis_Reactiva.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Enfermedad de Beh et",
+   "file": "Tema_10.33_Enfermedad_de_Beh_et.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Osteoporosis",
+   "file": "Tema_10.34_Osteoporosis.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Lumbago Mecánico y Cervicalgia Mecánica",
+   "file": "Tema_10.35_Lumbago_Mec_nico_y_Cervicalgia_Mec_nica.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Raíces Nerviosas en Cervicobraquialgia y Lumbociática",
+   "file": "Tema_10.36_Ra_ces_Nerviosas_en_Cervicobraquialgia_y_Lumboci_tica.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Marcadores en Reumatología: Casos Clínicos",
+   "file": "Tema_10.3_Marcadores_en_Reumatolog_a_Casos_Cl_nicos.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Monoartritis Aguda: Enfrentamiento Diagnóstico",
+   "file": "Tema_10.4_Monoartritis_Aguda_Enfrentamiento_Diagn_stico.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis por Cristales: Gota y Condrocalcinosis",
+   "file": "Tema_10.5_Artritis_por_Cristales_Gota_y_Condrocalcinosis.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Séptica",
+   "file": "Tema_10.6_Artritis_S_ptica.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artrosis",
+   "file": "Tema_10.7_Artrosis.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Reumatoide: Clínica y Diagnóstico",
+   "file": "Tema_10.8_Artritis_Reumatoide_Cl_nica_y_Diagn_stico.pdf"
+  },
+  {
+   "key": "reumatologia",
+   "capitulo": "Reumatologia",
+   "titulo": "Artritis Reumatoide: Tratamiento",
+   "file": "Tema_10.9_Artritis_Reumatoide_Tratamiento.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Trauma Cervical y Raquimedular",
+   "file": "Tema_1.10_Trauma_Cervical_y_Raquimedular.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Cáncer de Mama",
+   "file": "Tema_1.11_Estenosis_Carot_dea_Disecci_n_Carot_dea_y_Vertebral.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "C ncer de Mama",
+   "file": "Tema_1.12_C_ncer_de_Mama.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Patolog a Benigna de Mama",
+   "file": "Tema_1.13_Patolog_a_Benigna_de_Mama.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Anestesia I",
+   "file": "Tema_1.14_Anestesia_I.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Complicaciones Postquir rgicas",
+   "file": "Tema_1.1_Complicaciones_Postquir_rgicas.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Fiebre Postquirurgica",
+   "file": "Tema_1.2_Fiebre_Postquirurgica.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Clasificaci n De La Herida Operatoria",
+   "file": "Tema_1.3_Clasificaci_n_De_La_Herida_Operatoria.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Herida Escaras Cicatrices Patol gicas",
+   "file": "Tema_1.4_Herida_Escaras_Cicatrices_Patol_gicas.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Fur nculos Abscesos Flegmones Panadizos Onicocriptosis",
+   "file": "Tema_1.5_Fur_nculos_Abscesos_Flegmones_Panadizos_Onicocriptosis.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Hernias",
+   "file": "Tema_1.6_Hernias.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Mordeduras y Quemaduras",
+   "file": "Tema_1.7_Mordeduras_y_Quemaduras.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Patolog a Pilonidal",
+   "file": "Tema_1.8_Patolog_a_Pilonidal.pdf"
+  },
+  {
+   "key": "cirugiageneralyanestesia",
+   "capitulo": "Cirugia General y Anestesia",
+   "titulo": "Tumores de Partes Blandas",
+   "file": "Tema_1.9_Tumores_de_Partes_Blandas.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Fractura de Cadera",
+   "file": "Tema_2.10_Fractura_de_Cadera.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Lesiones de Partes Blandas",
+   "file": "Tema_2.11_Lesiones_de_Partes_Blandas.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Tumores seos",
+   "file": "Tema_2.12_Tumores_seos.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Traumatologia Infantil",
+   "file": "Tema_2.13_Traumatologia_Infantil.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Artrosis Y Monoartritis",
+   "file": "Tema_2.14_Artrosis_Y_Monoartritis.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Lumbago Cervicalgia Hombro Doloroso Codo Doloroso Tendinitis Bursitis Fibromialgia",
+   "file": "Tema_2.15_Lumbago_Cervicalgia_Hombro_Doloroso_Codo_Doloroso_Tendinitis_Bursitis_Fibromialgia.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Fracturas: Generalidades",
+   "file": "Tema_2.1_Fracturas_Generalidades.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Fracturas Expuestas",
+   "file": "Tema_2.2_Fracturas_Expuestas.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Complicaciones de las Fracturas I",
+   "file": "Tema_2.3_Complicaciones_de_las_Fracturas_I.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Complicaciones de las Fracturas II",
+   "file": "Tema_2.4_Complicaciones_de_las_Fracturas_II.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Complicaciones de las Fracturas III",
+   "file": "Tema_2.5_Complicaciones_de_las_Fracturas_III.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Politraumatismos y Fractura de Pelvis",
+   "file": "Tema_2.6_Politraumatismos_y_Fractura_de_Pelvis.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Lesiones de Extremidades Superiores",
+   "file": "Tema_2.7_Lesiones_de_Extremidades_Superiores.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Lesiones de Extremidades Superiores",
+   "file": "Tema_2.8_Lesiones_de_Extremidades_Inferiores.pdf"
+  },
+  {
+   "key": "traumatologia",
+   "capitulo": "Traumatologia",
+   "titulo": "Lesiones de Rodilla",
+   "file": "Tema_2.9_Lesiones_de_Rodilla.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Testículo Agudo",
+   "file": "Tema_3.10_Test_culo_Agudo.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Orquiepididimitis",
+   "file": "Tema_3.11_Orquiepididimitis.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Patología Escrotal Crónica",
+   "file": "Tema_3.12_Patolog_a_Escrotal_Cr_nica.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Tumor Renal",
+   "file": "Tema_3.13_Tumor_Renal.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Quiste Renal Simple y Ri n Poliqu stico",
+   "file": "Tema_3.14_Quiste_Renal_Simple_y_Ri_n_Poliqu_stico.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Estudio de la Hematuria",
+   "file": "Tema_3.15_Estudio_de_la_Hematuria.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Litiasis Urológica",
+   "file": "Tema_3.1_Litiasis_Urol_gica.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Uropatía Obstructiva Baja",
+   "file": "Tema_3.2_Uropat_a_Obstructiva_Baja.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Vejiga Neurogénica",
+   "file": "Tema_3.3_Vejiga_Neurog_nica.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Retención Urinaria Aguda",
+   "file": "Tema_3.4_Retenci_n_Urinaria_Aguda.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Cáncer de Próstata: Screening, Clínica y Diagnóstico",
+   "file": "Tema_3.5_C_ncer_de_Pr_stata_Screening_Cl_nica_y_Diagn_stico.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Cáncer de Próstata: Tratamiento",
+   "file": "Tema_3.6_C_ncer_de_Pr_stata_Tratamiento.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Prostatitis Aguda y Crónica",
+   "file": "Tema_3.7_Prostatitis_Aguda_y_Cr_nica.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Incontinencia Urinaria: Clínica y Causas",
+   "file": "Tema_3.8_Incontinencia_Urinaria_Cl_nica_y_Causas.pdf"
+  },
+  {
+   "key": "urologia",
+   "capitulo": "Urologia",
+   "titulo": "Incontinencia Urinaria: Tratamiento",
+   "file": "Tema_3.9_Incontinencia_Urinaria_Tratamiento.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Dermatitis Atópica",
+   "file": "Tema_4.10_Dermatitis_At_pica.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Dermatitis Seborreica",
+   "file": "Tema_4.11_Dermatitis_Seborreica.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Dermatitis de Contacto",
+   "file": "Tema_4.12_Dermatitis_de_Contacto.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Eccema Dishidrótico",
+   "file": "Tema_4.13_Eccema_Dishidr_tico.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Eritema Pernio",
+   "file": "Tema_4.14_Eritema_Pernio.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Urticaria",
+   "file": "Tema_4.15_Urticaria.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Prurigo",
+   "file": "Tema_4.16_Prurigo.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Dermatosis Asociadas a la Luz Solar",
+   "file": "Tema_4.17_Dermatosis_Asociadas_a_la_Luz_Solar.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Enfermedades Ampollares",
+   "file": "Tema_4.18_Enfermedades_Ampollares.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Enfermedades Autoinmunes con Im genes",
+   "file": "Tema_4.19_Enfermedades_Autoinmunes_con_Im_genes.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Generalidades de Dermatología",
+   "file": "Tema_4.1_Generalidades_de_Dermatolog_a.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Enfermedades Autoinmunes con Imágenes",
+   "file": "Tema_4.20_Enfermedades_Autoinmunes_Cut_neas.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Tumores Cut neos Vasculares Benignos",
+   "file": "Tema_4.21_Tumores_Cut_neos_Vasculares_Benignos.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Lesiones Cut neas Premalignas",
+   "file": "Tema_4.22_Lesiones_Cut_neas_Premalignas.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Carcinomas Cut neos",
+   "file": "Tema_4.23_Carcinomas_Cut_neos.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Melanoma Maligno",
+   "file": "Tema_4.24_Melanoma_Maligno.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Psoriasis Vulgar",
+   "file": "Tema_4.2_Psoriasis_Vulgar.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Exantemas Eritematodescamativos",
+   "file": "Tema_4.3_Exantemas_Eritematodescamativos.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Liquen Simple Crónico, Liquen Plano y Liquen Escleroso",
+   "file": "Tema_4.4_Liquen_Simple_Cr_nico_Liquen_Plano_y_Liquen_Escleroso.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Acn",
+   "file": "Tema_4.5_Acn_.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Rosácea",
+   "file": "Tema_4.6_Ros_cea.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Alopecias",
+   "file": "Tema_4.7_Alopecias.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Vitíligo",
+   "file": "Tema_4.8_Vit_ligo.pdf"
+  },
+  {
+   "key": "dermatologia",
+   "capitulo": "Dermatologia",
+   "titulo": "Tests Diagnósticos",
+   "file": "Tema_4.9_Tests_Diagn_sticos.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "pérdida súbita de visión - resumen",
+   "file": "Tema_5.10_p_rdida_s_bita_de_visi_n.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "p rdida s bita de visi n - resumen",
+   "file": "Tema_5.11_p_rdida_s_bita_de_visi_n_-_resumen.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "vicios de refracci n",
+   "file": "Tema_5.12_vicios_de_refracci_n.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "traumatismo ocular",
+   "file": "Tema_5.13_traumatismo_ocular.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "cuerpo extra o ocular",
+   "file": "Tema_5.14_cuerpo_extra_o_ocular.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "s ndrome de ojo seco",
+   "file": "Tema_5.15_s_ndrome_de_ojo_seco.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "misceláneos 2",
+   "file": "Tema_5.16_miscel_neos_1.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "miscel neos 2",
+   "file": "Tema_5.17_miscel_neos_2.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "retinopat a hipertensiva",
+   "file": "Tema_5.18_retinopat_a_hipertensiva.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "neuroftalmología 2",
+   "file": "Tema_5.19_neuroftalmolog_a_1.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "ojo rojo",
+   "file": "Tema_5.1_ojo_rojo.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "neuroftalmología 3",
+   "file": "Tema_5.20_neuroftalmolog_a_2.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "neuroftalmolog a 3",
+   "file": "Tema_5.21_neuroftalmolog_a_3.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "oftalmología pediátrica 2",
+   "file": "Tema_5.22_oftalmolog_a_pedi_trica.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "oftalmolog a pedi trica 2",
+   "file": "Tema_5.23_oftalmolog_a_pedi_trica_2.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "Retinopat a del Prematuro",
+   "file": "Tema_5.24_Retinopat_a_del_Prematuro.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "ojo rojo superficial",
+   "file": "Tema_5.2_ojo_rojo_superficial.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "conjuntivitis especiales",
+   "file": "Tema_5.3_conjuntivitis_especiales.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "patología inflamatoria de párpados",
+   "file": "Tema_5.4_patolog_a_inflamatoria_de_p_rpados.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "patolog a inflamatoria de p rpados",
+   "file": "Tema_5.5_patolog_a_inflamatoria_de_p_rpados.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "ojo rojo profundo 2",
+   "file": "Tema_5.6_ojo_rojo_profundo.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "ojo rojo profundo 2",
+   "file": "Tema_5.7_ojo_rojo_profundo_2.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "celulitis preorbitaria",
+   "file": "Tema_5.8_celulitis_preorbitaria.pdf"
+  },
+  {
+   "key": "oftalmologia",
+   "capitulo": "Oftalmologia",
+   "titulo": "pérdida súbita de visión",
+   "file": "Tema_5.9_p_rdida_lenta_de_visi_n.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Patologías De Glándulas Salivales",
+   "file": "Tema_6.10_Patolog_as_De_Gl_ndulas_Salivales.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Tumores Salivales",
+   "file": "Tema_6.11_Tumores_Salivales.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Generalidades De Cuerpo Extraño",
+   "file": "Tema_6.12_Generalidades_De_Cuerpo_Extra_o.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Cuerpo Extraño Nasal Y Auditivo",
+   "file": "Tema_6.13_Cuerpo_Extra_o_Nasal_Y_Auditivo.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Cuerpo Extraño Laríngeo Y Bronquial",
+   "file": "Tema_6.14_Cuerpo_Extra_o_Lar_ngeo_Y_Bronquial.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Cuerpo Extra o En Heridas",
+   "file": "Tema_6.15_Cuerpo_Extra_o_En_Heridas.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Traumatismo ORL",
+   "file": "Tema_6.16_Traumatismo_ORL.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Traumatismo ORL",
+   "file": "Tema_6.17_Traumatismo_Timp_nico.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Disfon as Cr nicas",
+   "file": "Tema_6.18_Disfon_as_Cr_nicas.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Estridor Cong nito",
+   "file": "Tema_6.19_Estridor_Cong_nito.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Amigdalitis Aguda",
+   "file": "Tema_6.1_Amigdalitis_Aguda.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Laringitis Aguda",
+   "file": "Tema_6.20_Laringitis_Aguda.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Otras Causas De Disfon as Aguda",
+   "file": "Tema_6.21_Otras_Causas_De_Disfon_as_Aguda.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Heridas De Cara Y Cuero Cabelludo",
+   "file": "Tema_6.22_Heridas_De_Cara_Y_Cuero_Cabelludo.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Generalidades Hipoacusia",
+   "file": "Tema_6.23_Generalidades_Hipoacusia.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Audiometr a Y Test De Diapasones",
+   "file": "Tema_6.24_Audiometr_a_Y_Test_De_Diapasones.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Hipoacusia De Conducci n",
+   "file": "Tema_6.25_Hipoacusia_De_Conducci_n.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Impedanciometr a",
+   "file": "Tema_6.26_Impedanciometr_a.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Hipoacusias Sensorioneurales",
+   "file": "Tema_6.27_Hipoacusias_Sensorioneurales.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Hipoacusia Cong nita",
+   "file": "Tema_6.28_Hipoacusia_Cong_nita.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Trastorno De La Degluci n",
+   "file": "Tema_6.29_Trastorno_De_La_Degluci_n.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Casos De Amigdalitis",
+   "file": "Tema_6.2_Casos_De_Amigdalitis.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Trastorno Del Habla",
+   "file": "Tema_6.30_Trastorno_Del_Habla.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Vertigo",
+   "file": "Tema_6.31_Vertigo.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Vertigo",
+   "file": "Tema_6.32_Causas_Espec_ficas_De_Vertigo.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Par lisis Facial",
+   "file": "Tema_6.33_Par_lisis_Facial.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Parálisis Facial",
+   "file": "Tema_6.34_Causas_De_Par_lisis_Facial.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Sinusitis",
+   "file": "Tema_6.35_Sinusitis.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Rinitis",
+   "file": "Tema_6.36_Rinitis.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Rinitis",
+   "file": "Tema_6.37_Manejo_De_La_Rinitis_Al_rgica.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Manejo De La Rinitis Alérgica",
+   "file": "Tema_6.38_Rinitis_No_Al_rgicas.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Prick Test",
+   "file": "Tema_6.39_Prick_Test.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Complicaciones De Amigdalitis Pultacea",
+   "file": "Tema_6.3_Complicaciones_De_Amigdalitis_Pultacea.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Terapia Biol gica En Alergias Graves",
+   "file": "Tema_6.40_Terapia_Biol_gica_En_Alergias_Graves.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Poliposis Nasal",
+   "file": "Tema_6.41_Poliposis_Nasal.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Epistaxis",
+   "file": "Tema_6.42_Epistaxis.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Casos Rinologia",
+   "file": "Tema_6.43_Casos_Rinologia.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Alergia Y Resistencia a La Penicilina",
+   "file": "Tema_6.44_Alergia_Y_Resistencia_a_La_Penicilina.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Otitis Media Aguda",
+   "file": "Tema_6.45_Otitis_Media_Aguda.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Otitis Media Aguda",
+   "file": "Tema_6.46_Complicaciones_De_La_Otitis_Media.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Otitis Media Cronica",
+   "file": "Tema_6.47_Otitis_Media_Cronica.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Amigdalectomia",
+   "file": "Tema_6.4_Amigdalectomia.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Hipertrofia De Adenoides",
+   "file": "Tema_6.5_Hipertrofia_De_Adenoides.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Respirador Bucal",
+   "file": "Tema_6.6_Respirador_Bucal.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Cáncer De Cabeza Y Cuello",
+   "file": "Tema_6.7_C_ncer_De_Cabeza_Y_Cuello.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Cáncer Nasosinusal Y Boca",
+   "file": "Tema_6.8_C_ncer_Nasosinusal_Y_Boca.pdf"
+  },
+  {
+   "key": "otorrinolaringologia",
+   "capitulo": "Otorrinolaringologia",
+   "titulo": "Cáncer De Faringe Y Laringe",
+   "file": "Tema_6.9_C_ncer_De_Faringe_Y_Laringe.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos del Ánimo: Intento Suicida y Suicidio",
+   "file": "Tema_7.10_Trastornos_del_nimo_Intento_Suicida_y_Suicidio.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Intoxicaciones: Síndromes Clínicos y Manejo",
+   "file": "Tema_7.11_Intoxicaciones_S_ndromes_Cl_nicos_y_Manejo.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Ansiosos I: Generalidades y Crisis de Pánico",
+   "file": "Tema_7.12_Trastornos_Ansiosos_I_Generalidades_y_Crisis_de_P_nico.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Ansiosos: TAG, Agorafobia y Fobia Social",
+   "file": "Tema_7.13_Trastornos_Ansiosos_TAG_Agorafobia_y_Fobia_Social.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Ansiosos: TOC, TEPT y Fobia Específica",
+   "file": "Tema_7.14_Trastornos_Ansiosos_TOC_TEPT_y_Fobia_Espec_fica.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Psiquiatría Infantil: Trastornos del Ánimo y Trastornos Ansiosos",
+   "file": "Tema_7.15_Psiquiatr_a_Infantil_Trastornos_del_nimo_y_Trastornos_Ansiosos.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Psicóticos: Esquizofrenia",
+   "file": "Tema_7.16_Trastornos_Psic_ticos_Esquizofrenia.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Psicóticos: Trastorno Delirante, Esquizoafectivo y Psicosis Breve",
+   "file": "Tema_7.17_Trastornos_Psic_ticos_Trastorno_Delirante_Esquizoafectivo_y_Psicosis_Breve.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Consumo de Sustancias: Dependencia, Abuso y Entrevista Motivacional",
+   "file": "Tema_7.18_Consumo_de_Sustancias_Dependencia_Abuso_y_Entrevista_Motivacional.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Consumo de Alcohol: Alcoholismo y Síndromes de Abstinencia",
+   "file": "Tema_7.19_Consumo_de_Alcohol_Alcoholismo_y_S_ndromes_de_Abstinencia.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Psiquiatría Infantil: Trastorno del Espectro Autista",
+   "file": "Tema_7.1_Psiquiatr_a_Infantil_Trastorno_del_Espectro_Autista.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Conversivos y Disociativos",
+   "file": "Tema_7.20_Trastornos_Conversivos_y_Disociativos.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos de Personalidad: Clúster A y B",
+   "file": "Tema_7.21_Trastornos_de_Personalidad_Cl_ster_A_y_B.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos de Personalidad: Clúster C y Casos Clínicos",
+   "file": "Tema_7.22_Trastornos_de_Personalidad_Cl_ster_C_y_Casos_Cl_nicos.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos Somatomorfos",
+   "file": "Tema_7.23_Trastornos_Somatomorfos.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos de la Alimentación: Anorexia y Bulimia Nervosa",
+   "file": "Tema_7.24_Trastornos_de_la_Alimentaci_n_Anorexia_y_Bulimia_Nervosa.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Psiquiatría Infantil: TDA e Discapacidad Intelectual",
+   "file": "Tema_7.2_Psiquiatr_a_Infantil_TDA_e_Discapacidad_Intelectual.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Psiquiatría Infantil: Conducta y Trastornos del Comportamiento",
+   "file": "Tema_7.3_Psiquiatr_a_Infantil_Conducta_y_Trastornos_del_Comportamiento.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Maltrato Infantil y Violencia Intrafamiliar",
+   "file": "Tema_7.4_Maltrato_Infantil_y_Violencia_Intrafamiliar.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Psiquiatría Adultos: Generalidades y Clasificación",
+   "file": "Tema_7.5_Psiquiatr_a_Adultos_Generalidades_y_Clasificaci_n.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos del Ánimo: Depresión Mayor",
+   "file": "Tema_7.6_Trastornos_del_nimo_Depresi_n_Mayor.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos del Ánimo: Antidepresivos",
+   "file": "Tema_7.7_Trastornos_del_nimo_Antidepresivos.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos del Ánimo: Trastorno Adaptativo y Distimia",
+   "file": "Tema_7.8_Trastornos_del_nimo_Trastorno_Adaptativo_y_Distimia.pdf"
+  },
+  {
+   "key": "psiquiatriageneral",
+   "capitulo": "Psiquiatria General",
+   "titulo": "Trastornos del Ánimo: Trastorno Bipolar",
+   "file": "Tema_7.9_Trastornos_del_nimo_Trastorno_Bipolar.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Muerte Súbita del Lactante y ALTE",
+   "file": "Tema_1.10_Muerte_S_bita_del_Lactante_y_ALTE.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Diarrea en Pediatría",
+   "file": "Tema_1.11_Diarrea_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Reflujo, Dolor Abdominal y Constipación en Pediatría",
+   "file": "Tema_1.12_Reflujo_Dolor_Abdominal_y_Constipaci_n_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Púrpura y Anemia en Pediatría",
+   "file": "Tema_1.13_P_rpura_y_Anemia_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Diagnóstico Nutricional y Talla Baja en Pediatría",
+   "file": "Tema_1.14_Diagn_stico_Nutricional_y_Talla_Baja_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Nefrología en Pediatría",
+   "file": "Tema_1.15_Nefrolog_a_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Infecciones Respiratorias en Pediatría",
+   "file": "Tema_1.16_Infecciones_Respiratorias_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Síndrome Bronquial Obstructivo (SBO) en Pediatría",
+   "file": "Tema_1.17_S_ndrome_Bronquial_Obstructivo_SBO_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Vacunas y Alimentación en Pediatría",
+   "file": "Tema_1.18_Vacunas_y_Alimentaci_n_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Ictericia Neonatal",
+   "file": "Tema_1.1_Ictericia_Neonatal.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Síndrome de Distress Respiratorio del Recién Nacido (SDR)",
+   "file": "Tema_1.2_S_ndrome_de_Distress_Respiratorio_del_Reci_n_Nacido_SDR_.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Tipos de Recién Nacido",
+   "file": "Tema_1.3_Tipos_de_Reci_n_Nacido.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Patología Neonatal General",
+   "file": "Tema_1.4_Patolog_a_Neonatal_General.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Microcefalia, Macrocefalia y Cefalea en Niños",
+   "file": "Tema_1.5_Microcefalia_Macrocefalia_y_Cefalea_en_Ni_os.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Temas de Neurología Pediátrica",
+   "file": "Tema_1.6_Temas_de_Neurolog_a_Pedi_trica.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Síndrome de Down (Trisomía 21)",
+   "file": "Tema_1.7_S_ndrome_de_Down_Trisom_a_21_.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Inmunodeficiencias en Pediatría",
+   "file": "Tema_1.8_Inmunodeficiencias_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "pediatria",
+   "capitulo": "Pediatria",
+   "titulo": "Fiebre en Pediatría",
+   "file": "Tema_1.9_Fiebre_en_Pediatr_a.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Patolog a Maligna del Cuello Uterino NIC y CCU",
+   "file": "Tema_2.10_Patolog_a_Maligna_del_Cuello_Uterino_NIC_y_CCU_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Tumor Ov rico Tumor Anexial",
+   "file": "Tema_2.11_Tumor_Ov_rico_Tumor_Anexial_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Algias P lvicas Agudas APA",
+   "file": "Tema_2.12_Algias_P_lvicas_Agudas_APA_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Proceso Inflamatorio P lvico PIP EIP",
+   "file": "Tema_2.13_Proceso_Inflamatorio_P_lvico_PIP_EIP_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Algias P lvicas Cr nicas APC y Dismenorrea",
+   "file": "Tema_2.14_Algias_P_lvicas_Cr_nicas_APC_y_Dismenorrea.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Endometriosis",
+   "file": "Tema_2.15_Endometriosis.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Infertilidad",
+   "file": "Tema_2.16_Infertilidad.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "M todos Anticonceptivos",
+   "file": "Tema_2.17_M_todos_Anticonceptivos.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Climaterio y Menopausia",
+   "file": "Tema_2.18_Climaterio_y_Menopausia.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Prolapso Genital",
+   "file": "Tema_2.19_Prolapso_Genital.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Amenorrea",
+   "file": "Tema_2.1_Amenorrea.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Ginecología Infantil",
+   "file": "Tema_2.20_Ginecolog_a_Infantil.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Amenorrea",
+   "file": "Tema_2.2_Amenorrea.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Oligomenorrea y S ndrome de Ovario Poliqu stico SOP",
+   "file": "Tema_2.3_Oligomenorrea_y_S_ndrome_de_Ovario_Poliqu_stico_SOP_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Sangrado Uterino Anormal SUA",
+   "file": "Tema_2.4_Sangrado_Uterino_Anormal_SUA_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Patolog a Benigna del tero",
+   "file": "Tema_2.5_Patolog_a_Benigna_del_tero.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Patolog a Maligna del tero Endometrio",
+   "file": "Tema_2.6_Patolog_a_Maligna_del_tero_Endometrio_.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Leucorrea",
+   "file": "Tema_2.7_Leucorrea.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Quiste y Absceso de Gl ndula de Bartolino",
+   "file": "Tema_2.8_Quiste_y_Absceso_de_Gl_ndula_de_Bartolino.pdf"
+  },
+  {
+   "key": "ginecologia",
+   "capitulo": "Ginecologia",
+   "titulo": "Prevenci n del C ncer de Cuello Uterino",
+   "file": "Tema_2.9_Prevenci_n_del_C_ncer_de_Cuello_Uterino.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Aborto Retenido",
+   "file": "Tema_3.10_Aborto_Retenido.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Óbito Fetal",
+   "file": "Tema_3.11__bito_Fetal.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Aborto Completo vs. Embarazo Ectópico Roto",
+   "file": "Tema_3.12_Aborto_Completo_vs._Embarazo_Ect_pico_Roto.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Aborto Séptico",
+   "file": "Tema_3.13_Aborto_S_ptico.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Causales de Aborto en Chile (Ley 21.030)",
+   "file": "Tema_3.14_Causales_de_Aborto_en_Chile_Ley_21.030_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Embarazo Ectópico — Definición y Diagnóstico",
+   "file": "Tema_3.15_Embarazo_Ect_pico_Definici_n_y_Diagn_stico.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Embarazo Ectópico — Tratamiento",
+   "file": "Tema_3.16_Embarazo_Ect_pico_Tratamiento.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Embarazo Ectópico — Casos Clínicos",
+   "file": "Tema_3.17_Embarazo_Ect_pico_Casos_Cl_nicos.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Enfermedad Trofoblástica Gestacional (ETG)",
+   "file": "Tema_3.18_Enfermedad_Trofobl_stica_Gestacional_ETG_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Metrorragia de la Segunda Mitad del Embarazo",
+   "file": "Tema_3.19_Metrorragia_de_la_Segunda_Mitad_del_Embarazo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Control Antenatal y Embarazo Fisiológico",
+   "file": "Tema_3.1_Control_Antenatal_y_Embarazo_Fisiol_gico.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Placenta Previa Asintomática",
+   "file": "Tema_3.20_Placenta_Previa_Asintom_tica.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Espectro de la Placenta Acreta",
+   "file": "Tema_3.21_Espectro_de_la_Placenta_Acreta.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Síndrome Hipertensivo del Embarazo — Diagnóstico y Clasificación",
+   "file": "Tema_3.22_S_ndrome_Hipertensivo_del_Embarazo_Diagn_stico_y_Clasificaci_n.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Atención Inmediata del Recién Nacido y Asfixia Neonatal",
+   "file": "Tema_3.23_Atenci_n_Inmediata_del_Reci_n_Nacido_y_Asfixia_Neonatal.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Tratamiento del Síndrome Hipertensivo del Embarazo",
+   "file": "Tema_3.24_Tratamiento_del_S_ndrome_Hipertensivo_del_Embarazo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Eclampsia",
+   "file": "Tema_3.25_Eclampsia.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Prevención de la Preeclampsia",
+   "file": "Tema_3.26_Prevenci_n_de_la_Preeclampsia.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Colestasis Intrahepática del Embarazo (CIE)",
+   "file": "Tema_3.27_Colestasis_Intrahep_tica_del_Embarazo_CIE_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Hígado Graso Agudo del Embarazo (HGAE)",
+   "file": "Tema_3.28_H_gado_Graso_Agudo_del_Embarazo_HGAE_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Síndrome de HELLP",
+   "file": "Tema_3.29_S_ndrome_de_HELLP.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Determinación de la Edad Gestacional (EG)",
+   "file": "Tema_3.2_Determinaci_n_de_la_Edad_Gestacional_EG_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Hepatopatías del Embarazo — Resumen Comparativo",
+   "file": "Tema_3.30_Hepatopat_as_del_Embarazo_Resumen_Comparativo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Embarazo Gemelar — Clasificación y Diagnóstico",
+   "file": "Tema_3.31_Embarazo_Gemelar_Clasificaci_n_y_Diagn_stico.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Embarazo Gemelar — Manejo y Complicaciones Generales",
+   "file": "Tema_3.32_Embarazo_Gemelar_Manejo_y_Complicaciones_Generales.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Manejo de la Muerte de un Gemelo",
+   "file": "Tema_3.33_Manejo_de_la_Muerte_de_un_Gemelo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Complicaciones del Embarazo Gemelar Monocorial",
+   "file": "Tema_3.34_Complicaciones_del_Embarazo_Gemelar_Monocorial.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "RCIU — Definición y Clasificación",
+   "file": "Tema_3.35_RCIU_Definici_n_y_Clasificaci_n.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Doppler Fetal — Interpretación",
+   "file": "Tema_3.36_Doppler_Fetal_Interpretaci_n.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "RCIU — Momentos y Vía de Interrupción",
+   "file": "Tema_3.37_RCIU_Momentos_y_V_a_de_Interrupci_n.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Parto Prematuro vs. RPM — Paralelo",
+   "file": "Tema_3.38_Parto_Prematuro_vs._RPM_Paralelo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Trabajo de Parto Prematuro — Manejo",
+   "file": "Tema_3.39_Trabajo_de_Parto_Prematuro_Manejo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Anemia en el Embarazo",
+   "file": "Tema_3.3_Anemia_en_el_Embarazo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Rotura Prematura de Membranas (RPM)",
+   "file": "Tema_3.40_Rotura_Prematura_de_Membranas_RPM_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Corioamnionitis / Infección Intraamniótica",
+   "file": "Tema_3.41_Corioamnionitis_Infecci_n_Intraamni_tica.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Profilaxis de Streptococcus agalactiae (SGB / Grupo B)",
+   "file": "Tema_3.42_Profilaxis_de_Streptococcus_agalactiae_SGB_Grupo_B_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Parto Vaginal",
+   "file": "Tema_3.43_Parto_Vaginal.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Distocias de Presentación",
+   "file": "Tema_3.44_Distocias_de_Presentaci_n.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Metrorragias del Parto (Intraparto)",
+   "file": "Tema_3.45_Metrorragias_del_Parto_Intraparto_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Detección de Hipoxia Fetal Intraparto — MEFI",
+   "file": "Tema_3.46_Detecci_n_de_Hipoxia_Fetal_Intraparto_MEFI.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Detección de Hipoxia Fetal Anteparto",
+   "file": "Tema_3.47_Detecci_n_de_Hipoxia_Fetal_Anteparto.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "SHE — Casos Clínicos Tipo EUNACOM",
+   "file": "Tema_3.48_SHE_Casos_Cl_nicos_Tipo_EUNACOM.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Puerperio Normal",
+   "file": "Tema_3.49_Puerperio_Normal.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Hiperemesis Gravídica",
+   "file": "Tema_3.4_Hiperemesis_Grav_dica.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Puerperio Patológico — Endometritis y Trombosis",
+   "file": "Tema_3.50_Puerperio_Patol_gico_Endometritis_y_Trombosis.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Metrorragias Puerperales (Hemorragia Postparto)",
+   "file": "Tema_3.51_Metrorragias_Puerperales_Hemorragia_Postparto_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Patología Mamaria en el Puerperio",
+   "file": "Tema_3.52_Patolog_a_Mamaria_en_el_Puerperio.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Lactancia Materna",
+   "file": "Tema_3.53_Lactancia_Materna.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Psiquiatría Obstétrica",
+   "file": "Tema_3.54_Psiquiatr_a_Obst_trica.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Diabetes en el Embarazo — Diagnóstico y Clasificación",
+   "file": "Tema_3.5_Diabetes_en_el_Embarazo_Diagn_stico_y_Clasificaci_n.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Tratamiento de la Diabetes en el Embarazo",
+   "file": "Tema_3.6_Tratamiento_de_la_Diabetes_en_el_Embarazo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Control Obstétrico de la Diabetes en el Embarazo",
+   "file": "Tema_3.7_Control_Obst_trico_de_la_Diabetes_en_el_Embarazo.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Metrorragia de la Primera Mitad del Embarazo (< 20 semanas)",
+   "file": "Tema_3.8_Metrorragia_de_la_Primera_Mitad_del_Embarazo_20_semanas_.pdf"
+  },
+  {
+   "key": "obstetricia",
+   "capitulo": "Obstetricia",
+   "titulo": "Aborto Espontáneo",
+   "file": "Tema_3.9_Aborto_Espont_neo.pdf"
+  }
+ ],
+ "bloques": [
+  {
+   "seccion": "cardiologia",
+   "seccionNombre": "Cardiología",
+   "bloque": 1,
+   "nombre": "Arritmias y Paro Cardiorrespiratorio",
+   "ids": 9
+  },
+  {
+   "seccion": "cardiologia",
+   "seccionNombre": "Cardiología",
+   "bloque": 2,
+   "nombre": "Cardiopatía Coronaria",
+   "ids": 6
+  },
+  {
+   "seccion": "cardiologia",
+   "seccionNombre": "Cardiología",
+   "bloque": 3,
+   "nombre": "Insuficiencia Cardíaca y Enfermedades del Miocardio",
+   "ids": 6
+  },
+  {
+   "seccion": "cardiologia",
+   "seccionNombre": "Cardiología",
+   "bloque": 4,
+   "nombre": "Valvulopatías, Cardiopatías Congénitas y Endocarditis",
+   "ids": 7
+  },
+  {
+   "seccion": "cardiologia",
+   "seccionNombre": "Cardiología",
+   "bloque": 5,
+   "nombre": "Hipertensión Arterial, Pericardio y Patología Vascular",
+   "ids": 10
+  },
+  {
+   "seccion": "gastroenterologia",
+   "seccionNombre": "Gastroenterología",
+   "bloque": 1,
+   "nombre": "Esófago y Estómago",
+   "ids": 6
+  },
+  {
+   "seccion": "gastroenterologia",
+   "seccionNombre": "Gastroenterología",
+   "bloque": 2,
+   "nombre": "Intestino y Colon",
+   "ids": 6
+  },
+  {
+   "seccion": "gastroenterologia",
+   "seccionNombre": "Gastroenterología",
+   "bloque": 3,
+   "nombre": "Hígado",
+   "ids": 4
+  },
+  {
+   "seccion": "gastroenterologia",
+   "seccionNombre": "Gastroenterología",
+   "bloque": 4,
+   "nombre": "Vía Biliar y Páncreas",
+   "ids": 2
+  },
+  {
+   "seccion": "gastroenterologia",
+   "seccionNombre": "Gastroenterología",
+   "bloque": 5,
+   "nombre": "Abdomen Agudo y Urgencias Digestivas",
+   "ids": 4
+  },
+  {
+   "seccion": "gastroenterologia",
+   "seccionNombre": "Gastroenterología",
+   "bloque": 6,
+   "nombre": "Gastroenterología y Cirugía Pediátrica",
+   "ids": 4
+  },
+  {
+   "seccion": "neumologia",
+   "seccionNombre": "Neumología",
+   "bloque": 1,
+   "nombre": "Vía Aérea Obstructiva y Función Pulmonar",
+   "ids": 6
+  },
+  {
+   "seccion": "neumologia",
+   "seccionNombre": "Neumología",
+   "bloque": 2,
+   "nombre": "Infecciones Respiratorias Bajas y Supuraciones",
+   "ids": 5
+  },
+  {
+   "seccion": "neumologia",
+   "seccionNombre": "Neumología",
+   "bloque": 3,
+   "nombre": "Patología Pleural y Urgencias Torácicas",
+   "ids": 5
+  },
+  {
+   "seccion": "neumologia",
+   "seccionNombre": "Neumología",
+   "bloque": 4,
+   "nombre": "Oncología Pulmonar, Intersticio y Vascular",
+   "ids": 5
+  },
+  {
+   "seccion": "neumologia",
+   "seccionNombre": "Neumología",
+   "bloque": 5,
+   "nombre": "Cuidados Críticos, Ventilación y Medicina del Sueño",
+   "ids": 4
+  },
+  {
+   "seccion": "nefrologia",
+   "seccionNombre": "Nefrología",
+   "bloque": 1,
+   "nombre": "Injuria Renal Aguda (IRA) y Urgencias Nefrológicas",
+   "ids": 4
+  },
+  {
+   "seccion": "nefrologia",
+   "seccionNombre": "Nefrología",
+   "bloque": 2,
+   "nombre": "Trastornos del Sodio y del Agua (Disnatremias)",
+   "ids": 4
+  },
+  {
+   "seccion": "nefrologia",
+   "seccionNombre": "Nefrología",
+   "bloque": 3,
+   "nombre": "Trastornos del Potasio y Equilibrio Ácido-Base",
+   "ids": 4
+  },
+  {
+   "seccion": "nefrologia",
+   "seccionNombre": "Nefrología",
+   "bloque": 4,
+   "nombre": "Síndromes Glomerulares y Nefropatías Médicas",
+   "ids": 5
+  },
+  {
+   "seccion": "nefrologia",
+   "seccionNombre": "Nefrología",
+   "bloque": 5,
+   "nombre": "Enfermedad Renal Crónica, Hipertensión Renovascular y Nefropatías Crónicas",
+   "ids": 5
+  },
+  {
+   "seccion": "diabetes",
+   "seccionNombre": "Diabetes y Dislipidemias",
+   "bloque": 1,
+   "nombre": "Diagnóstico, Clasificación y Tamizaje de Diabetes",
+   "ids": 5
+  },
+  {
+   "seccion": "diabetes",
+   "seccionNombre": "Diabetes y Dislipidemias",
+   "bloque": 2,
+   "nombre": "Farmacoterapia Oral y Manejo de DM2 en APS",
+   "ids": 5
+  },
+  {
+   "seccion": "diabetes",
+   "seccionNombre": "Diabetes y Dislipidemias",
+   "bloque": 3,
+   "nombre": "Insulinoterapia y Manejo Hospitalario",
+   "ids": 4
+  },
+  {
+   "seccion": "diabetes",
+   "seccionNombre": "Diabetes y Dislipidemias",
+   "bloque": 4,
+   "nombre": "Emergencias Hiperglicémicas Agudas",
+   "ids": 5
+  },
+  {
+   "seccion": "diabetes",
+   "seccionNombre": "Diabetes y Dislipidemias",
+   "bloque": 5,
+   "nombre": "Complicaciones Crónicas y Dislipidemias",
+   "ids": 6
+  },
+  {
+   "seccion": "endocrinologia",
+   "seccionNombre": "Endocrinología",
+   "bloque": 1,
+   "nombre": "Patología Tiroidea Funcional: Hipotiroidismo y Tiroiditis",
+   "ids": 5
+  },
+  {
+   "seccion": "endocrinologia",
+   "seccionNombre": "Endocrinología",
+   "bloque": 2,
+   "nombre": "Tirotoxicosis, Bocio, Nódulo y Cáncer de Tiroides",
+   "ids": 5
+  },
+  {
+   "seccion": "endocrinologia",
+   "seccionNombre": "Endocrinología",
+   "bloque": 3,
+   "nombre": "Corteza y Médula Suprarrenal: Cushing, Addison, Conn y Feocromocitoma",
+   "ids": 5
+  },
+  {
+   "seccion": "endocrinologia",
+   "seccionNombre": "Endocrinología",
+   "bloque": 4,
+   "nombre": "Metabolismo Mineral, Calcio, Paratiroides y Hueso",
+   "ids": 4
+  },
+  {
+   "seccion": "endocrinologia",
+   "seccionNombre": "Endocrinología",
+   "bloque": 5,
+   "nombre": "Hipófisis, Hipotálamo, Neuroendocrinología y MEN",
+   "ids": 6
+  },
+  {
+   "seccion": "hematologia",
+   "seccionNombre": "Hematología",
+   "bloque": 1,
+   "nombre": "Síndromes Anémicos Hipoproliferativos y Carenciales",
+   "ids": 5
+  },
+  {
+   "seccion": "hematologia",
+   "seccionNombre": "Hematología",
+   "bloque": 2,
+   "nombre": "Anemias Macrocíticas, Hemolíticas y Hemoglobinopatías",
+   "ids": 5
+  },
+  {
+   "seccion": "hematologia",
+   "seccionNombre": "Hematología",
+   "bloque": 3,
+   "nombre": "Hemostasia Primaria, Plaquetas y Coagulopatías",
+   "ids": 5
+  },
+  {
+   "seccion": "hematologia",
+   "seccionNombre": "Hematología",
+   "bloque": 4,
+   "nombre": "Oncohematología: Neoplasias Mieloides y Linfoides",
+   "ids": 5
+  },
+  {
+   "seccion": "hematologia",
+   "seccionNombre": "Hematología",
+   "bloque": 5,
+   "nombre": "Urgencias Oncohematológicas, Trombofilias y Medicina Transfusional",
+   "ids": 4
+  },
+  {
+   "seccion": "infectologia",
+   "seccionNombre": "Infectología",
+   "bloque": 1,
+   "nombre": "Urgencias Críticas, Sepsis e Infecciones del SNC",
+   "ids": 4
+  },
+  {
+   "seccion": "infectologia",
+   "seccionNombre": "Infectología",
+   "bloque": 2,
+   "nombre": "Salud Pública, Profilaxis Post-Exposición e IAAS",
+   "ids": 4
+  },
+  {
+   "seccion": "infectologia",
+   "seccionNombre": "Infectología",
+   "bloque": 3,
+   "nombre": "Infecciones Crónicas, Retrovirales y Granulomatosas",
+   "ids": 5
+  },
+  {
+   "seccion": "infectologia",
+   "seccionNombre": "Infectología",
+   "bloque": 4,
+   "nombre": "Zoonosis, Medicina Tropical y Vectores",
+   "ids": 6
+  },
+  {
+   "seccion": "infectologia",
+   "seccionNombre": "Infectología",
+   "bloque": 5,
+   "nombre": "Infecciones Comunitarias, Exantemas y Huésped Inmunocomprometido",
+   "ids": 6
+  },
+  {
+   "seccion": "reumatologia",
+   "seccionNombre": "Reumatología",
+   "bloque": 1,
+   "nombre": "Artritis Inflamatorias, Cristales y Diagnóstico Articular",
+   "ids": 5
+  },
+  {
+   "seccion": "reumatologia",
+   "seccionNombre": "Reumatología",
+   "bloque": 2,
+   "nombre": "Artritis Reumatoide y Enfermedades del Tejido Conectivo",
+   "ids": 5
+  },
+  {
+   "seccion": "reumatologia",
+   "seccionNombre": "Reumatología",
+   "bloque": 3,
+   "nombre": "Esclerosis Sistémica, Miopatías Inflamatorias y Síndromes Autoinmunes",
+   "ids": 5
+  },
+  {
+   "seccion": "reumatologia",
+   "seccionNombre": "Reumatología",
+   "bloque": 4,
+   "nombre": "Espondiloartritis Seronegativas y Enfermedad de Behçet",
+   "ids": 5
+  },
+  {
+   "seccion": "reumatologia",
+   "seccionNombre": "Reumatología",
+   "bloque": 5,
+   "nombre": "Vasculitis Sistémicas, Reumatología de Partes Blandas y Metabolismo Óseo",
+   "ids": 4
+  },
+  {
+   "seccion": "neurologia",
+   "seccionNombre": "Neurología y Geriatría",
+   "bloque": 1,
+   "nombre": "Enfermedad Cerebrovascular y Urgencias Neurovasculares",
+   "ids": 7
+  },
+  {
+   "seccion": "neurologia",
+   "seccionNombre": "Neurología y Geriatría",
+   "bloque": 2,
+   "nombre": "Cefaleas, Síndromes Convulsivos y Epilepsia",
+   "ids": 5
+  },
+  {
+   "seccion": "neurologia",
+   "seccionNombre": "Neurología y Geriatría",
+   "bloque": 3,
+   "nombre": "Trastornos del Movimiento y Enfermedades Neurodegenerativas",
+   "ids": 5
+  },
+  {
+   "seccion": "neurologia",
+   "seccionNombre": "Neurología y Geriatría",
+   "bloque": 4,
+   "nombre": "Patología Neuromuscular, Desmielinizante y Nervio Periférico",
+   "ids": 5
+  },
+  {
+   "seccion": "neurologia",
+   "seccionNombre": "Neurología y Geriatría",
+   "bloque": 5,
+   "nombre": "Geriatría Clínica y Grandes Síndromes Geriátricos",
+   "ids": 4
+  },
+  {
+   "seccion": "cirugia",
+   "seccionNombre": "Cirugía General",
+   "bloque": 1,
+   "nombre": "Abdomen Agudo Quirúrgico",
+   "ids": 8
+  },
+  {
+   "seccion": "cirugia",
+   "seccionNombre": "Cirugía General",
+   "bloque": 2,
+   "nombre": "Pared Abdominal, Hernias y Proctología",
+   "ids": 3
+  },
+  {
+   "seccion": "cirugia",
+   "seccionNombre": "Cirugía General",
+   "bloque": 3,
+   "nombre": "Politraumatizado, Cirugía de Urgencia y Quemaduras (ATLS)",
+   "ids": 5
+  },
+  {
+   "seccion": "cirugia",
+   "seccionNombre": "Cirugía General",
+   "bloque": 4,
+   "nombre": "Preoperatorio, Anestesia y Complicaciones Quirúrgicas",
+   "ids": 5
+  },
+  {
+   "seccion": "traumatologia",
+   "seccionNombre": "Traumatología",
+   "bloque": 1,
+   "nombre": "Generalidades de Fracturas, Fracturas Expuestas y Complicaciones",
+   "ids": 4
+  },
+  {
+   "seccion": "traumatologia",
+   "seccionNombre": "Traumatología",
+   "bloque": 2,
+   "nombre": "Politrauma del Aparato Locomotor, Pelvis y Raquis",
+   "ids": 2
+  },
+  {
+   "seccion": "traumatologia",
+   "seccionNombre": "Traumatología",
+   "bloque": 3,
+   "nombre": "Extremidad Superior, Inferior y Cadera",
+   "ids": 5
+  },
+  {
+   "seccion": "traumatologia",
+   "seccionNombre": "Traumatología",
+   "bloque": 4,
+   "nombre": "Ortopedia Infantil, Tumores y Columna",
+   "ids": 4
+  },
+  {
+   "seccion": "urologia",
+   "seccionNombre": "Urología",
+   "bloque": 1,
+   "nombre": "Urolitiasis y Obstrucción Urinaria",
+   "ids": 4
+  },
+  {
+   "seccion": "urologia",
+   "seccionNombre": "Urología",
+   "bloque": 2,
+   "nombre": "Urgencias Urológicas y Escroto Agudo",
+   "ids": 4
+  },
+  {
+   "seccion": "urologia",
+   "seccionNombre": "Urología",
+   "bloque": 3,
+   "nombre": "Uro-Oncología",
+   "ids": 5
+  },
+  {
+   "seccion": "urologia",
+   "seccionNombre": "Urología",
+   "bloque": 4,
+   "nombre": "Infecciones Urológicas, Quistes y Hematuria",
+   "ids": 3
+  },
+  {
+   "seccion": "otorrino",
+   "seccionNombre": "Otorrinolaringología",
+   "bloque": 1,
+   "nombre": "Patología del Oído Externo y Medio",
+   "ids": 4
+  },
+  {
+   "seccion": "otorrino",
+   "seccionNombre": "Otorrinolaringología",
+   "bloque": 2,
+   "nombre": "Audiología y Trastornos del Equilibrio",
+   "ids": 4
+  },
+  {
+   "seccion": "otorrino",
+   "seccionNombre": "Otorrinolaringología",
+   "bloque": 3,
+   "nombre": "Rinología y Senos Paranasales",
+   "ids": 4
+  },
+  {
+   "seccion": "otorrino",
+   "seccionNombre": "Otorrinolaringología",
+   "bloque": 4,
+   "nombre": "Faringe, Laringe y Vía Aérea Superior",
+   "ids": 5
+  },
+  {
+   "seccion": "otorrino",
+   "seccionNombre": "Otorrinolaringología",
+   "bloque": 5,
+   "nombre": "Cuerpos Extraños, Glándulas Salivales y Oncología Cervical",
+   "ids": 3
+  },
+  {
+   "seccion": "oftalmologia",
+   "seccionNombre": "Oftalmología",
+   "bloque": 1,
+   "nombre": "Síndrome de Ojo Rojo y Superficie Ocular",
+   "ids": 5
+  },
+  {
+   "seccion": "oftalmologia",
+   "seccionNombre": "Oftalmología",
+   "bloque": 2,
+   "nombre": "Glaucoma y Patología del Cristalino",
+   "ids": 4
+  },
+  {
+   "seccion": "oftalmologia",
+   "seccionNombre": "Oftalmología",
+   "bloque": 3,
+   "nombre": "Pérdida Súbita de Visión y Retina",
+   "ids": 5
+  },
+  {
+   "seccion": "oftalmologia",
+   "seccionNombre": "Oftalmología",
+   "bloque": 4,
+   "nombre": "Trauma Ocular y Neuroftalmología",
+   "ids": 4
+  },
+  {
+   "seccion": "dermatologia",
+   "seccionNombre": "Dermatología",
+   "bloque": 1,
+   "nombre": "Semiología Cutánea, Acné, Rosácea y Alopecias",
+   "ids": 4
+  },
+  {
+   "seccion": "dermatologia",
+   "seccionNombre": "Dermatología",
+   "bloque": 2,
+   "nombre": "Dermatosis Inflamatorias, Psoriasis y Eccemas",
+   "ids": 4
+  },
+  {
+   "seccion": "dermatologia",
+   "seccionNombre": "Dermatología",
+   "bloque": 3,
+   "nombre": "Farmacodermias Graves y Enfermedades Ampollares",
+   "ids": 4
+  },
+  {
+   "seccion": "dermatologia",
+   "seccionNombre": "Dermatología",
+   "bloque": 4,
+   "nombre": "Oncología Cutánea, Lesiones Premalignas y Infecciones Cutáneas",
+   "ids": 6
+  },
+  {
+   "seccion": "psiquiatria",
+   "seccionNombre": "Psiquiatría",
+   "bloque": 1,
+   "nombre": "Trastornos del Ánimo y Urgencias Suicidas",
+   "ids": 5
+  },
+  {
+   "seccion": "psiquiatria",
+   "seccionNombre": "Psiquiatría",
+   "bloque": 2,
+   "nombre": "Trastornos de Ansiedad, TOC y Trauma",
+   "ids": 4
+  },
+  {
+   "seccion": "psiquiatria",
+   "seccionNombre": "Psiquiatría",
+   "bloque": 3,
+   "nombre": "Trastornos Psicóticos y Urgencias Psiquiátricas",
+   "ids": 6
+  },
+  {
+   "seccion": "psiquiatria",
+   "seccionNombre": "Psiquiatría",
+   "bloque": 4,
+   "nombre": "Adicciones, Personalidad y Salud Mental Infanto-Juvenil",
+   "ids": 5
+  },
+  {
+   "seccion": "pediatria",
+   "seccionNombre": "Pediatría",
+   "bloque": 1,
+   "nombre": "Crecimiento, Desarrollo y Vacunas PNI",
+   "ids": 6
+  },
+  {
+   "seccion": "pediatria",
+   "seccionNombre": "Pediatría",
+   "bloque": 2,
+   "nombre": "Respiratorio Pediátrico y Urgencias",
+   "ids": 6
+  },
+  {
+   "seccion": "pediatria",
+   "seccionNombre": "Pediatría",
+   "bloque": 3,
+   "nombre": "Infecciones, Exantemas y Digestivo Pediátrico",
+   "ids": 8
+  },
+  {
+   "seccion": "pediatria",
+   "seccionNombre": "Pediatría",
+   "bloque": 4,
+   "nombre": "Neonatología y Sala de Partos",
+   "ids": 8
+  },
+  {
+   "seccion": "obstetricia",
+   "seccionNombre": "Obstetricia",
+   "bloque": 1,
+   "nombre": "Control Prenatal y Evaluación Fetal",
+   "ids": 4
+  },
+  {
+   "seccion": "obstetricia",
+   "seccionNombre": "Obstetricia",
+   "bloque": 2,
+   "nombre": "Patologías Médicas del Embarazo",
+   "ids": 6
+  },
+  {
+   "seccion": "obstetricia",
+   "seccionNombre": "Obstetricia",
+   "bloque": 3,
+   "nombre": "Metrorragias de la Primera y Segunda Mitad del Embarazo",
+   "ids": 4
+  },
+  {
+   "seccion": "obstetricia",
+   "seccionNombre": "Obstetricia",
+   "bloque": 4,
+   "nombre": "Parto Prematuro, Mecanismo del Parto, Puerperio y Urgencias Obstétricas",
+   "ids": 7
+  },
+  {
+   "seccion": "ginecologia",
+   "seccionNombre": "Ginecología",
+   "bloque": 1,
+   "nombre": "Endocrinología Ginecológica, Ciclo Menstrual y SUA",
+   "ids": 4
+  },
+  {
+   "seccion": "ginecologia",
+   "seccionNombre": "Ginecología",
+   "bloque": 2,
+   "nombre": "Endometriosis, Piso Pélvico, Infertilidad y Anticoncepción",
+   "ids": 4
+  },
+  {
+   "seccion": "ginecologia",
+   "seccionNombre": "Ginecología",
+   "bloque": 3,
+   "nombre": "Infecciones Ginecológicas, Patología Vulvar y Climaterio",
+   "ids": 4
+  },
+  {
+   "seccion": "ginecologia",
+   "seccionNombre": "Ginecología",
+   "bloque": 4,
+   "nombre": "Oncología Ginecológica y Patología Mamaria",
+   "ids": 4
+  },
+  {
+   "seccion": "saludpublica",
+   "seccionNombre": "Salud Pública",
+   "bloque": 1,
+   "nombre": "Sistema de Salud Chileno, Red Asistencial y Vigilancia Epidemiológica",
+   "ids": 6
+  },
+  {
+   "seccion": "saludpublica",
+   "seccionNombre": "Salud Pública",
+   "bloque": 2,
+   "nombre": "Epidemiología Clínica, Bioestadística y Tamizaje",
+   "ids": 5
+  },
+  {
+   "seccion": "saludpublica",
+   "seccionNombre": "Salud Pública",
+   "bloque": 3,
+   "nombre": "Bioética Clínica, Medicina Legal y Marco Regulatorio",
+   "ids": 4
+  }
+ ]
+}

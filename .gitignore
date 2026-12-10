@@ -1,0 +1,144 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Media & Large Binaries
+public/videos
+*.mp4
+*.wav
+*.mp3
+*.exe
+*.pdf
+eunacom-app-v2/book/*.pdf
+
+# Environment Variables & Vault Secrets
+*.env
+.env
+.env.*
+os/.obsidian/
+
+# Cache and build artifacts
+__pycache__/
+*.pyc
+.vercel/
+.vercel
+
+
+
+# Sensitive files — NEVER commit
+*.session
+telegram-bot/.env
+.ig_credentials.json
+.ig_session.json
+.ig_token.json
+eunacom-app-v2/.env
+
+# (local) Telegram / temp files
+*.session
+*.session-journal
+# material pesado traído del grupo de Telegram (se regenera con scripts/descargar_aportes.py)
+eunacom_web/assets/aportes/
+telegram_session.session*
+telegram_session_string.txt
+.env
+.env.local
+.ig_token.json
+scripts/amino_acids_debug/
+scripts/cropped_figures_test/
+scripts/perfect_figures/
+scripts/sample_quiz_slides/
+test_write.txt
+scribus-1.6.6-windows-x64.exe
+
+# ── Auditoría de seguridad antes de publicar (2026) ──────────────────────────
+# Entornos virtuales de Python (nunca se suben)
+.venv/
+venv/
+env/
+.python-version
+
+# Secretos y sesiones (refuerzo explícito)
+.env
+.env.*
+!.env.example
+*.env
+*.session
+*.session-journal
+*.session-shm
+*.session-wal
+telegram_session.session*
+*_session_string.txt
+
+# Basura del sistema / caches varios
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+node_modules/
+dist/
+build/
+.cache/
+
+# Credenciales de servicios (tokens, llaves, certificados)
+.ig_credentials.json
+.ig_session.json
+.ig_token.json
+.serviceaccount.json
+*serviceAccount*.json
+*.pem
+*.key
+*.p12
+credentials.json
+token.json
+
+
+
+# ── Artefactos de compilación / Xcode / SwiftPM (nunca se publican) ──────────
+.build/
+DerivedData/
+.swiftpm/
+Pods/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+dist-ios/
+.next/
+.nuxt/
+.output/
+.turbo/
+coverage/
+*.tsbuildinfo
+*.tgz
+*.tar.gz

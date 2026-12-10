@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EUNACOM · Plataforma de Estudio</title>
+<meta name="theme-color" content="#FFF9FA">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/auth.css">
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="app-locked">
+<!-- ══════════ PUERTA DE ACCESO (bloquea todo el contenido hasta validar la sesión) ══════════ -->
+<div id="authGate" role="dialog" aria-modal="true" aria-label="Acceso a la plataforma">
+  <!-- verificando -->
+  <div class="ag-card ag-wide" id="agLoad">
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-eyebrow">EUNACOM · Plataforma de estudio</div>
+    <h1 class="ag-title">Verificando tu acceso…</h1>
+    <p class="ag-sub">Comprobando tu sesión para proteger tu cuenta y tu progreso.</p>
+  </div>
+
+  <!-- iniciar sesión -->
+  <div class="ag-card" id="agLogin" hidden>
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-eyebrow">EUNACOM · Plataforma de estudio</div>
+    <h1 class="ag-title">Tu estudio, solo para ti</h1>
+    <p class="ag-sub">Ingresa con el correo autorizado por tu administrador.</p>
+    <form id="agForm" novalidate>
+      <label class="ag-label" for="agEmail">Correo electrónico</label>
+      <div class="ag-field">
+        <input id="agEmail" type="email" name="email" autocomplete="username" placeholder="tucorreo@ejemplo.cl" required>
+      </div>
+      <label class="ag-label" for="agPass">Contraseña</label>
+      <div class="ag-field">
+        <input id="agPass" type="password" name="password" autocomplete="current-password" placeholder="Tu contraseña" required>
+        <button class="ag-ojo" id="agVer" type="button" aria-label="Mostrar contraseña"><i data-lucide="eye"></i></button>
+      </div>
+      <div class="ag-msg error" id="agError" hidden></div>
+      <div class="ag-msg ok" id="agInfo" hidden></div>
+      <button class="ag-btn" id="agSubmit" type="submit"><span id="agSubmitTxt">Iniciar sesión</span></button>
+      <div class="ag-tabs2"><button type="button" class="ag-tab on" id="agTabLogin">Iniciar sesión</button><button type="button" class="ag-tab" id="agTabSolicitud">Solicitar acceso</button></div>
+      <a class="ag-link" id="agOlvido" href="#">¿No tienes código? Pídelo a la administradora</a>
+    </form>
+    <details class="ag-admin">
+      <summary>Acceso administrador</summary>
+      <form id="agFormAdmin" novalidate>
+        <label class="ag-label" for="agEmailAdmin">Correo de la administradora</label>
+        <div class="ag-field"><input id="agEmailAdmin" type="email" autocomplete="username" placeholder="tu-correo-admin@ejemplo.cl"></div>
+        <label class="ag-label" for="agPassAdmin">Contraseña de Firebase</label>
+        <div class="ag-field"><input id="agPassAdmin" type="password" autocomplete="current-password" placeholder="Tu contraseña"></div>
+        <div class="ag-msg error" id="agErrorAdmin" hidden></div>
+        <button class="ag-btn2" id="agSubmitAdmin" type="submit"><span id="agSubmitAdminTxt">Entrar como administradora</span></button>
+      </form>
+    </details>
+    <div class="ag-pie">Acceso restringido: las cuentas se aprueban a mano.<br>Tu progreso guardado en este navegador se conserva.</div>
+  </div>
+
+  <!-- solicitar acceso -->
+  <div class="ag-card" id="agSolicitud" hidden>
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-eyebrow">EUNACOM · Plataforma de estudio</div>
+    <h1 class="ag-title">Solicita tu acceso</h1>
+    <p class="ag-sub">Déjanos tus datos y te enviaremos tu código personal cuando sea aprobado.</p>
+    <form id="agFormSol" novalidate>
+      <label class="ag-label" for="agNombreSol">Nombre completo</label>
+      <div class="ag-field"><input id="agNombreSol" type="text" autocomplete="name" placeholder="Ana Pérez González"></div>
+      <label class="ag-label" for="agEmailSol">Correo electrónico</label>
+      <div class="ag-field"><input id="agEmailSol" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.cl"></div>
+      <div class="ag-msg error" id="agErrorSol" hidden></div>
+      <div class="ag-msg ok" id="agInfoSol" hidden></div>
+      <button class="ag-btn" id="agSubmitSol" type="submit"><span id="agSubmitSolTxt">Enviar solicitud</span></button>
+      <a class="ag-link" id="agLinkLogin" href="#">Ya tengo código: iniciar sesión</a>
+    </form>
+    <div class="ag-pie">Solicitud enviada. Recibirás tu código de acceso por correo una vez que sea aprobada.<br>Tu progreso guardado en este navegador se conserva.</div>
+  </div>
+
+
+  <!-- cuenta bloqueada -->
+  <div class="ag-card ag-wide" id="agBlock" hidden>
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-icono"><i data-lucide="shield-alert"></i></div>
+    <h1 class="ag-title">Acceso suspendido</h1>
+    <p class="ag-sub" id="agBlockTxt">Acceso suspendido por detectar múltiples dispositivos distintos. Contacta al administrador para reactivar tu cuenta.</p>
+    <div class="ag-pie">Por seguridad, solo el administrador puede reactivar esta cuenta (bloqueado: false en Firebase Console).</div>
+  </div>
+
+  <!-- sesión cerrada por otro dispositivo -->
+  <div class="ag-card ag-wide" id="agClosed" hidden>
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-icono"><i data-lucide="monitor-x"></i></div>
+    <h1 class="ag-title">Sesión finalizada</h1>
+    <p class="ag-sub" id="agClosedTxt">Sesión cerrada: se detectó un inicio de sesión desde otro dispositivo o ubicación.</p>
+    <div class="ag-acciones">
+      <button class="ag-btn" id="agVolver" type="button">Volver a iniciar sesión</button>
+    </div>
+    <div class="ag-pie">Una cuenta, una sesión activa: así protegemos tu acceso.</div>
+  </div>
+
+  <!-- sin configurar Firebase -->
+  <div class="ag-card ag-wide" id="agConfig" hidden>
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-icono"><i data-lucide="key-round"></i></div>
+    <h1 class="ag-title">Falta conectar Firebase</h1>
+    <p class="ag-sub">Pega tus credenciales en <b>assets/js/firebase-config.js</b> para habilitar el acceso. Mientras tanto, el contenido permanece cerrado.</p>
+    <span class="ag-code">proyecto: <b id="agConfigProj">(sin configurar)</b>
+1 · console.firebase.google.com → tu proyecto
+2 · Authentication → Email/Password → Habilitar
+3 · Firestore → crear base de datos
+4 · Reglas de seguridad → pegar firestore.rules
+5 · Configuración del proyecto → app Web → copiar firebaseConfig</span>
+    <div class="ag-acciones">
+      <button class="ag-btn2" id="agRetry" type="button">Ya están mis credenciales: recargar</button>
+    </div>
+  </div>
+
+  <!-- no se pudo verificar -->
+  <div class="ag-card ag-wide" id="agOffline" hidden>
+    <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
+    <div class="ag-icono"><i data-lucide="wifi-off"></i></div>
+    <h1 class="ag-title">No pudimos verificar tu sesión</h1>
+    <p class="ag-sub" id="agOfflineTxt">Revisa tu conexión e inténtalo de nuevo.</p>
+    <div class="ag-acciones">
+      <button class="ag-btn" id="agRetry2" type="button">Reintentar</button>
+    </div>
+    <div class="ag-pie">Por seguridad no se abre el contenido si no se puede comprobar la sesión.</div>
+  </div>
+</div>
+<!-- ══════════ CONTENIDO (no se inicializa ni se muestra hasta autenticar) ══════════ -->
+<div id="app" hidden><div class="boot"><div class="boot-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div><p>Cargando plataforma…</p></div></div>
+<script src="assets/js/firebase-config.js"></script>
+<script src="assets/js/email-config.js"></script>
+<script src="assets/js/auth-policy.js"></script>
+<script src="assets/js/auth-backend.js"></script>
+<script>
+/* La app solo se inicializa cuando la puerta de acceso resuelve esta promesa.
+   Si el módulo de seguridad no carga (CDN caído) se avisa y el contenido NO se abre. */
+window.__authReady = new Promise(function (r) { window.__authResolver = r; });
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    if (window.__authCargado) return;
+    document.body.classList.add('app-locked');
+    ['agLoad', 'agLogin', 'agConfig'].forEach(function (id) { var el = document.getElementById(id); if (el) el.hidden = true; });
+    var g = document.getElementById('authGate'); if (g) g.hidden = false;
+    var off = document.getElementById('agOffline');
+    if (off) {
+      off.hidden = false;
+      var t = document.getElementById('agOfflineTxt');
+      if (t) t.textContent = 'No se pudo cargar el módulo de seguridad (revisa tu conexión a internet).';
+    }
+    if (window.lucide) { try { window.lucide.createIcons(); } catch (e) { } }
+  }, 12000);
+});
+</script>
+
+<script src="assets/js/core.js"></script>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/nav_views.js"></script>
+<script src="assets/js/inicio.js"></script>
+<script src="assets/js/curso.js"></script>
+<script src="assets/js/examenes.js"></script>
+<script src="assets/js/reconstrucciones.js"></script>
+<script src="assets/js/flashcards.js"></script>
+<script src="assets/js/medlingo.js"></script>
+<script src="assets/js/perfil.js"></script>
+<script src="assets/js/recursos.js"></script>
+<script src="assets/js/videos.js"></script>
+<script src="assets/js/pruebas.js"></script>
+<script src="assets/js/libros.js"></script>
+<script src="assets/js/pdfviewer.js"></script>
+<script src="assets/js/pdfrender.js"></script>
+<script src="assets/js/estudio.js"></script>
+<script src="assets/js/estudio2.js"></script>
+<script src="assets/js/estudio3.js"></script>
+<script src="assets/js/estudio4.js"></script>
+<script src="assets/js/estudio5.js"></script>
+<script src="assets/js/telegram.js"></script>
+<script src="assets/js/gforms.js"></script>
+<script src="assets/js/practica_inline.js"></script>
+<script src="assets/js/practica.js"></script>
+<script src="assets/js/cuestionarios.js"></script>
+<script src="assets/js/progreso.js"></script>
+<script src="assets/js/router.js"></script>
+<script src="assets/js/extras.js"></script>
+<script src="assets/js/admin-panel.js"></script>
+<script type="module" src="assets/js/auth-guard.js"></script>
+</body>
+</html>

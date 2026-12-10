@@ -1,0 +1,67 @@
+rules_version = '2';
+// ════════════════════════════════════════════════════════════════════════
+//  EUNACOM · Reglas de seguridad de Firestore
+//  (Firebase Console → Firestore Database → Reglas → Publicar)
+//
+//  · solicitudes/{id}             → cualquiera CREA una; solo la admin lee/cambia
+//  · usuarios_autorizados/{email} → solo la admin (ahí vive el código asignado)
+//  · sesiones/{hash}              → capacidad: se puede LEER si conoces el hash (tu código)
+//  · usuarios/{uid}               → cada alumna gestiona SOLO su sesión (anti-compartición)
+//
+// ⚠ Reemplaza cloesalas713@gmail.com por tu correo si lo cambias
+// ════════════════════════════════════════════════════════════════════════
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function esLogin() { return request.auth != null; }
+    function esAdmin() {
+      return esLogin() && request.auth.token.email == 'cloesalas713@gmail.com';
+    }
+    function correoOk(txt) {
+      return txt is string && txt.matches('^[^@\\s]+@[^@\\s]+\\.[a-zA-Z]{2,}$') && txt.lower() == txt;
+    }
+
+    // ── 1 · pedidos de acceso: cualquiera puede pedir, nadie puede leer los ajenos ──
+    match /solicitudes/{id} {
+      allow create: if request.resource.data.nombre is string
+        && request.resource.data.nombre.size() >= 3
+        && correoOk(request.resource.data.email)
+        && request.resource.data.estado == 'pendiente';
+      allow read, update, delete: if esAdmin();
+    }
+
+    // ── 2 · correos aprobados + su código (solo la admin) ──
+    match /usuarios_autorizados/{clave} {
+      allow read, write: if esAdmin();
+    }
+
+    // ── 3 · capacidad de acceso: leer por id (hash del código) = conocer el código ──
+    match /sesiones/{hash} {
+      allow get: if true;
+      allow list: if esAdmin();
+      allow write: if esAdmin();
+    }
+
+    // ── 4 · sesión de cada alumna (única + bloqueada no se desbloquea sola) ──
+    match /usuarios/{uid} {
+      allow read: if esLogin() && request.auth.uid == uid;
+      allow create: if esLogin() && request.auth.uid == uid
+        && request.resource.data.email is string
+        && request.resource.data.hashSesion is string
+        && exists(/databases/$(database)/documents/sesiones/$(request.resource.data.hashSesion))
+        && get(/databases/$(database)/documents/sesiones/$(request.resource.data.hashSesion)).data.email == request.resource.data.email;
+      allow update: if esLogin() && request.auth.uid == uid
+        && resource.data.bloqueado != true
+        && (request.resource.data.bloqueado == resource.data.bloqueado || request.resource.data.bloqueado == true)
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.deviceSwitches >= resource.data.deviceSwitches
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+             'activeSessionId', 'lastDeviceId', 'lastLoginAt', 'lastLogoutAt', 'recentDevices',
+             'deviceSwitches', 'dispositivos24h', 'bloqueado', 'bloqueadoMotivo', 'bloqueadoAt',
+             'email', 'hashSesion', 'updatedAt']);
+      allow delete: if esAdmin();
+    }
+
+    match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
+  }
+}

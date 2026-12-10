@@ -1,0 +1,3853 @@
+{
+ "generado": "2026-12-10T16:32:05.861Z",
+ "modulos": [
+  {
+   "nombre": "Módulo 1 · Medicina Interna",
+   "secciones": [
+    {
+     "key": "cardiologia",
+     "nombre": "Cardiología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Arritmias y Paro Cardiorrespiratorio",
+       "clases": 9
+      },
+      {
+       "n": 2,
+       "nombre": "Cardiopatía Coronaria",
+       "clases": 6
+      },
+      {
+       "n": 3,
+       "nombre": "Insuficiencia Cardíaca y Enfermedades del Miocardio",
+       "clases": 6
+      },
+      {
+       "n": 4,
+       "nombre": "Valvulopatías, Cardiopatías Congénitas y Endocarditis",
+       "clases": 7
+      },
+      {
+       "n": 5,
+       "nombre": "Hipertensión Arterial, Pericardio y Patología Vascular",
+       "clases": 10
+      }
+     ],
+     "capitulosLibro": {
+      "Cardiologia": [
+       "Fibrilación Auricular de Reciente Comienzo",
+       "Flutter Auricular",
+       "Taquicardia Paroxística Supraventricular",
+       "Taquicardia Ventricular y Canalopatías",
+       "Extrasístoles",
+       "Angina Crónica",
+       "Dolor Torácico",
+       "Electrocardiograma en Síndrome Coronario Agudo",
+       "Marcadores de Isquemia Miocárdica",
+       "Síndrome Coronario Agudo",
+       "Manejo de Urgencias en Arritmias",
+       "Complicaciones Mecánicas del Infarto Miocárdico",
+       "Arritmias en el Infarto",
+       "Infarto del Ventrículo Derecho",
+       "Insuficiencia Cardíaca: Generalidades",
+       "Insuficiencia Cardíaca: Tratamiento",
+       "Cardiopatía Coronaria",
+       "Cor Pulmonale",
+       "Valvulopatías Generalidades",
+       "Valvulopatías Izquierdas",
+       "Valvulopatías Derechas",
+       "Paro Cardiorespiratorio",
+       "Miocardiopatías",
+       "Foramen Oval Permeable",
+       "Soplo Funcional",
+       "Enfermedades del Pericardio",
+       "Miocarditis Aguda",
+       "Fiebre Reumática",
+       "Clasificación de Shock",
+       "Cardiopatías Congénitas",
+       "Cardiopatías Congénitas Semiología",
+       "Disección Aórtica",
+       "RCP - Reanimación Cardiopulmonar",
+       "Aneurisma de Aorta Abdominal",
+       "Isquemia Aguda de Extremidades Inferiores",
+       "Isquemia Crónica de Extremidades Inferiores",
+       "Estenosis Carotídea",
+       "Trombosis Venosa Profunda",
+       "Tromboembolismo Pulmonar",
+       "Tromboembolismo Pulmonar Masivo",
+       "Insuficiencia Venosa de Extremidades Inferiores",
+       "Bradiarritmias y Bloqueos Cardíacos",
+       "Fibrilación Auricular",
+       "Fibrilación Auricular: Antiarrítmicos",
+       "Fármacos Anticoagulantes",
+       "Fibrilación Auricular: Manejo",
+       "Fibrilación Auricular Crónica"
+      ]
+     }
+    },
+    {
+     "key": "gastroenterologia",
+     "nombre": "Gastroenterología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Esófago y Estómago",
+       "clases": 6
+      },
+      {
+       "n": 2,
+       "nombre": "Intestino y Colon",
+       "clases": 6
+      },
+      {
+       "n": 3,
+       "nombre": "Hígado",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Vía Biliar y Páncreas",
+       "clases": 2
+      },
+      {
+       "n": 5,
+       "nombre": "Abdomen Agudo y Urgencias Digestivas",
+       "clases": 4
+      },
+      {
+       "n": 6,
+       "nombre": "Gastroenterología y Cirugía Pediátrica",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Gastroenterologia": [
+       "Ictericia",
+       "Hepatitis Aguda y Crónica",
+       "Daño Hepático Crónico",
+       "Lesiones Hep ticas",
+       "Abdomen Agudo",
+       "Patolog a Biliar",
+       "Abdomen Agudo de Origen Vascular",
+       "Hernia Hiatal Hernia Diafragm tica y Tumores del Mediastino",
+       "Patolog a Perianal",
+       "Trauma Abdominal y Tor cico",
+       "Trastornos Digestivos Funcionales",
+       "Cuerpo Extra o Digestivo",
+       "Diarrea en Ni os",
+       "Reflujo del Lactante Dolor Abdominal Cr nico en Ni os Constipaci n y Fecaloma",
+       "Cirug a Pedi trica",
+       "Diarrea Aguda, Crónica y Constipación",
+       "Malabsorción Intestinal, Enfermedad Celíaca e Intolerancia a la Lactosa",
+       "Enfermedad Inflamatoria Intestinal",
+       "Hemorragias Digestivas",
+       "Disfagia",
+       "RGE, Úlcera Gastroduodenal, Dispepsia Funcional y H. pylori",
+       "Úlcera Perforada, Perforación Esofágica e Ingesta de Soda Cáustica",
+       "Cáncer de Esófago, Gástrico, Colon y Recto"
+      ]
+     }
+    },
+    {
+     "key": "neumologia",
+     "nombre": "Neumología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Vía Aérea Obstructiva y Función Pulmonar",
+       "clases": 6
+      },
+      {
+       "n": 2,
+       "nombre": "Infecciones Respiratorias Bajas y Supuraciones",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Patología Pleural y Urgencias Torácicas",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Oncología Pulmonar, Intersticio y Vascular",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Cuidados Críticos, Ventilación y Medicina del Sueño",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {}
+    },
+    {
+     "key": "nefrologia",
+     "nombre": "Nefrología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Injuria Renal Aguda (IRA) y Urgencias Nefrológicas",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Trastornos del Sodio y del Agua (Disnatremias)",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Trastornos del Potasio y Equilibrio Ácido-Base",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Síndromes Glomerulares y Nefropatías Médicas",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Enfermedad Renal Crónica, Hipertensión Renovascular y Nefropatías Crónicas",
+       "clases": 5
+      }
+     ],
+     "capitulosLibro": {
+      "Nefrologia": [
+       "Glomerulonefritis y Síndrome Nefrítico",
+       "Tipos de Glomerulonefritis",
+       "Casos de Glomerulonefritis",
+       "Nefritis Intersticial",
+       "Síndrome Nefrótico",
+       "Síndrome Nefrótico - Patologías Específicas",
+       "Síndrome Polidípsico Poliúrico",
+       "SIADH (Síndrome de Secreción Inadecuada de ADH)",
+       "Trastornos Hidroelectrolíticos",
+       "Alteraciones del Sodio - Manejo",
+       "Conceptos de Nefrología",
+       "Alteraciones del Potasio - Manejo",
+       "Alteraciones del Calcio",
+       "Manejo de las Alteraciones del Calcio",
+       "Diuréticos",
+       "Sueroterapia",
+       "Hipertensión Arterial",
+       "Antihipertensivos",
+       "Insuficiencia Renal Aguda o Crónica",
+       "Insuficiencia Renal Aguda",
+       "Necrosis Tubular Aguda",
+       "Cilindros en Sedimento Urinario",
+       "Síndrome Hemolítico Urémico (SHU)",
+       "Insuficiencia Renal Crónica",
+       "Hipertensión e Hipervolemia en la Insuficiencia Renal Crónica",
+       "Hiperparatiroidismo Secundario a la Insuficiencia Renal Crónica"
+      ]
+     }
+    },
+    {
+     "key": "diabetes",
+     "nombre": "Diabetes y Dislipidemias",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Diagnóstico, Clasificación y Tamizaje de Diabetes",
+       "clases": 5
+      },
+      {
+       "n": 2,
+       "nombre": "Farmacoterapia Oral y Manejo de DM2 en APS",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Insulinoterapia y Manejo Hospitalario",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Emergencias Hiperglicémicas Agudas",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Complicaciones Crónicas y Dislipidemias",
+       "clases": 6
+      }
+     ],
+     "capitulosLibro": {
+      "Diabetes": [
+       "Control de la Diabetes en el Embarazo",
+       "Indicaciones de Insulina",
+       "Diabetes e Hipertensión Arterial",
+       "Nefropatía Diabética",
+       "Ejercicio y Diabetes",
+       "Retinopatía Diabética",
+       "Pie Diabético",
+       "Neuropatía Diabética",
+       "Cetoacidosis Diabética vs Estado Hiperosmolar",
+       "Tratamiento de la CAD y el Estado Hiperosmolar",
+       "Tipos de Diabetes",
+       "Hipoglicemias - Generalidades",
+       "Causas de Hipoglicemias",
+       "Tratamiento de las Dislipidemias",
+       "Miopatías por Estatinas",
+       "Dislipidemias Genéticas",
+       "Diagnostico de Diabetes",
+       "Diabetes en el Embarazo",
+       "Insulinoterapia",
+       "Ajustes de Insulina",
+       "Objetivos del Control Metabolico",
+       "Hipoglucemiantes Orales",
+       "Tratamiento de la Diabetes Mellitus Tipo 2",
+       "Tratamiento de la Diabetes en Embarazadas"
+      ]
+     }
+    },
+    {
+     "key": "endocrinologia",
+     "nombre": "Endocrinología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Patología Tiroidea Funcional: Hipotiroidismo y Tiroiditis",
+       "clases": 5
+      },
+      {
+       "n": 2,
+       "nombre": "Tirotoxicosis, Bocio, Nódulo y Cáncer de Tiroides",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Corteza y Médula Suprarrenal: Cushing, Addison, Conn y Feocromocitoma",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Metabolismo Mineral, Calcio, Paratiroides y Hueso",
+       "clases": 4
+      },
+      {
+       "n": 5,
+       "nombre": "Hipófisis, Hipotálamo, Neuroendocrinología y MEN",
+       "clases": 6
+      }
+     ],
+     "capitulosLibro": {
+      "Endocrinologia": [
+       "Enfermedad de Basedow-Graves Neonatal",
+       "Nódulo Tiroideo",
+       "Amenorrea",
+       "Manejo del Cáncer de Tiroides",
+       "Tiroiditis",
+       "Síndrome de Cushing",
+       "Insuficiencia Suprarrenal",
+       "Eje Hipotalámico-Hipofisiario",
+       "Hipopituitarismo",
+       "Generalidades de Fisiología Tiroidea",
+       "Hipotiroidismo",
+       "Hipotiroidismo Subclínico",
+       "Coma Mixedematoso",
+       "Hipotiroidismo Congénito",
+       "Hipotiroidismo en el Embarazo",
+       "Hipertiroidismo"
+      ]
+     }
+    },
+    {
+     "key": "hematologia",
+     "nombre": "Hematología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Síndromes Anémicos Hipoproliferativos y Carenciales",
+       "clases": 5
+      },
+      {
+       "n": 2,
+       "nombre": "Anemias Macrocíticas, Hemolíticas y Hemoglobinopatías",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Hemostasia Primaria, Plaquetas y Coagulopatías",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Oncohematología: Neoplasias Mieloides y Linfoides",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Urgencias Oncohematológicas, Trombofilias y Medicina Transfusional",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Hematologia": [
+       "Anemia en Niños",
+       "Alteraciones de la Hemostasia",
+       "Púrpura",
+       "Púrpura Trombocitopénica Inmune (PTI)",
+       "Púrpura Trombocitopénica Trombótica (PTT)",
+       "Púrpura de Schonlein-Henoch",
+       "Patologías Genéticas de la Hemostasia Primaria",
+       "Hemofilia",
+       "Coagulación Intravascular Diseminada (CID)",
+       "Anemia: Generalidades",
+       "Perfil de Hierro",
+       "Anemia Ferropénica",
+       "Anemia por Enfermedades Crónicas",
+       "Anemia Hemolítica",
+       "Anemia por Déficit de Vitamina B12 y Folatos",
+       "Hemoglobinopatías",
+       "Anemia en Insuficiencia Renal Crónica",
+       "Transfusión en Anemias"
+      ]
+     }
+    },
+    {
+     "key": "infectologia",
+     "nombre": "Infectología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Urgencias Críticas, Sepsis e Infecciones del SNC",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Salud Pública, Profilaxis Post-Exposición e IAAS",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Infecciones Crónicas, Retrovirales y Granulomatosas",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Zoonosis, Medicina Tropical y Vectores",
+       "clases": 6
+      },
+      {
+       "n": 5,
+       "nombre": "Infecciones Comunitarias, Exantemas y Huésped Inmunocomprometido",
+       "clases": 6
+      }
+     ],
+     "capitulosLibro": {
+      "Infectologia": [
+       "Amigdalitis, Difteria y Anginas Infecciosas",
+       "Chagas, Malaria, Dengue, Zika, Chikungunya, Fiebre Amarilla y Hanta",
+       "Enfermedades de Transmisión Sexual - Primera Parte",
+       "Enfermedades de Transmisión Sexual - Segunda Parte",
+       "Exantemas - Primera Parte",
+       "Exantemas - Segunda Parte",
+       "Brucelosis, Leptospirosis, Bartonelosis, Fiebre Tifoidea y Fiebre Paratifoidea",
+       "Intoxicación Alimentaria, Diarrea y Microorganismos, Cólera",
+       "Varicela y Herpes Zóster",
+       "VIH",
+       "Sepsis",
+       "Infecciones Oportunistas",
+       "Parasitosis - Primera Parte",
+       "Parasitosis - Segunda Parte",
+       "Tuberculosis",
+       "Infección de Piel y Partes Blandas",
+       "Manejo de Contactos",
+       "Síndrome Mononucleósico, Síndrome Retroviral Agudo y TORCH",
+       "Meningitis",
+       "Infecciones Intrahospitalarias y Aislamientos",
+       "Rabia y Tétanos",
+       "Fiebre sin Foco y Fiebre de Origen Desconocido",
+       "Adenitis Infecciosa, Adenitis Submandibular y Flemón del Piso de la Boca",
+       "Ántrax o Carbunco"
+      ]
+     }
+    },
+    {
+     "key": "reumatologia",
+     "nombre": "Reumatología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Artritis Inflamatorias, Cristales y Diagnóstico Articular",
+       "clases": 5
+      },
+      {
+       "n": 2,
+       "nombre": "Artritis Reumatoide y Enfermedades del Tejido Conectivo",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Esclerosis Sistémica, Miopatías Inflamatorias y Síndromes Autoinmunes",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Espondiloartritis Seronegativas y Enfermedad de Behçet",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Vasculitis Sistémicas, Reumatología de Partes Blandas y Metabolismo Óseo",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Reumatologia": [
+       "Artritis Reumatoide vs Artrosis",
+       "Artritis Juvenil Idiopática",
+       "Lupus Eritematoso Sistémico",
+       "Lupus Cutáneo Subagudo y Crónico",
+       "Síndrome Antifosfolípido",
+       "Polimiositis y Dermatomiositis",
+       "Otras Miopatías",
+       "Esclerodermia",
+       "Fenómeno de Raynaud",
+       "Síndrome de Sjögren",
+       "Esquema General de Reumatología",
+       "Enfermedad Mixta del Tejido Conectivo",
+       "Fibromialgia",
+       "Enfermedades Reumatológicas en Niños",
+       "Esquema General de Vasculitis",
+       "Arteritis de Células Gigantes",
+       "Arteritis de Takayasu",
+       "Enfermedad de Kawasaki",
+       "Poliarteritis Nodosa",
+       "Vasculitis de Vaso Pequeño ANCA Positivo",
+       "Pelvispondiloartropatías - Generalidades",
+       "Resumen de Marcadores de Reumatología",
+       "Espondiloartritis Anquilosante",
+       "Artritis Psoriásica y Artritis Asociada a EII",
+       "Artritis Reactiva",
+       "Enfermedad de Beh et",
+       "Osteoporosis",
+       "Lumbago Mecánico y Cervicalgia Mecánica",
+       "Raíces Nerviosas en Cervicobraquialgia y Lumbociática",
+       "Marcadores en Reumatología: Casos Clínicos",
+       "Monoartritis Aguda: Enfrentamiento Diagnóstico",
+       "Artritis por Cristales: Gota y Condrocalcinosis",
+       "Artritis Séptica",
+       "Artrosis",
+       "Artritis Reumatoide: Clínica y Diagnóstico",
+       "Artritis Reumatoide: Tratamiento"
+      ]
+     }
+    },
+    {
+     "key": "neurologia",
+     "nombre": "Neurología y Geriatría",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Enfermedad Cerebrovascular y Urgencias Neurovasculares",
+       "clases": 7
+      },
+      {
+       "n": 2,
+       "nombre": "Cefaleas, Síndromes Convulsivos y Epilepsia",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Trastornos del Movimiento y Enfermedades Neurodegenerativas",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Patología Neuromuscular, Desmielinizante y Nervio Periférico",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Geriatría Clínica y Grandes Síndromes Geriátricos",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Neurologia y Geriatria": [
+       "Polineuropat as Neuralgias y Neuropat as por Atrapamiento",
+       "S ndromes Motores",
+       "Demencia y Delirium",
+       "Traumatismo Encéfalo Craneano (TEC)",
+       "Trastornos del Sueño",
+       "Compromiso de Conciencia Apraxias Agnosias y Afasias",
+       "Accidente Vascular Encef lico AVE",
+       "Cefalea Tumor Cerebral y Hemorragia Subaracnoidea",
+       "Cefaleas Cr nicas",
+       "ELA y Esclerosis M ltiple",
+       "Convulsiones Epilepsia y Estatus Convulsivo"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Módulo 2 · Cirugía y Especialidades",
+   "secciones": [
+    {
+     "key": "cirugia",
+     "nombre": "Cirugía General",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Abdomen Agudo Quirúrgico",
+       "clases": 8
+      },
+      {
+       "n": 2,
+       "nombre": "Pared Abdominal, Hernias y Proctología",
+       "clases": 3
+      },
+      {
+       "n": 3,
+       "nombre": "Politraumatizado, Cirugía de Urgencia y Quemaduras (ATLS)",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Preoperatorio, Anestesia y Complicaciones Quirúrgicas",
+       "clases": 5
+      }
+     ],
+     "capitulosLibro": {}
+    },
+    {
+     "key": "traumatologia",
+     "nombre": "Traumatología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Generalidades de Fracturas, Fracturas Expuestas y Complicaciones",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Politrauma del Aparato Locomotor, Pelvis y Raquis",
+       "clases": 2
+      },
+      {
+       "n": 3,
+       "nombre": "Extremidad Superior, Inferior y Cadera",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Ortopedia Infantil, Tumores y Columna",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Traumatologia": [
+       "Fractura de Cadera",
+       "Lesiones de Partes Blandas",
+       "Tumores seos",
+       "Traumatologia Infantil",
+       "Artrosis Y Monoartritis",
+       "Lumbago Cervicalgia Hombro Doloroso Codo Doloroso Tendinitis Bursitis Fibromialgia",
+       "Fracturas: Generalidades",
+       "Fracturas Expuestas",
+       "Complicaciones de las Fracturas I",
+       "Complicaciones de las Fracturas II",
+       "Complicaciones de las Fracturas III",
+       "Politraumatismos y Fractura de Pelvis",
+       "Lesiones de Extremidades Superiores",
+       "Lesiones de Extremidades Superiores",
+       "Lesiones de Rodilla"
+      ]
+     }
+    },
+    {
+     "key": "urologia",
+     "nombre": "Urología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Urolitiasis y Obstrucción Urinaria",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Urgencias Urológicas y Escroto Agudo",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Uro-Oncología",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Infecciones Urológicas, Quistes y Hematuria",
+       "clases": 3
+      }
+     ],
+     "capitulosLibro": {
+      "Urologia": [
+       "Testículo Agudo",
+       "Orquiepididimitis",
+       "Patología Escrotal Crónica",
+       "Tumor Renal",
+       "Quiste Renal Simple y Ri n Poliqu stico",
+       "Estudio de la Hematuria",
+       "Litiasis Urológica",
+       "Uropatía Obstructiva Baja",
+       "Vejiga Neurogénica",
+       "Retención Urinaria Aguda",
+       "Cáncer de Próstata: Screening, Clínica y Diagnóstico",
+       "Cáncer de Próstata: Tratamiento",
+       "Prostatitis Aguda y Crónica",
+       "Incontinencia Urinaria: Clínica y Causas",
+       "Incontinencia Urinaria: Tratamiento"
+      ]
+     }
+    },
+    {
+     "key": "otorrino",
+     "nombre": "Otorrinolaringología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Patología del Oído Externo y Medio",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Audiología y Trastornos del Equilibrio",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Rinología y Senos Paranasales",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Faringe, Laringe y Vía Aérea Superior",
+       "clases": 5
+      },
+      {
+       "n": 5,
+       "nombre": "Cuerpos Extraños, Glándulas Salivales y Oncología Cervical",
+       "clases": 3
+      }
+     ],
+     "capitulosLibro": {}
+    },
+    {
+     "key": "oftalmologia",
+     "nombre": "Oftalmología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Síndrome de Ojo Rojo y Superficie Ocular",
+       "clases": 5
+      },
+      {
+       "n": 2,
+       "nombre": "Glaucoma y Patología del Cristalino",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Pérdida Súbita de Visión y Retina",
+       "clases": 5
+      },
+      {
+       "n": 4,
+       "nombre": "Trauma Ocular y Neuroftalmología",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Oftalmologia": [
+       "pérdida súbita de visión - resumen",
+       "p rdida s bita de visi n - resumen",
+       "vicios de refracci n",
+       "traumatismo ocular",
+       "cuerpo extra o ocular",
+       "s ndrome de ojo seco",
+       "misceláneos 2",
+       "miscel neos 2",
+       "retinopat a hipertensiva",
+       "neuroftalmología 2",
+       "ojo rojo",
+       "neuroftalmología 3",
+       "neuroftalmolog a 3",
+       "oftalmología pediátrica 2",
+       "oftalmolog a pedi trica 2",
+       "Retinopat a del Prematuro",
+       "ojo rojo superficial",
+       "conjuntivitis especiales",
+       "patología inflamatoria de párpados",
+       "patolog a inflamatoria de p rpados",
+       "ojo rojo profundo 2",
+       "ojo rojo profundo 2",
+       "celulitis preorbitaria",
+       "pérdida súbita de visión"
+      ]
+     }
+    },
+    {
+     "key": "dermatologia",
+     "nombre": "Dermatología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Semiología Cutánea, Acné, Rosácea y Alopecias",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Dermatosis Inflamatorias, Psoriasis y Eccemas",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Farmacodermias Graves y Enfermedades Ampollares",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Oncología Cutánea, Lesiones Premalignas y Infecciones Cutáneas",
+       "clases": 6
+      }
+     ],
+     "capitulosLibro": {
+      "Dermatologia": [
+       "Dermatitis Atópica",
+       "Dermatitis Seborreica",
+       "Dermatitis de Contacto",
+       "Eccema Dishidrótico",
+       "Eritema Pernio",
+       "Urticaria",
+       "Prurigo",
+       "Dermatosis Asociadas a la Luz Solar",
+       "Enfermedades Ampollares",
+       "Enfermedades Autoinmunes con Im genes",
+       "Generalidades de Dermatología",
+       "Enfermedades Autoinmunes con Imágenes",
+       "Tumores Cut neos Vasculares Benignos",
+       "Lesiones Cut neas Premalignas",
+       "Carcinomas Cut neos",
+       "Melanoma Maligno",
+       "Psoriasis Vulgar",
+       "Exantemas Eritematodescamativos",
+       "Liquen Simple Crónico, Liquen Plano y Liquen Escleroso",
+       "Acn",
+       "Rosácea",
+       "Alopecias",
+       "Vitíligo",
+       "Tests Diagnósticos"
+      ]
+     }
+    },
+    {
+     "key": "psiquiatria",
+     "nombre": "Psiquiatría",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Trastornos del Ánimo y Urgencias Suicidas",
+       "clases": 5
+      },
+      {
+       "n": 2,
+       "nombre": "Trastornos de Ansiedad, TOC y Trauma",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Trastornos Psicóticos y Urgencias Psiquiátricas",
+       "clases": 6
+      },
+      {
+       "n": 4,
+       "nombre": "Adicciones, Personalidad y Salud Mental Infanto-Juvenil",
+       "clases": 5
+      }
+     ],
+     "capitulosLibro": {}
+    }
+   ]
+  },
+  {
+   "nombre": "Módulo 3 · Materno-Infantil",
+   "secciones": [
+    {
+     "key": "pediatria",
+     "nombre": "Pediatría",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Crecimiento, Desarrollo y Vacunas PNI",
+       "clases": 6
+      },
+      {
+       "n": 2,
+       "nombre": "Respiratorio Pediátrico y Urgencias",
+       "clases": 6
+      },
+      {
+       "n": 3,
+       "nombre": "Infecciones, Exantemas y Digestivo Pediátrico",
+       "clases": 8
+      },
+      {
+       "n": 4,
+       "nombre": "Neonatología y Sala de Partos",
+       "clases": 8
+      }
+     ],
+     "capitulosLibro": {
+      "Pediatria": [
+       "Muerte Súbita del Lactante y ALTE",
+       "Diarrea en Pediatría",
+       "Reflujo, Dolor Abdominal y Constipación en Pediatría",
+       "Púrpura y Anemia en Pediatría",
+       "Diagnóstico Nutricional y Talla Baja en Pediatría",
+       "Nefrología en Pediatría",
+       "Infecciones Respiratorias en Pediatría",
+       "Síndrome Bronquial Obstructivo (SBO) en Pediatría",
+       "Vacunas y Alimentación en Pediatría",
+       "Ictericia Neonatal",
+       "Síndrome de Distress Respiratorio del Recién Nacido (SDR)",
+       "Tipos de Recién Nacido",
+       "Patología Neonatal General",
+       "Microcefalia, Macrocefalia y Cefalea en Niños",
+       "Temas de Neurología Pediátrica",
+       "Síndrome de Down (Trisomía 21)",
+       "Inmunodeficiencias en Pediatría",
+       "Fiebre en Pediatría"
+      ]
+     }
+    },
+    {
+     "key": "obstetricia",
+     "nombre": "Obstetricia",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Control Prenatal y Evaluación Fetal",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Patologías Médicas del Embarazo",
+       "clases": 6
+      },
+      {
+       "n": 3,
+       "nombre": "Metrorragias de la Primera y Segunda Mitad del Embarazo",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Parto Prematuro, Mecanismo del Parto, Puerperio y Urgencias Obstétricas",
+       "clases": 7
+      }
+     ],
+     "capitulosLibro": {
+      "Obstetricia": [
+       "Aborto Retenido",
+       "Óbito Fetal",
+       "Aborto Completo vs. Embarazo Ectópico Roto",
+       "Aborto Séptico",
+       "Causales de Aborto en Chile (Ley 21.030)",
+       "Embarazo Ectópico — Definición y Diagnóstico",
+       "Embarazo Ectópico — Tratamiento",
+       "Embarazo Ectópico — Casos Clínicos",
+       "Enfermedad Trofoblástica Gestacional (ETG)",
+       "Metrorragia de la Segunda Mitad del Embarazo",
+       "Control Antenatal y Embarazo Fisiológico",
+       "Placenta Previa Asintomática",
+       "Espectro de la Placenta Acreta",
+       "Síndrome Hipertensivo del Embarazo — Diagnóstico y Clasificación",
+       "Atención Inmediata del Recién Nacido y Asfixia Neonatal",
+       "Tratamiento del Síndrome Hipertensivo del Embarazo",
+       "Eclampsia",
+       "Prevención de la Preeclampsia",
+       "Colestasis Intrahepática del Embarazo (CIE)",
+       "Hígado Graso Agudo del Embarazo (HGAE)",
+       "Síndrome de HELLP",
+       "Determinación de la Edad Gestacional (EG)",
+       "Hepatopatías del Embarazo — Resumen Comparativo",
+       "Embarazo Gemelar — Clasificación y Diagnóstico",
+       "Embarazo Gemelar — Manejo y Complicaciones Generales",
+       "Manejo de la Muerte de un Gemelo",
+       "Complicaciones del Embarazo Gemelar Monocorial",
+       "RCIU — Definición y Clasificación",
+       "Doppler Fetal — Interpretación",
+       "RCIU — Momentos y Vía de Interrupción",
+       "Parto Prematuro vs. RPM — Paralelo",
+       "Trabajo de Parto Prematuro — Manejo",
+       "Anemia en el Embarazo",
+       "Rotura Prematura de Membranas (RPM)",
+       "Corioamnionitis / Infección Intraamniótica",
+       "Profilaxis de Streptococcus agalactiae (SGB / Grupo B)",
+       "Parto Vaginal",
+       "Distocias de Presentación",
+       "Metrorragias del Parto (Intraparto)",
+       "Detección de Hipoxia Fetal Intraparto — MEFI",
+       "Detección de Hipoxia Fetal Anteparto",
+       "SHE — Casos Clínicos Tipo EUNACOM",
+       "Puerperio Normal",
+       "Hiperemesis Gravídica",
+       "Puerperio Patológico — Endometritis y Trombosis",
+       "Metrorragias Puerperales (Hemorragia Postparto)",
+       "Patología Mamaria en el Puerperio",
+       "Lactancia Materna",
+       "Psiquiatría Obstétrica",
+       "Diabetes en el Embarazo — Diagnóstico y Clasificación",
+       "Tratamiento de la Diabetes en el Embarazo",
+       "Control Obstétrico de la Diabetes en el Embarazo",
+       "Metrorragia de la Primera Mitad del Embarazo (< 20 semanas)",
+       "Aborto Espontáneo"
+      ]
+     }
+    },
+    {
+     "key": "ginecologia",
+     "nombre": "Ginecología",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Endocrinología Ginecológica, Ciclo Menstrual y SUA",
+       "clases": 4
+      },
+      {
+       "n": 2,
+       "nombre": "Endometriosis, Piso Pélvico, Infertilidad y Anticoncepción",
+       "clases": 4
+      },
+      {
+       "n": 3,
+       "nombre": "Infecciones Ginecológicas, Patología Vulvar y Climaterio",
+       "clases": 4
+      },
+      {
+       "n": 4,
+       "nombre": "Oncología Ginecológica y Patología Mamaria",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {
+      "Ginecologia": [
+       "Patolog a Maligna del Cuello Uterino NIC y CCU",
+       "Tumor Ov rico Tumor Anexial",
+       "Algias P lvicas Agudas APA",
+       "Proceso Inflamatorio P lvico PIP EIP",
+       "Algias P lvicas Cr nicas APC y Dismenorrea",
+       "Endometriosis",
+       "Infertilidad",
+       "M todos Anticonceptivos",
+       "Climaterio y Menopausia",
+       "Prolapso Genital",
+       "Amenorrea",
+       "Ginecología Infantil",
+       "Amenorrea",
+       "Oligomenorrea y S ndrome de Ovario Poliqu stico SOP",
+       "Sangrado Uterino Anormal SUA",
+       "Patolog a Benigna del tero",
+       "Patolog a Maligna del tero Endometrio",
+       "Leucorrea",
+       "Quiste y Absceso de Gl ndula de Bartolino",
+       "Prevenci n del C ncer de Cuello Uterino"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Módulo 4 · Salud Pública",
+   "secciones": [
+    {
+     "key": "saludpublica",
+     "nombre": "Salud Pública",
+     "bloques": [
+      {
+       "n": 1,
+       "nombre": "Sistema de Salud Chileno, Red Asistencial y Vigilancia Epidemiológica",
+       "clases": 6
+      },
+      {
+       "n": 2,
+       "nombre": "Epidemiología Clínica, Bioestadística y Tamizaje",
+       "clases": 5
+      },
+      {
+       "n": 3,
+       "nombre": "Bioética Clínica, Medicina Legal y Marco Regulatorio",
+       "clases": 4
+      }
+     ],
+     "capitulosLibro": {}
+    }
+   ]
+  }
+ ],
+ "webSecciones": {
+  "diabetes": {
+   "nombre": "Diabetes",
+   "capitulos": [
+    {
+     "nombre": "Diagnóstico, Clasificación y Tamizaje de Diabetes",
+     "temas": [
+      {
+       "titulo": "Tipos de Diabetes",
+       "code": "1.04.1.001"
+      },
+      {
+       "titulo": "Diabetes en el Embarazo",
+       "code": "1.04.1.003"
+      },
+      {
+       "titulo": "Ajustes de Insulina",
+       "code": "1.04.1.005"
+      },
+      {
+       "titulo": "Objetivos del Control Metabolico",
+       "code": "1.04.1.006"
+      },
+      {
+       "titulo": "Control de la Diabetes en el Embarazo",
+       "code": "1.04.2.002"
+      }
+     ]
+    },
+    {
+     "nombre": "Farmacoterapia Oral y Manejo de DM2 en APS",
+     "temas": [
+      {
+       "titulo": "Diagnostico de Diabetes",
+       "code": "1.04.1.002"
+      },
+      {
+       "titulo": "Hipoglucemiantes Orales",
+       "code": "1.04.1.007"
+      },
+      {
+       "titulo": "Tratamiento de la Diabetes Mellitus Tipo 2",
+       "code": "1.04.1.008"
+      },
+      {
+       "titulo": "Tratamiento de la Diabetes en Embarazadas",
+       "code": "1.04.2.001"
+      },
+      {
+       "titulo": "Diabetes e Hipertensión Arterial",
+       "code": "1.04.1.010"
+      },
+      {
+       "titulo": "Ejercicio y Diabetes",
+       "code": "1.04.1.012"
+      },
+      {
+       "titulo": "Tratamiento de las Dislipidemias",
+       "code": "1.04.1.020"
+      }
+     ]
+    },
+    {
+     "nombre": "Insulinoterapia y Manejo Hospitalario",
+     "temas": [
+      {
+       "titulo": "Insulinoterapia",
+       "code": "1.04.1.004"
+      },
+      {
+       "titulo": "Indicaciones de Insulina",
+       "code": "1.04.1.009"
+      }
+     ]
+    },
+    {
+     "nombre": "Emergencias Hiperglicémicas Agudas",
+     "temas": [
+      {
+       "titulo": "Cetoacidosis Diabética vs Estado Hiperosmolar",
+       "code": "1.04.1.016"
+      },
+      {
+       "titulo": "Tratamiento de la CAD y el Estado Hiperosmolar",
+       "code": "1.04.1.017"
+      }
+     ]
+    },
+    {
+     "nombre": "Complicaciones Crónicas y Dislipidemias",
+     "temas": [
+      {
+       "titulo": "Nefropatía Diabética",
+       "code": "1.04.1.011"
+      },
+      {
+       "titulo": "Retinopatía Diabética",
+       "code": "1.04.1.013"
+      },
+      {
+       "titulo": "Pie Diabético",
+       "code": "1.04.1.014"
+      },
+      {
+       "titulo": "Neuropatía Diabética",
+       "code": "1.04.1.015"
+      },
+      {
+       "titulo": "Hipoglicemias - Generalidades",
+       "code": "1.04.1.018"
+      },
+      {
+       "titulo": "Causas de Hipoglicemias",
+       "code": "1.04.1.019"
+      },
+      {
+       "titulo": "Miopatías por Estatinas",
+       "code": "1.04.1.021"
+      },
+      {
+       "titulo": "Dislipidemias Genéticas",
+       "code": "1.04.1.022"
+      }
+     ]
+    }
+   ]
+  },
+  "respiratorio": {
+   "nombre": "Respiratorio",
+   "capitulos": [
+    {
+     "nombre": "Vía Aérea Obstructiva y Función Pulmonar",
+     "temas": [
+      {
+       "titulo": "Manejo del síndrome bronquial obstructivo",
+       "code": "1.01.1.001"
+      },
+      {
+       "titulo": "Asfixia por Inmersión",
+       "code": "1.01.2.006"
+      },
+      {
+       "titulo": "Manejo Crónico del Asma",
+       "code": "1.01.1.003"
+      },
+      {
+       "titulo": "Manejo de la Crisis Asmática",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Enfermedad Pulmonar Obstructiva Crónica (EPOC)",
+       "code": "1.01.1.001"
+      },
+      {
+       "titulo": "Manejo del EPOC",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Espirometría",
+       "code": "1.01.2.005"
+      },
+      {
+       "titulo": "Ejercicios de Espirometría",
+       "code": "1.02.2.002"
+      },
+      {
+       "titulo": "Amigdalitis Aguda",
+       "code": "1.04.1.025"
+      },
+      {
+       "titulo": "Laringitis Aguda",
+       "code": "1.09.1.011"
+      }
+     ]
+    },
+    {
+     "nombre": "Infecciones Respiratorias Bajas y Supuraciones",
+     "temas": [
+      {
+       "titulo": "Infecciones Respiratorias Altas",
+       "code": "1.04.1.016"
+      },
+      {
+       "titulo": "Influenza",
+       "code": "1.04.1.016"
+      },
+      {
+       "titulo": "COVID-19",
+       "code": ""
+      },
+      {
+       "titulo": "Otras infecciones respiratorias virales",
+       "code": "1.04.1.016"
+      },
+      {
+       "titulo": "Síndrome bronquial obstructivo",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Score de Tal",
+       "code": "3.01.1.011"
+      },
+      {
+       "titulo": "Síndrome bronquial obstructivo recurrente",
+       "code": ""
+      },
+      {
+       "titulo": "Coqueluche",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Manejo de contactos de coqueluche",
+       "code": "5.01.1.006"
+      },
+      {
+       "titulo": "Neumonía adquirida en la comunidad",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Tratamiento en las neumonías",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Absceso pulmonar",
+       "code": "1.04.1.024"
+      },
+      {
+       "titulo": "Neumonía atípica",
+       "code": "1.04.1.016"
+      },
+      {
+       "titulo": "Neumonía por Pneumocystis jirovecii",
+       "code": "1.04.1.014"
+      },
+      {
+       "titulo": "Neumonía viral",
+       "code": "1.04.1.025"
+      },
+      {
+       "titulo": "Radiografías de tórax en infecciones respiratorias",
+       "code": "1.01.2.007"
+      }
+     ]
+    },
+    {
+     "nombre": "Patología Pleural y Urgencias Torácicas",
+     "temas": [
+      {
+       "titulo": "SBOR secundario",
+       "code": "2.01.1.011"
+      },
+      {
+       "titulo": "Derrame Pleural",
+       "code": "1.05.1.011"
+      },
+      {
+       "titulo": "Neumotórax, Trauma de Tórax, Hemotórax y Mediastinitis",
+       "code": "1.04.1.028"
+      }
+     ]
+    },
+    {
+     "nombre": "Oncología Pulmonar, Intersticio y Vascular",
+     "temas": [
+      {
+       "titulo": "Tromboembolismo Pulmonar",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Tromboembolismo Pulmonar Masivo",
+       "code": "1.02.1.019"
+      },
+      {
+       "titulo": "Nódulo Pulmonar, Cáncer Pulmonar, Bronquitis Crónica, Bronquiectasias y Hemoptisis",
+       "code": "1.04.1.016"
+      },
+      {
+       "titulo": "Enfermedades Intersticiales, Neumoconiosis, Hipertensión Pulmonar y Cor Pulmonale",
+       "code": "1.01.1.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Cuidados Críticos, Ventilación y Medicina del Sueño",
+     "temas": [
+      {
+       "titulo": "Síndrome de Apnea Hipopnea Obstructiva del Sueño (SAHOS)",
+       "code": "1.01.2.006"
+      },
+      {
+       "titulo": "Intoxicación por Monóxido de Carbono",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Asma: Clínica y Diagnóstico",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Tratamiento Farmacológico del Asma",
+       "code": "1.05.2.001"
+      },
+      {
+       "titulo": "Manejo del EPOC Descompensado",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Diferencias entre EPOC y Asma",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Gasometría Arterial - Parte 1: Función Respiratoria",
+       "code": "1.02.2.002"
+      },
+      {
+       "titulo": "Gasometría Arterial - Parte 2: Equilibrio Ácido-Base",
+       "code": "1.01.2.005"
+      },
+      {
+       "titulo": "Ejercicios de Ácido-Base",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Trombosis Venosa Profunda",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Detalles de Tromboembolia Pulmonar",
+       "code": "1.05.1.021"
+      },
+      {
+       "titulo": "Insuficiencia Venosa y Várices",
+       "code": "1.02.1.019"
+      },
+      {
+       "titulo": "Tuberculosis",
+       "code": "1.04.1.028"
+      },
+      {
+       "titulo": "Tabaquismo",
+       "code": "1.04.1.025"
+      },
+      {
+       "titulo": "Casos de Amigdalitis",
+       "code": "1.04.1.002"
+      },
+      {
+       "titulo": "Complicaciones de la Amigdalitis Pultácea",
+       "code": "1.04.2.004"
+      },
+      {
+       "titulo": "Amigdalectomía",
+       "code": "1.04.1.002"
+      },
+      {
+       "titulo": "Hipertrofia de Adenoides",
+       "code": "5.01.1.002"
+      },
+      {
+       "titulo": "Respirador Bucal",
+       "code": ""
+      },
+      {
+       "titulo": "Cáncer de Cabeza y Cuello",
+       "code": "1.03.1.004"
+      },
+      {
+       "titulo": "Cáncer de Faringe y Laringe",
+       "code": ""
+      },
+      {
+       "titulo": "Cáncer Nasosinusal y de Boca",
+       "code": ""
+      },
+      {
+       "titulo": "Generalidades de Cuerpo Extrano",
+       "code": "2.09.1.001"
+      },
+      {
+       "titulo": "Cuerpo Extrano Laringeo y Bronquial",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Estridor Congenito",
+       "code": "2.09.1.001"
+      },
+      {
+       "titulo": "Disfonias Cronicas",
+       "code": ""
+      },
+      {
+       "titulo": "Otras Causas de Disfonia Aguda",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Sinusitis",
+       "code": "5.01.1.011"
+      },
+      {
+       "titulo": "Rinitis",
+       "code": "1.04.1.006"
+      },
+      {
+       "titulo": "Manejo de la Rinitis Alergica",
+       "code": ""
+      },
+      {
+       "titulo": "Rinitis No Alergicas",
+       "code": "1.04.1.006"
+      },
+      {
+       "titulo": "Prick Test",
+       "code": "1.04.1.006"
+      },
+      {
+       "titulo": "Terapia Biologica en Alergias Graves",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Alergia y Resistencia a la Penicilina",
+       "code": "1.04.1.006"
+      }
+     ]
+    }
+   ]
+  },
+  "gastro": {
+   "nombre": "Gastroenterología",
+   "capitulos": [
+    {
+     "nombre": "Esófago y Estómago",
+     "temas": [
+      {
+       "titulo": "Disfagia",
+       "code": "1.06.1.013"
+      },
+      {
+       "titulo": "RGE, Úlcera Gastroduodenal, Dispepsia Funcional y H. pylori",
+       "code": "1.06.1.027"
+      },
+      {
+       "titulo": "Úlcera Perforada, Perforación Esofágica e Ingesta de Soda Cáustica",
+       "code": "1.06.2.001"
+      },
+      {
+       "titulo": "Cáncer de Esófago, Gástrico, Colon y Recto",
+       "code": "1.06.1.004"
+      },
+      {
+       "titulo": "Hernia Hiatal, Hernia Diafragmática y Tumores del Mediastino",
+       "code": "1.06.2.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Intestino y Colon",
+     "temas": [
+      {
+       "titulo": "Trastornos Digestivos Funcionales",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Diarrea Aguda, Crónica y Constipación",
+       "code": "1.04.1.026"
+      },
+      {
+       "titulo": "Malabsorción Intestinal, Enfermedad Celíaca e Intolerancia a la Lactosa",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Enfermedad Inflamatoria Intestinal",
+       "code": "1.06.1.001"
+      },
+      {
+       "titulo": "Patología Perianal",
+       "code": "1.06.2.001"
+      },
+      {
+       "titulo": "Diarrea en Niños",
+       "code": "1.06.1.027"
+      }
+     ]
+    },
+    {
+     "nombre": "Hígado",
+     "temas": [
+      {
+       "titulo": "Ictericia",
+       "code": "1.06.1.007"
+      },
+      {
+       "titulo": "Hepatitis Aguda y Crónica",
+       "code": "1.06.1.019"
+      },
+      {
+       "titulo": "Daño Hepático Crónico",
+       "code": "1.06.1.005"
+      },
+      {
+       "titulo": "Lesiones Hepáticas",
+       "code": "1.06.2.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Vía Biliar y Páncreas",
+     "temas": []
+    },
+    {
+     "nombre": "Abdomen Agudo y Urgencias Digestivas",
+     "temas": [
+      {
+       "titulo": "Abdomen Agudo",
+       "code": "1.06.1.006"
+      },
+      {
+       "titulo": "Abdomen Agudo de Origen Vascular",
+       "code": "1.06.2.001"
+      },
+      {
+       "titulo": "Cuerpo Extraño Digestivo",
+       "code": "1.06.2.005"
+      }
+     ]
+    },
+    {
+     "nombre": "Gastroenterología y Cirugía Pediátrica",
+     "temas": [
+      {
+       "titulo": "Hemorragias Digestivas",
+       "code": "1.07.2.001"
+      },
+      {
+       "titulo": "Patología Biliar",
+       "code": "1.06.2.001"
+      },
+      {
+       "titulo": "Trauma Abdominal y Torácico",
+       "code": "1.06.2.002"
+      },
+      {
+       "titulo": "Reflujo del Lactante, Dolor Abdominal Crónico en Niños, Constipación y Fecaloma",
+       "code": "1.06.2.001"
+      },
+      {
+       "titulo": "Cirugía Pediátrica",
+       "code": "1.06.2.001"
+      }
+     ]
+    }
+   ]
+  },
+  "hemato": {
+   "nombre": "Hematología",
+   "capitulos": [
+    {
+     "nombre": "Síndromes Anémicos Hipoproliferativos y Carenciales",
+     "temas": [
+      {
+       "titulo": "Anemia: Generalidades",
+       "code": "1.07.1.001"
+      },
+      {
+       "titulo": "Perfil de Hierro",
+       "code": "1.07.1.002"
+      },
+      {
+       "titulo": "Anemia Ferropénica",
+       "code": "1.07.1.003"
+      },
+      {
+       "titulo": "Anemia por Enfermedades Crónicas",
+       "code": "1.07.1.004"
+      },
+      {
+       "titulo": "Anemia Hemolítica",
+       "code": "1.07.1.005"
+      },
+      {
+       "titulo": "Hemoglobinopatías",
+       "code": "1.07.1.007"
+      },
+      {
+       "titulo": "Anemia en Insuficiencia Renal Crónica",
+       "code": "1.07.1.008"
+      },
+      {
+       "titulo": "Transfusión en Anemias",
+       "code": "1.07.1.009"
+      },
+      {
+       "titulo": "Anemia en Niños",
+       "code": "1.07.1.010"
+      },
+      {
+       "titulo": "Alteraciones de la Hemostasia",
+       "code": "1.07.2.001"
+      },
+      {
+       "titulo": "Púrpura",
+       "code": "1.07.2.002"
+      }
+     ]
+    },
+    {
+     "nombre": "Anemias Macrocíticas, Hemolíticas y Hemoglobinopatías",
+     "temas": [
+      {
+       "titulo": "Anemia por Déficit de Vitamina B12 y Folatos",
+       "code": "1.07.1.006"
+      }
+     ]
+    },
+    {
+     "nombre": "Hemostasia Primaria, Plaquetas y Coagulopatías",
+     "temas": [
+      {
+       "titulo": "Púrpura Trombocitopénica Inmune (PTI)",
+       "code": "1.07.2.003"
+      },
+      {
+       "titulo": "Púrpura Trombocitopénica Trombótica (PTT)",
+       "code": "1.07.2.004"
+      },
+      {
+       "titulo": "Púrpura de Schonlein-Henoch",
+       "code": "1.07.2.005"
+      },
+      {
+       "titulo": "Patologías Genéticas de la Hemostasia Primaria",
+       "code": "1.07.2.006"
+      },
+      {
+       "titulo": "Hemofilia",
+       "code": "1.07.2.007"
+      },
+      {
+       "titulo": "Coagulación Intravascular Diseminada (CID)",
+       "code": "1.07.2.008"
+      }
+     ]
+    },
+    {
+     "nombre": "Oncohematología: Neoplasias Mieloides y Linfoides",
+     "temas": []
+    },
+    {
+     "nombre": "Urgencias Oncohematológicas, Trombofilias y Medicina Transfusional",
+     "temas": []
+    }
+   ]
+  },
+  "nefro": {
+   "nombre": "Nefrología",
+   "capitulos": [
+    {
+     "nombre": "Injuria Renal Aguda (IRA) y Urgencias Nefrológicas",
+     "temas": [
+      {
+       "titulo": "Conceptos de Nefrología",
+       "code": "1.06.1.001"
+      },
+      {
+       "titulo": "Necrosis Tubular Aguda",
+       "code": "1.06.1.004"
+      },
+      {
+       "titulo": "Cilindros en Sedimento Urinario",
+       "code": "1.06.1.005"
+      },
+      {
+       "titulo": "Síndrome Hemolítico Urémico (SHU)",
+       "code": "1.06.1.006"
+      },
+      {
+       "titulo": "Nefritis Intersticial",
+       "code": "1.06.1.001"
+      },
+      {
+       "titulo": "Síndrome Polidípsico Poliúrico",
+       "code": "1.10.1.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Trastornos del Sodio y del Agua (Disnatremias)",
+     "temas": [
+      {
+       "titulo": "SIADH (Síndrome de Secreción Inadecuada de ADH)",
+       "code": "1.03.1.015"
+      }
+     ]
+    },
+    {
+     "nombre": "Trastornos del Potasio y Equilibrio Ácido-Base",
+     "temas": []
+    },
+    {
+     "nombre": "Síndromes Glomerulares y Nefropatías Médicas",
+     "temas": [
+      {
+       "titulo": "Glomerulonefritis y Síndrome Nefrítico",
+       "code": "1.06.1.011"
+      },
+      {
+       "titulo": "Tipos de Glomerulonefritis",
+       "code": "1.05.1.006"
+      },
+      {
+       "titulo": "Casos de Glomerulonefritis",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Síndrome Nefrótico",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Síndrome Nefrótico - Patologías Específicas",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Trastornos Hidroelectrolíticos",
+       "code": "1.01.2.005"
+      },
+      {
+       "titulo": "Alteraciones del Sodio - Manejo",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Alteraciones del Potasio - Manejo",
+       "code": "1.01.1.018"
+      },
+      {
+       "titulo": "Alteraciones del Calcio",
+       "code": "1.03.1.020"
+      },
+      {
+       "titulo": "Manejo de las Alteraciones del Calcio",
+       "code": "1.03.1.020"
+      },
+      {
+       "titulo": "Diuréticos",
+       "code": "1.01.1.015"
+      },
+      {
+       "titulo": "Sueroterapia",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Hipertensión Arterial",
+       "code": "1.01.1.015"
+      },
+      {
+       "titulo": "Antihipertensivos",
+       "code": "1.01.1.015"
+      }
+     ]
+    },
+    {
+     "nombre": "Enfermedad Renal Crónica, Hipertensión Renovascular y Nefropatías Crónicas",
+     "temas": [
+      {
+       "titulo": "Insuficiencia Renal Aguda o Crónica",
+       "code": "1.06.1.002"
+      },
+      {
+       "titulo": "Insuficiencia Renal Aguda",
+       "code": "1.06.1.003"
+      },
+      {
+       "titulo": "Insuficiencia Renal Crónica",
+       "code": "1.06.1.007"
+      },
+      {
+       "titulo": "Hipertensión e Hipervolemia en la Insuficiencia Renal Crónica",
+       "code": "1.06.1.009"
+      },
+      {
+       "titulo": "Hiperparatiroidismo Secundario a la Insuficiencia Renal Crónica",
+       "code": "1.06.1.010"
+      }
+     ]
+    }
+   ]
+  },
+  "reuma": {
+   "nombre": "Reumatología",
+   "capitulos": [
+    {
+     "nombre": "Artritis Inflamatorias, Cristales y Diagnóstico Articular",
+     "temas": [
+      {
+       "titulo": "Esquema General de Reumatología",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Resumen de Marcadores de Reumatología",
+       "code": "1.00.0.000"
+      },
+      {
+       "titulo": "Marcadores en Reumatología: Casos Clínicos",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Monoartritis Aguda: Enfrentamiento Diagnóstico",
+       "code": "1.04.2.007"
+      },
+      {
+       "titulo": "Artritis por Cristales: Gota y Condrocalcinosis",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Artritis Séptica",
+       "code": "1.04.2.007"
+      },
+      {
+       "titulo": "Artrosis",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Artritis Juvenil Idiopática",
+       "code": "1.05.1.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Artritis Reumatoide y Enfermedades del Tejido Conectivo",
+     "temas": [
+      {
+       "titulo": "Artritis Reumatoide: Clínica y Diagnóstico",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Artritis Reumatoide: Tratamiento",
+       "code": "1.10.1.001"
+      },
+      {
+       "titulo": "Artritis Reumatoide vs Artrosis",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Lupus Eritematoso Sistémico",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Lupus Cutáneo Subagudo y Crónico",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Otras Miopatías",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Esclerodermia",
+       "code": ""
+      }
+     ]
+    },
+    {
+     "nombre": "Esclerosis Sistémica, Miopatías Inflamatorias y Síndromes Autoinmunes",
+     "temas": [
+      {
+       "titulo": "Síndrome Antifosfolípido",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Polimiositis y Dermatomiositis",
+       "code": "1.11.1.020"
+      },
+      {
+       "titulo": "Fenómeno de Raynaud",
+       "code": "1.05.1.012"
+      },
+      {
+       "titulo": "Síndrome de Sjögren",
+       "code": "1.05.1.004"
+      },
+      {
+       "titulo": "Enfermedad Mixta del Tejido Conectivo",
+       "code": "1.05.1.003"
+      },
+      {
+       "titulo": "Fibromialgia",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Enfermedades Reumatológicas en Niños",
+       "code": ""
+      },
+      {
+       "titulo": "Esquema General de Vasculitis",
+       "code": "1.05.1.011"
+      },
+      {
+       "titulo": "Enfermedad de Kawasaki",
+       "code": ""
+      },
+      {
+       "titulo": "Poliarteritis Nodosa",
+       "code": "1.06.1.001"
+      },
+      {
+       "titulo": "Pelvispondiloartropatías - Generalidades",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Espondiloartritis Anquilosante",
+       "code": "1.08.1.002"
+      }
+     ]
+    },
+    {
+     "nombre": "Espondiloartritis Seronegativas y Enfermedad de Behçet",
+     "temas": [
+      {
+       "titulo": "Artritis Psoriásica y Artritis Asociada a EII",
+       "code": "1.11.1.001"
+      },
+      {
+       "titulo": "Artritis Reactiva",
+       "code": "1.04.1.010"
+      },
+      {
+       "titulo": "Enfermedad de Behçet",
+       "code": "1.05.1.015"
+      },
+      {
+       "titulo": "Osteoporosis",
+       "code": "1.03.1.018"
+      },
+      {
+       "titulo": "Lumbago Mecánico y Cervicalgia Mecánica",
+       "code": "1.11.1.013"
+      },
+      {
+       "titulo": "Raíces Nerviosas en Cervicobraquialgia y Lumbociática",
+       "code": ""
+      }
+     ]
+    },
+    {
+     "nombre": "Vasculitis Sistémicas, Reumatología de Partes Blandas y Metabolismo Óseo",
+     "temas": [
+      {
+       "titulo": "Arteritis de Células Gigantes",
+       "code": ""
+      },
+      {
+       "titulo": "Arteritis de Takayasu",
+       "code": "1.01.1.016"
+      },
+      {
+       "titulo": "Vasculitis de Vaso Pequeño ANCA Positivo",
+       "code": "1.11.1.006"
+      }
+     ]
+    }
+   ]
+  },
+  "cardio": {
+   "nombre": "Cardiología",
+   "capitulos": [
+    {
+     "nombre": "Arritmias y Paro Cardiorrespiratorio",
+     "temas": [
+      {
+       "titulo": "Manejo de Urgencias en Arritmias",
+       "code": "1.01.2.009"
+      },
+      {
+       "titulo": "Paro Cardiorespiratorio",
+       "code": "1.01.2.006"
+      },
+      {
+       "titulo": "RCP - Reanimación Cardiopulmonar",
+       "code": "1.01.2.006"
+      },
+      {
+       "titulo": "Bradiarritmias y Bloqueos Cardíacos",
+       "code": "1.01.1.002"
+      },
+      {
+       "titulo": "Fibrilación Auricular",
+       "code": "1.01.1.012"
+      },
+      {
+       "titulo": "Fibrilación Auricular: Antiarrítmicos",
+       "code": "1.01.1.012"
+      },
+      {
+       "titulo": "Fármacos Anticoagulantes",
+       "code": "1.01.3.003"
+      },
+      {
+       "titulo": "Fibrilación Auricular: Manejo",
+       "code": "1.01.1.012"
+      },
+      {
+       "titulo": "Fibrilación Auricular Crónica",
+       "code": "1.01.1.012"
+      },
+      {
+       "titulo": "Fibrilación Auricular de Reciente Comienzo",
+       "code": "1.01.2.009"
+      },
+      {
+       "titulo": "Flutter Auricular",
+       "code": "1.01.1.014"
+      },
+      {
+       "titulo": "Taquicardia Paroxística Supraventricular",
+       "code": "1.01.1.024"
+      },
+      {
+       "titulo": "Taquicardia Ventricular y Canalopatías",
+       "code": "1.01.2.009"
+      },
+      {
+       "titulo": "Extrasístoles",
+       "code": "1.01.1.011"
+      },
+      {
+       "titulo": "Electrocardiograma en Síndrome Coronario Agudo",
+       "code": "1.01.2.004"
+      },
+      {
+       "titulo": "Marcadores de Isquemia Miocárdica",
+       "code": "1.01.4.009"
+      },
+      {
+       "titulo": "Síndrome Coronario Agudo",
+       "code": "1.01.2.004"
+      }
+     ]
+    },
+    {
+     "nombre": "Cardiopatía Coronaria",
+     "temas": [
+      {
+       "titulo": "Angina Crónica",
+       "code": "1.01.1.001"
+      },
+      {
+       "titulo": "Dolor Torácico",
+       "code": "1.01.2.004"
+      },
+      {
+       "titulo": "Complicaciones Mecánicas del Infarto Miocárdico",
+       "code": "1.01.2.004"
+      },
+      {
+       "titulo": "Arritmias en el Infarto",
+       "code": "1.01.2.004"
+      },
+      {
+       "titulo": "Infarto del Ventrículo Derecho",
+       "code": "1.01.2.004"
+      }
+     ]
+    },
+    {
+     "nombre": "Insuficiencia Cardíaca y Enfermedades del Miocardio",
+     "temas": [
+      {
+       "titulo": "Insuficiencia Cardíaca: Generalidades",
+       "code": "1.01.1.018"
+      },
+      {
+       "titulo": "Insuficiencia Cardíaca: Tratamiento",
+       "code": "1.01.1.018"
+      },
+      {
+       "titulo": "Cardiopatía Coronaria",
+       "code": ""
+      },
+      {
+       "titulo": "Cor Pulmonale",
+       "code": ""
+      },
+      {
+       "titulo": "Valvulopatías Generalidades",
+       "code": "1.01.1.021"
+      },
+      {
+       "titulo": "Valvulopatías Izquierdas",
+       "code": "1.01.1.010"
+      },
+      {
+       "titulo": "Valvulopatías Derechas",
+       "code": "1.01.1.021"
+      },
+      {
+       "titulo": "Miocardiopatías",
+       "code": "1.01.1.020"
+      },
+      {
+       "titulo": "Foramen Oval Permeable",
+       "code": "1.01.1.003"
+      },
+      {
+       "titulo": "Soplo Funcional",
+       "code": "1.01.1.021"
+      },
+      {
+       "titulo": "Enfermedades del Pericardio",
+       "code": "1.01.1.022"
+      }
+     ]
+    },
+    {
+     "nombre": "Valvulopatías, Cardiopatías Congénitas y Endocarditis",
+     "temas": [
+      {
+       "titulo": "Fiebre Reumática",
+       "code": "1.01.1.008"
+      },
+      {
+       "titulo": "Cardiopatías Congénitas",
+       "code": "1.01.1.003"
+      },
+      {
+       "titulo": "Cardiopatías Congénitas Semiología",
+       "code": "1.01.1.003"
+      },
+      {
+       "titulo": "Estenosis Carotídea",
+       "code": "1.02.1.019"
+      }
+     ]
+    },
+    {
+     "nombre": "Hipertensión Arterial, Pericardio y Patología Vascular",
+     "temas": [
+      {
+       "titulo": "Miocarditis Aguda",
+       "code": "1.01.1.020"
+      },
+      {
+       "titulo": "Clasificación de Shock",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Disección Aórtica",
+       "code": "1.01.2.002"
+      },
+      {
+       "titulo": "Aneurisma de Aorta Abdominal",
+       "code": ""
+      },
+      {
+       "titulo": "Isquemia Aguda de Extremidades Inferiores",
+       "code": "1.01.2.003"
+      },
+      {
+       "titulo": "Isquemia Crónica de Extremidades Inferiores",
+       "code": "1.02.1.019"
+      },
+      {
+       "titulo": "Trombosis Venosa Profunda",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Tromboembolismo Pulmonar",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Tromboembolismo Pulmonar Masivo",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Insuficiencia Venosa de Extremidades Inferiores",
+       "code": "1.02.1.019"
+      }
+     ]
+    }
+   ]
+  },
+  "infecto": {
+   "nombre": "Infectología",
+   "capitulos": [
+    {
+     "nombre": "Urgencias Críticas, Sepsis e Infecciones del SNC",
+     "temas": [
+      {
+       "titulo": "Meningitis",
+       "code": "1.05.1.004"
+      },
+      {
+       "titulo": "Infección de Piel y Partes Blandas",
+       "code": "1.05.1.024"
+      }
+     ]
+    },
+    {
+     "nombre": "Salud Pública, Profilaxis Post-Exposición e IAAS",
+     "temas": [
+      {
+       "titulo": "Sepsis",
+       "code": "1.05.1.001"
+      },
+      {
+       "titulo": "Manejo de Contactos",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Rabia y Tétanos",
+       "code": "1.05.1.006"
+      },
+      {
+       "titulo": "Intoxicación Alimentaria, Diarrea y Microorganismos, Cólera",
+       "code": "1.05.1.017"
+      }
+     ]
+    },
+    {
+     "nombre": "Infecciones Crónicas, Retrovirales y Granulomatosas",
+     "temas": [
+      {
+       "titulo": "Enfermedades de Transmisión Sexual - Primera Parte",
+       "code": "1.05.1.012"
+      },
+      {
+       "titulo": "Enfermedades de Transmisión Sexual - Segunda Parte",
+       "code": "1.05.1.013"
+      },
+      {
+       "titulo": "VIH",
+       "code": "1.05.1.019"
+      },
+      {
+       "titulo": "Infecciones Oportunistas",
+       "code": "1.05.1.020"
+      }
+     ]
+    },
+    {
+     "nombre": "Zoonosis, Medicina Tropical y Vectores",
+     "temas": [
+      {
+       "titulo": "Ántrax o Carbunco",
+       "code": "1.05.1.009"
+      },
+      {
+       "titulo": "Chagas, Malaria, Dengue, Zika, Chikungunya, Fiebre Amarilla y Hanta",
+       "code": "1.05.1.011"
+      },
+      {
+       "titulo": "Brucelosis, Leptospirosis, Bartonelosis, Fiebre Tifoidea y Fiebre Paratifoidea",
+       "code": "1.05.1.016"
+      }
+     ]
+    },
+    {
+     "nombre": "Infecciones Comunitarias, Exantemas y Huésped Inmunocomprometido",
+     "temas": [
+      {
+       "titulo": "Síndrome Mononucleósico, Síndrome Retroviral Agudo y TORCH",
+       "code": "1.05.1.003"
+      },
+      {
+       "titulo": "Infecciones Intrahospitalarias y Aislamientos",
+       "code": "1.05.1.005"
+      },
+      {
+       "titulo": "Fiebre sin Foco y Fiebre de Origen Desconocido",
+       "code": "1.05.1.007"
+      },
+      {
+       "titulo": "Adenitis Infecciosa, Adenitis Submandibular y Flemón del Piso de la Boca",
+       "code": "1.05.1.008"
+      },
+      {
+       "titulo": "Amigdalitis, Difteria y Anginas Infecciosas",
+       "code": "1.05.1.010"
+      },
+      {
+       "titulo": "Exantemas - Primera Parte",
+       "code": "1.05.1.014"
+      },
+      {
+       "titulo": "Exantemas - Segunda Parte",
+       "code": "1.05.1.015"
+      },
+      {
+       "titulo": "Varicela y Herpes Zóster",
+       "code": "1.05.1.018"
+      },
+      {
+       "titulo": "Parasitosis - Primera Parte",
+       "code": "1.05.1.021"
+      },
+      {
+       "titulo": "Parasitosis - Segunda Parte",
+       "code": "1.05.1.022"
+      },
+      {
+       "titulo": "Tuberculosis",
+       "code": "1.05.1.023"
+      }
+     ]
+    }
+   ]
+  },
+  "geriatría": {
+   "nombre": "Geriatría",
+   "capitulos": [
+    {
+     "nombre": "Enfermedad Cerebrovascular y Urgencias Neurovasculares",
+     "temas": []
+    },
+    {
+     "nombre": "Cefaleas, Síndromes Convulsivos y Epilepsia",
+     "temas": []
+    },
+    {
+     "nombre": "Trastornos del Movimiento y Enfermedades Neurodegenerativas",
+     "temas": []
+    },
+    {
+     "nombre": "Patología Neuromuscular, Desmielinizante y Nervio Periférico",
+     "temas": []
+    },
+    {
+     "nombre": "Geriatría Clínica y Grandes Síndromes Geriátricos",
+     "temas": []
+    }
+   ]
+  },
+  "neuro": {
+   "nombre": "Neurología",
+   "capitulos": [
+    {
+     "nombre": "Enfermedad Cerebrovascular y Urgencias Neurovasculares",
+     "temas": []
+    },
+    {
+     "nombre": "Cefaleas, Síndromes Convulsivos y Epilepsia",
+     "temas": []
+    },
+    {
+     "nombre": "Trastornos del Movimiento y Enfermedades Neurodegenerativas",
+     "temas": []
+    },
+    {
+     "nombre": "Patología Neuromuscular, Desmielinizante y Nervio Periférico",
+     "temas": [
+      {
+       "titulo": "Demencia y Delirium",
+       "code": "1.10.1.001"
+      },
+      {
+       "titulo": "Traumatismo Encéfalo Craneano (TEC)",
+       "code": "1.10.2.003"
+      },
+      {
+       "titulo": "Trastornos del Sueño",
+       "code": "1.10.1.004"
+      },
+      {
+       "titulo": "Compromiso de Conciencia, Apraxias, Agnosias y Afasias",
+       "code": "1.10.1.005"
+      },
+      {
+       "titulo": "Accidente Vascular Encefálico (AVE)",
+       "code": "1.10.1.009"
+      },
+      {
+       "titulo": "Cefalea, Tumor Cerebral y Hemorragia Subaracnoidea",
+       "code": "1.10.1.011"
+      },
+      {
+       "titulo": "Cefaleas Crónicas",
+       "code": "1.10.1.014"
+      },
+      {
+       "titulo": "ELA y Esclerosis Múltiple",
+       "code": "1.10.2.005"
+      },
+      {
+       "titulo": "Convulsiones, Epilepsia y Estatus Convulsivo",
+       "code": "1.10.1.011"
+      },
+      {
+       "titulo": "Polineuropatías, Neuralgias y Neuropatías por Atrapamiento",
+       "code": "1.10.1.013"
+      },
+      {
+       "titulo": "Síndromes Motores",
+       "code": "1.10.1.015"
+      }
+     ]
+    },
+    {
+     "nombre": "Geriatría Clínica y Grandes Síndromes Geriátricos",
+     "temas": []
+    }
+   ]
+  },
+  "endocrino": {
+   "nombre": "Endocrinología",
+   "capitulos": [
+    {
+     "nombre": "Patología Tiroidea Funcional: Hipotiroidismo y Tiroiditis",
+     "temas": [
+      {
+       "titulo": "Eje Hipotalámico-Hipofisiario",
+       "code": "1.03.1.001"
+      },
+      {
+       "titulo": "Generalidades de Fisiología Tiroidea",
+       "code": "1.03.1.003"
+      },
+      {
+       "titulo": "Hipotiroidismo",
+       "code": "1.03.2.002"
+      },
+      {
+       "titulo": "Hipotiroidismo Subclínico",
+       "code": "1.03.2.003"
+      },
+      {
+       "titulo": "Coma Mixedematoso",
+       "code": "1.03.2.004"
+      },
+      {
+       "titulo": "Hipotiroidismo Congénito",
+       "code": "1.03.2.005"
+      },
+      {
+       "titulo": "Hipotiroidismo en el Embarazo",
+       "code": "1.03.1.006"
+      },
+      {
+       "titulo": "Hipertiroidismo",
+       "code": "1.03.1.007"
+      }
+     ]
+    },
+    {
+     "nombre": "Tirotoxicosis, Bocio, Nódulo y Cáncer de Tiroides",
+     "temas": [
+      {
+       "titulo": "Enfermedad de Basedow-Graves Neonatal",
+       "code": "1.03.2.009"
+      },
+      {
+       "titulo": "Nódulo Tiroideo",
+       "code": "1.03.2.010"
+      },
+      {
+       "titulo": "Amenorrea",
+       "code": "1.03.3.001"
+      },
+      {
+       "titulo": "Manejo del Cáncer de Tiroides",
+       "code": "1.03.2.011"
+      },
+      {
+       "titulo": "Tiroiditis",
+       "code": "1.03.2.012"
+      }
+     ]
+    },
+    {
+     "nombre": "Corteza y Médula Suprarrenal: Cushing, Addison, Conn y Feocromocitoma",
+     "temas": [
+      {
+       "titulo": "Síndrome de Cushing",
+       "code": "1.03.2.013"
+      },
+      {
+       "titulo": "Insuficiencia Suprarrenal",
+       "code": "1.03.3.002"
+      }
+     ]
+    },
+    {
+     "nombre": "Metabolismo Mineral, Calcio, Paratiroides y Hueso",
+     "temas": []
+    },
+    {
+     "nombre": "Hipófisis, Hipotálamo, Neuroendocrinología y MEN",
+     "temas": [
+      {
+       "titulo": "Hipopituitarismo",
+       "code": "1.03.1.002"
+      }
+     ]
+    }
+   ]
+  },
+  "psiquiatría": {
+   "nombre": "Psiquiatría",
+   "capitulos": [
+    {
+     "nombre": "Trastornos del Ánimo y Urgencias Suicidas",
+     "temas": [
+      {
+       "titulo": "Trastornos del Ánimo: Depresión Mayor",
+       "code": "4.01.1.001"
+      },
+      {
+       "titulo": "Trastornos del Ánimo: Trastorno Adaptativo y Distimia",
+       "code": "1.11.1.002"
+      },
+      {
+       "titulo": "Trastornos del Ánimo: Trastorno Bipolar",
+       "code": "1.12.1.002"
+      }
+     ]
+    },
+    {
+     "nombre": "Trastornos de Ansiedad, TOC y Trauma",
+     "temas": [
+      {
+       "titulo": "Trastornos Ansiosos: TAG, Agorafobia y Fobia Social",
+       "code": "1.09.1.006"
+      }
+     ]
+    },
+    {
+     "nombre": "Trastornos Psicóticos y Urgencias Psiquiátricas",
+     "temas": [
+      {
+       "titulo": "Trastornos Psicóticos: Trastorno Delirante, Esquizoafectivo y Psicosis Breve",
+       "code": "4.01.1.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Adicciones, Personalidad y Salud Mental Infanto-Juvenil",
+     "temas": [
+      {
+       "titulo": "Psiquiatría Infantil: Trastorno del Espectro Autista",
+       "code": "4.01.1.001"
+      },
+      {
+       "titulo": "Psiquiatría Infantil: TDA e Discapacidad Intelectual",
+       "code": "5.01.1.001"
+      },
+      {
+       "titulo": "Psiquiatría Infantil: Conducta y Trastornos del Comportamiento",
+       "code": "1.05.1.015"
+      },
+      {
+       "titulo": "Maltrato Infantil y Violencia Intrafamiliar",
+       "code": "1.13.1.001"
+      },
+      {
+       "titulo": "Psiquiatría Adultos: Generalidades y Clasificación",
+       "code": "1.09.1.001"
+      },
+      {
+       "titulo": "Trastornos del Ánimo: Antidepresivos",
+       "code": "1.09.1.001"
+      },
+      {
+       "titulo": "Trastornos del Ánimo: Intento Suicida y Suicidio",
+       "code": "1.09.2.001"
+      },
+      {
+       "titulo": "Intoxicaciones: Síndromes Clínicos y Manejo",
+       "code": "1.13.2.001"
+      },
+      {
+       "titulo": "Trastornos Ansiosos I: Generalidades y Crisis de Pánico",
+       "code": "1.03.1.003"
+      },
+      {
+       "titulo": "Trastornos Ansiosos: TOC, TEPT y Fobia Específica",
+       "code": "1.13.1.004"
+      },
+      {
+       "titulo": "Psiquiatría Infantil: Trastornos del Ánimo y Trastornos Ansiosos",
+       "code": ""
+      },
+      {
+       "titulo": "Trastornos Psicóticos: Esquizofrenia",
+       "code": "1.05.1.002"
+      },
+      {
+       "titulo": "Consumo de Sustancias: Dependencia, Abuso y Entrevista Motivacional",
+       "code": "5.01.1.011"
+      },
+      {
+       "titulo": "Consumo de Alcohol: Alcoholismo y Síndromes de Abstinencia",
+       "code": "1.09.1.001"
+      },
+      {
+       "titulo": "Trastornos Conversivos y Disociativos",
+       "code": "1.09.1.001"
+      },
+      {
+       "titulo": "Trastornos de Personalidad: Clúster A y B",
+       "code": "1.09.1.001"
+      },
+      {
+       "titulo": "Trastornos de Personalidad: Clúster C y Casos Clínicos",
+       "code": "1.09.1.011"
+      },
+      {
+       "titulo": "Trastornos Somatomorfos",
+       "code": ""
+      },
+      {
+       "titulo": "Trastornos de la Alimentación: Anorexia y Bulimia Nervosa",
+       "code": "1.02.1.018"
+      }
+     ]
+    }
+   ]
+  },
+  "saludpública": {
+   "nombre": "Salud Pública",
+   "capitulos": [
+    {
+     "nombre": "Sistema de Salud Chileno, Red Asistencial y Vigilancia Epidemiológica",
+     "temas": []
+    },
+    {
+     "nombre": "Epidemiología Clínica, Bioestadística y Tamizaje",
+     "temas": []
+    },
+    {
+     "nombre": "Bioética Clínica, Medicina Legal y Marco Regulatorio",
+     "temas": []
+    }
+   ]
+  },
+  "dermato": {
+   "nombre": "Dermatología",
+   "capitulos": [
+    {
+     "nombre": "Semiología Cutánea, Acné, Rosácea y Alopecias",
+     "temas": [
+      {
+       "titulo": "Rosácea",
+       "code": "6.01.1.003"
+      },
+      {
+       "titulo": "Alopecias",
+       "code": "6.01.1.008"
+      }
+     ]
+    },
+    {
+     "nombre": "Dermatosis Inflamatorias, Psoriasis y Eccemas",
+     "temas": [
+      {
+       "titulo": "Generalidades de Dermatología",
+       "code": "7.01.1.001"
+      },
+      {
+       "titulo": "Psoriasis Vulgar",
+       "code": "6.01.1.006"
+      },
+      {
+       "titulo": "Exantemas Eritematodescamativos",
+       "code": "6.01.1.006"
+      },
+      {
+       "titulo": "Liquen Simple Crónico, Liquen Plano y Liquen Escleroso",
+       "code": "6.01.1.009"
+      },
+      {
+       "titulo": "Acné",
+       "code": "6.01.1.002"
+      },
+      {
+       "titulo": "Vitíligo",
+       "code": "6.01.1.005"
+      },
+      {
+       "titulo": "Tests Diagnósticos",
+       "code": "8.01.1.001"
+      },
+      {
+       "titulo": "Dermatitis Atópica",
+       "code": "6.01.1.004"
+      },
+      {
+       "titulo": "Dermatitis Seborreica",
+       "code": "6.01.1.004"
+      },
+      {
+       "titulo": "Dermatitis de Contacto",
+       "code": "6.01.1.004"
+      },
+      {
+       "titulo": "Eccema Dishidrótico",
+       "code": "6.01.1.004"
+      },
+      {
+       "titulo": "Eritema Pernio",
+       "code": "6.01.2.005"
+      },
+      {
+       "titulo": "Urticaria",
+       "code": "6.01.1.002"
+      },
+      {
+       "titulo": "Prurigo",
+       "code": "6.01.2.002"
+      },
+      {
+       "titulo": "Dermatosis Asociadas a la Luz Solar",
+       "code": "6.01.1.008"
+      },
+      {
+       "titulo": "Enfermedades Ampollares",
+       "code": "6.01.2.004"
+      },
+      {
+       "titulo": "Enfermedades Autoinmunes con Imágenes",
+       "code": "6.01.2.004"
+      },
+      {
+       "titulo": "Enfermedades Autoinmunes Cutáneas",
+       "code": "6.01.2.003"
+      }
+     ]
+    },
+    {
+     "nombre": "Farmacodermias Graves y Enfermedades Ampollares",
+     "temas": []
+    },
+    {
+     "nombre": "Oncología Cutánea, Lesiones Premalignas y Infecciones Cutáneas",
+     "temas": [
+      {
+       "titulo": "Tumores Cutáneos Vasculares Benignos",
+       "code": "6.01.6.001"
+      },
+      {
+       "titulo": "Lesiones Cutáneas Premalignas",
+       "code": "6.01.6.002"
+      },
+      {
+       "titulo": "Carcinomas Cutáneos",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Melanoma Maligno",
+       "code": "1.09.1.006"
+      }
+     ]
+    }
+   ]
+  },
+  "otorrino": {
+   "nombre": "Otorrinolaringología",
+   "capitulos": [
+    {
+     "nombre": "Patología del Oído Externo y Medio",
+     "temas": [
+      {
+       "titulo": "Otitis Media Aguda",
+       "code": "4.02.4.016"
+      },
+      {
+       "titulo": "Complicaciones De La Otitis Media",
+       "code": "4.02.4.017"
+      },
+      {
+       "titulo": "Otitis Media Cronica",
+       "code": "6.01.1.004"
+      }
+     ]
+    },
+    {
+     "nombre": "Audiología y Trastornos del Equilibrio",
+     "temas": [
+      {
+       "titulo": "Audiometría Y Test De Diapasones",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Parálisis Facial",
+       "code": "4.02.5.011"
+      },
+      {
+       "titulo": "Causas De Parálisis Facial",
+       "code": "4.02.4.014"
+      }
+     ]
+    },
+    {
+     "nombre": "Rinología y Senos Paranasales",
+     "temas": [
+      {
+       "titulo": "Manejo De La Rinitis Alérgica",
+       "code": "4.02.4.012"
+      },
+      {
+       "titulo": "Poliposis Nasal",
+       "code": "4.02.4.018"
+      },
+      {
+       "titulo": "Epistaxis",
+       "code": "4.02.4.014"
+      }
+     ]
+    },
+    {
+     "nombre": "Faringe, Laringe y Vía Aérea Superior",
+     "temas": [
+      {
+       "titulo": "Laringitis Aguda",
+       "code": "4.02.5.004"
+      }
+     ]
+    },
+    {
+     "nombre": "Cuerpos Extraños, Glándulas Salivales y Oncología Cervical",
+     "temas": [
+      {
+       "titulo": "Amigdalitis Aguda",
+       "code": "4.01.2.002"
+      },
+      {
+       "titulo": "Casos De Amigdalitis",
+       "code": "4.01.2.001"
+      },
+      {
+       "titulo": "Complicaciones De Amigdalitis Pultacea",
+       "code": "4.01.2.001"
+      },
+      {
+       "titulo": "Amigdalectomia",
+       "code": "4.01.2.003"
+      },
+      {
+       "titulo": "Hipertrofia De Adenoides",
+       "code": "4.01.2.004"
+      },
+      {
+       "titulo": "Respirador Bucal",
+       "code": "4.02.1.002"
+      },
+      {
+       "titulo": "Cáncer De Cabeza Y Cuello",
+       "code": "4.02.6.001"
+      },
+      {
+       "titulo": "Cáncer Nasosinusal Y Boca",
+       "code": "4.02.6.002"
+      },
+      {
+       "titulo": "Cáncer De Faringe Y Laringe",
+       "code": "4.02.6.003"
+      },
+      {
+       "titulo": "Patologías De Glándulas Salivales",
+       "code": "4.02.5.001"
+      },
+      {
+       "titulo": "Tumores Salivales",
+       "code": "4.02.6.002"
+      },
+      {
+       "titulo": "Generalidades De Cuerpo Extraño",
+       "code": "4.02.7.001"
+      },
+      {
+       "titulo": "Cuerpo Extraño Nasal Y Auditivo",
+       "code": "4.02.7.002"
+      },
+      {
+       "titulo": "Cuerpo Extraño Laríngeo Y Bronquial",
+       "code": "4.02.7.003"
+      },
+      {
+       "titulo": "Cuerpo Extraño En Heridas",
+       "code": "4.02.7.005"
+      },
+      {
+       "titulo": "Traumatismo ORL",
+       "code": "4.02.7.006"
+      },
+      {
+       "titulo": "Traumatismo Timpánico",
+       "code": "4.02.7.007"
+      },
+      {
+       "titulo": "Disfonías Crónicas",
+       "code": "4.02.5.002"
+      },
+      {
+       "titulo": "Estridor Congénito",
+       "code": "4.02.5.003"
+      },
+      {
+       "titulo": "Otras Causas De Disfonías Aguda",
+       "code": "4.02.7.009"
+      },
+      {
+       "titulo": "Heridas De Cara Y Cuero Cabelludo",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Generalidades Hipoacusia",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Hipoacusia De Conducción",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Impedanciometría",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Hipoacusias Sensorioneurales",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Hipoacusia Congénita",
+       "code": "4.02.7.011"
+      },
+      {
+       "titulo": "Trastorno De La Deglución",
+       "code": "4.02.4.004"
+      },
+      {
+       "titulo": "Trastorno Del Habla",
+       "code": "4.02.4.008"
+      },
+      {
+       "titulo": "Vertigo",
+       "code": "4.02.4.009"
+      },
+      {
+       "titulo": "Causas Específicas De Vertigo",
+       "code": "4.02.5.011"
+      },
+      {
+       "titulo": "Sinusitis",
+       "code": "4.02.4.012"
+      },
+      {
+       "titulo": "Rinitis",
+       "code": "4.02.4.012"
+      },
+      {
+       "titulo": "Rinitis No Alérgicas",
+       "code": "4.02.4.012"
+      },
+      {
+       "titulo": "Prick Test",
+       "code": "4.02.4.012"
+      },
+      {
+       "titulo": "Terapia Biológica En Alergias Graves",
+       "code": "4.02.4.015"
+      },
+      {
+       "titulo": "Casos Rinologia",
+       "code": "4.02.4.015"
+      },
+      {
+       "titulo": "Alergia Y Resistencia a La Penicilina",
+       "code": "4.02.4.013"
+      }
+     ]
+    }
+   ]
+  },
+  "oftalmo": {
+   "nombre": "Oftalmología",
+   "capitulos": [
+    {
+     "nombre": "Síndrome de Ojo Rojo y Superficie Ocular",
+     "temas": [
+      {
+       "titulo": "ojo rojo",
+       "code": "2.01.1.097"
+      },
+      {
+       "titulo": "ojo rojo superficial",
+       "code": "6.02.1.005"
+      },
+      {
+       "titulo": "conjuntivitis especiales",
+       "code": "6.02.1.006"
+      },
+      {
+       "titulo": "patología inflamatoria de párpados",
+       "code": "6.02.1.002"
+      },
+      {
+       "titulo": "ojo rojo profundo",
+       "code": "6.02.1.002"
+      },
+      {
+       "titulo": "ojo rojo profundo 2",
+       "code": "6.02.1.021"
+      },
+      {
+       "titulo": "celulitis preorbitaria",
+       "code": "6.02.1.030"
+      },
+      {
+       "titulo": "pérdida lenta de visión",
+       "code": "2.01.1.005"
+      },
+      {
+       "titulo": "pérdida súbita de visión",
+       "code": "6.02.1.003"
+      },
+      {
+       "titulo": "pérdida súbita de visión - resumen",
+       "code": "6.02.2.004"
+      }
+     ]
+    },
+    {
+     "nombre": "Glaucoma y Patología del Cristalino",
+     "temas": [
+      {
+       "titulo": "vicios de refracción",
+       "code": "6.02.2.004"
+      },
+      {
+       "titulo": "traumatismo ocular",
+       "code": "6.02.1.001"
+      },
+      {
+       "titulo": "cuerpo extraño ocular",
+       "code": "6.02.2.002"
+      },
+      {
+       "titulo": "síndrome de ojo seco",
+       "code": "6.02.5.007"
+      },
+      {
+       "titulo": "misceláneos 1",
+       "code": "6.02.1.024"
+      },
+      {
+       "titulo": "misceláneos 2",
+       "code": "6.02.1.020"
+      },
+      {
+       "titulo": "neuroftalmología 1",
+       "code": "1.01.1.015"
+      },
+      {
+       "titulo": "neuroftalmología 2",
+       "code": "6.02.1.026"
+      },
+      {
+       "titulo": "neuroftalmología 3",
+       "code": "6.02.2.009"
+      },
+      {
+       "titulo": "oftalmología pediátrica",
+       "code": "6.02.2.009"
+      },
+      {
+       "titulo": "oftalmología pediátrica 2",
+       "code": "6.02.1.011"
+      },
+      {
+       "titulo": "Retinopatía del Prematuro",
+       "code": "6.02.1.012"
+      }
+     ]
+    },
+    {
+     "nombre": "Pérdida Súbita de Visión y Retina",
+     "temas": [
+      {
+       "titulo": "retinopatía hipertensiva",
+       "code": "6.02.1.027"
+      }
+     ]
+    },
+    {
+     "nombre": "Trauma Ocular y Neuroftalmología",
+     "temas": []
+    }
+   ]
+  },
+  "trauma": {
+   "nombre": "Traumatología",
+   "capitulos": [
+    {
+     "nombre": "Generalidades de Fracturas, Fracturas Expuestas y Complicaciones",
+     "temas": [
+      {
+       "titulo": "Fracturas Expuestas",
+       "code": "1.12.2.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Politrauma del Aparato Locomotor, Pelvis y Raquis",
+     "temas": []
+    },
+    {
+     "nombre": "Extremidad Superior, Inferior y Cadera",
+     "temas": [
+      {
+       "titulo": "Fracturas: Generalidades",
+       "code": "4.01.1.001"
+      },
+      {
+       "titulo": "Complicaciones de las Fracturas I",
+       "code": "1.01.1.006"
+      },
+      {
+       "titulo": "Complicaciones de las Fracturas II",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Complicaciones de las Fracturas III",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Politraumatismos y Fractura de Pelvis",
+       "code": "1.01.2.007"
+      },
+      {
+       "titulo": "Lesiones de Extremidades Superiores",
+       "code": "1.14.1.001"
+      },
+      {
+       "titulo": "Lesiones de Extremidades Inferiores",
+       "code": "3.01.1.001"
+      },
+      {
+       "titulo": "Lesiones de Rodilla",
+       "code": "8.01.1.003"
+      },
+      {
+       "titulo": "Fractura de Cadera",
+       "code": "4.02.2.004"
+      },
+      {
+       "titulo": "Lesiones de Partes Blandas",
+       "code": "1.01.1.021"
+      },
+      {
+       "titulo": "Traumatologia Infantil",
+       "code": "1.08.1.001"
+      },
+      {
+       "titulo": "Lumbago, Cervicalgia, Hombro Doloroso, Codo Doloroso, Tendinitis, Bursitis, Fibromialgia",
+       "code": "1.10.1.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Ortopedia Infantil, Tumores y Columna",
+     "temas": [
+      {
+       "titulo": "Tumores Óseos",
+       "code": "4.02.1.009"
+      },
+      {
+       "titulo": "Artrosis Y Monoartritis",
+       "code": ""
+      }
+     ]
+    }
+   ]
+  },
+  "uro": {
+   "nombre": "Urología",
+   "capitulos": [
+    {
+     "nombre": "Urolitiasis y Obstrucción Urinaria",
+     "temas": [
+      {
+       "titulo": "Litiasis Urológica",
+       "code": "4.01.1.007"
+      },
+      {
+       "titulo": "Uropatía Obstructiva Baja",
+       "code": "1.14.1.001"
+      },
+      {
+       "titulo": "Vejiga Neurogénica",
+       "code": "1.08.1.009"
+      },
+      {
+       "titulo": "Retención Urinaria Aguda",
+       "code": "4.01.2.001"
+      },
+      {
+       "titulo": "Incontinencia Urinaria: Clínica y Causas",
+       "code": "4.01.1.025"
+      },
+      {
+       "titulo": "Incontinencia Urinaria: Tratamiento",
+       "code": "7.01.1.006"
+      }
+     ]
+    },
+    {
+     "nombre": "Urgencias Urológicas y Escroto Agudo",
+     "temas": [
+      {
+       "titulo": "Patología Escrotal Crónica",
+       "code": ""
+      }
+     ]
+    },
+    {
+     "nombre": "Uro-Oncología",
+     "temas": [
+      {
+       "titulo": "Cáncer de Próstata: Screening, Clínica y Diagnóstico",
+       "code": "1.12.1.001"
+      },
+      {
+       "titulo": "Cáncer de Próstata: Tratamiento",
+       "code": "4.01.1.013"
+      }
+     ]
+    },
+    {
+     "nombre": "Infecciones Urológicas, Quistes y Hematuria",
+     "temas": [
+      {
+       "titulo": "Prostatitis Aguda y Crónica",
+       "code": "1.11.1.006"
+      },
+      {
+       "titulo": "Testículo Agudo",
+       "code": "4.01.2.002"
+      },
+      {
+       "titulo": "Orquiepididimitis",
+       "code": "1.04.1.010"
+      },
+      {
+       "titulo": "Tumor Renal",
+       "code": "4.03.1.022"
+      },
+      {
+       "titulo": "Quiste Renal Simple y Riñón Poliquístico",
+       "code": "1.09.1.001"
+      },
+      {
+       "titulo": "Estudio de la Hematuria",
+       "code": "1.07.1.001"
+      }
+     ]
+    }
+   ]
+  },
+  "cxyanestesia": {
+   "nombre": "Cirugía y Anestesia",
+   "capitulos": [
+    {
+     "nombre": "Abdomen Agudo Quirúrgico",
+     "temas": []
+    },
+    {
+     "nombre": "Pared Abdominal, Hernias y Proctología",
+     "temas": [
+      {
+       "titulo": "Complicaciones Postquirúrgicas",
+       "code": "1.01.1.015"
+      },
+      {
+       "titulo": "Clasificación De La Herida Operatoria",
+       "code": "4.01.3.016"
+      },
+      {
+       "titulo": "Herida, Escaras, Cicatrices Patológicas",
+       "code": "4.01.2.025"
+      },
+      {
+       "titulo": "Furúnculos, Abscesos, Flegmones, Panadizos, Onicocriptosis",
+       "code": "4.01.1.017"
+      },
+      {
+       "titulo": "Hernias",
+       "code": "4.01.2.005"
+      },
+      {
+       "titulo": "Mordeduras y Quemaduras",
+       "code": "4.01.2.026"
+      },
+      {
+       "titulo": "Patología Pilonidal",
+       "code": "4.01.1.018"
+      },
+      {
+       "titulo": "Tumores de Partes Blandas",
+       "code": "4.01.2.025"
+      },
+      {
+       "titulo": "Trauma Cervical y Raquimedular",
+       "code": "4.01.2.020"
+      },
+      {
+       "titulo": "Estenosis Carotídea, Disección Carotídea y Vertebral",
+       "code": "4.01.2.001"
+      },
+      {
+       "titulo": "Cáncer de Mama",
+       "code": "1.03.3.003"
+      },
+      {
+       "titulo": "Patología Benigna de Mama",
+       "code": "1.03.3.004"
+      },
+      {
+       "titulo": "Anestesia I",
+       "code": "4.01.1.026"
+      }
+     ]
+    },
+    {
+     "nombre": "Politraumatizado, Cirugía de Urgencia y Quemaduras (ATLS)",
+     "temas": []
+    },
+    {
+     "nombre": "Preoperatorio, Anestesia y Complicaciones Quirúrgicas",
+     "temas": []
+    }
+   ]
+  },
+  "obstetricia": {
+   "nombre": "Obstetricia",
+   "capitulos": [
+    {
+     "nombre": "Control Prenatal y Evaluación Fetal",
+     "temas": [
+      {
+       "titulo": "Doppler Fetal — Interpretación",
+       "code": "3.01.5.003"
+      }
+     ]
+    },
+    {
+     "nombre": "Patologías Médicas del Embarazo",
+     "temas": [
+      {
+       "titulo": "Hiperemesis Gravídica",
+       "code": "2.01.2.013"
+      },
+      {
+       "titulo": "Colestasis Intrahepática del Embarazo (CIE)",
+       "code": "2.01.2.021"
+      },
+      {
+       "titulo": "Síndrome de HELLP",
+       "code": "2.01.2.023"
+      }
+     ]
+    },
+    {
+     "nombre": "Metrorragias de la Primera y Segunda Mitad del Embarazo",
+     "temas": [
+      {
+       "titulo": "Control Antenatal y Embarazo Fisiológico",
+       "code": "2.01.2.010"
+      },
+      {
+       "titulo": "Determinación de la Edad Gestacional (EG)",
+       "code": "2.01.2.011"
+      },
+      {
+       "titulo": "Anemia en el Embarazo",
+       "code": "2.01.2.012"
+      },
+      {
+       "titulo": "Diabetes en el Embarazo — Diagnóstico y Clasificación",
+       "code": "2.01.2.004"
+      },
+      {
+       "titulo": "Tratamiento de la Diabetes en el Embarazo",
+       "code": "2.01.2.005"
+      },
+      {
+       "titulo": "Control Obstétrico de la Diabetes en el Embarazo",
+       "code": "2.01.2.006"
+      },
+      {
+       "titulo": "Metrorragia de la Primera Mitad del Embarazo (< 20 semanas)",
+       "code": "2.01.2.015"
+      },
+      {
+       "titulo": "Aborto Espontáneo",
+       "code": "2.01.2.007"
+      },
+      {
+       "titulo": "Aborto Retenido",
+       "code": "2.01.2.008"
+      },
+      {
+       "titulo": "Óbito Fetal",
+       "code": "2.01.2.009"
+      },
+      {
+       "titulo": "Aborto Completo vs. Embarazo Ectópico Roto",
+       "code": "2.01.2.010"
+      },
+      {
+       "titulo": "Aborto Séptico",
+       "code": "2.01.2.017"
+      },
+      {
+       "titulo": "Causales de Aborto en Chile (Ley 21.030)",
+       "code": "2.01.2.018"
+      },
+      {
+       "titulo": "Embarazo Ectópico — Definición y Diagnóstico",
+       "code": "2.01.2.011"
+      },
+      {
+       "titulo": "Embarazo Ectópico — Tratamiento",
+       "code": "2.01.2.012"
+      },
+      {
+       "titulo": "Embarazo Ectópico — Casos Clínicos",
+       "code": "2.01.2.013"
+      },
+      {
+       "titulo": "Enfermedad Trofoblástica Gestacional (ETG)",
+       "code": "2.01.2.020"
+      },
+      {
+       "titulo": "Metrorragia de la Segunda Mitad del Embarazo",
+       "code": "2.01.2.014"
+      },
+      {
+       "titulo": "Placenta Previa Asintomática",
+       "code": "2.01.2.015"
+      },
+      {
+       "titulo": "Espectro de la Placenta Acreta",
+       "code": "2.01.2.016"
+      },
+      {
+       "titulo": "Síndrome Hipertensivo del Embarazo — Diagnóstico y Clasificación",
+       "code": "2.01.2.017"
+      },
+      {
+       "titulo": "Atención Inmediata del Recién Nacido y Asfixia Neonatal",
+       "code": ""
+      },
+      {
+       "titulo": "Tratamiento del Síndrome Hipertensivo del Embarazo",
+       "code": "2.01.2.018"
+      },
+      {
+       "titulo": "Eclampsia",
+       "code": "2.01.2.019"
+      },
+      {
+       "titulo": "Prevención de la Preeclampsia",
+       "code": "2.01.2.020"
+      },
+      {
+       "titulo": "Hígado Graso Agudo del Embarazo (HGAE)",
+       "code": "2.01.2.022"
+      },
+      {
+       "titulo": "Hepatopatías del Embarazo — Resumen Comparativo",
+       "code": "2.01.2.024"
+      },
+      {
+       "titulo": "Embarazo Gemelar — Clasificación y Diagnóstico",
+       "code": ""
+      },
+      {
+       "titulo": "Embarazo Gemelar — Manejo y Complicaciones Generales",
+       "code": ""
+      },
+      {
+       "titulo": "Manejo de la Muerte de un Gemelo",
+       "code": ""
+      },
+      {
+       "titulo": "Complicaciones del Embarazo Gemelar Monocorial",
+       "code": ""
+      },
+      {
+       "titulo": "RCIU — Definición y Clasificación",
+       "code": ""
+      },
+      {
+       "titulo": "RCIU — Momentos y Vía de Interrupción",
+       "code": ""
+      }
+     ]
+    },
+    {
+     "nombre": "Parto Prematuro, Mecanismo del Parto, Puerperio y Urgencias Obstétricas",
+     "temas": [
+      {
+       "titulo": "Parto Prematuro vs. RPM — Paralelo",
+       "code": "3.01.2.012"
+      },
+      {
+       "titulo": "Trabajo de Parto Prematuro — Manejo",
+       "code": "3.01.2.012"
+      },
+      {
+       "titulo": "Rotura Prematura de Membranas (RPM)",
+       "code": "3.01.2.014"
+      },
+      {
+       "titulo": "Corioamnionitis / Infección Intraamniótica",
+       "code": ""
+      },
+      {
+       "titulo": "Profilaxis de Streptococcus agalactiae (SGB / Grupo B)",
+       "code": ""
+      },
+      {
+       "titulo": "Parto Vaginal",
+       "code": "2.01.2.027"
+      },
+      {
+       "titulo": "Distocias de Presentación",
+       "code": ""
+      },
+      {
+       "titulo": "Metrorragias del Parto (Intraparto)",
+       "code": ""
+      },
+      {
+       "titulo": "Detección de Hipoxia Fetal Intraparto — MEFI",
+       "code": ""
+      },
+      {
+       "titulo": "Detección de Hipoxia Fetal Anteparto",
+       "code": ""
+      },
+      {
+       "titulo": "SHE — Casos Clínicos Tipo EUNACOM",
+       "code": ""
+      },
+      {
+       "titulo": "Puerperio Normal",
+       "code": ""
+      },
+      {
+       "titulo": "Puerperio Patológico — Endometritis y Trombosis",
+       "code": ""
+      },
+      {
+       "titulo": "Metrorragias Puerperales (Hemorragia Postparto)",
+       "code": ""
+      },
+      {
+       "titulo": "Patología Mamaria en el Puerperio",
+       "code": ""
+      },
+      {
+       "titulo": "Lactancia Materna",
+       "code": "2.01.2.031"
+      },
+      {
+       "titulo": "Psiquiatría Obstétrica",
+       "code": "2.01.2.032"
+      }
+     ]
+    }
+   ]
+  },
+  "ginecologia": {
+   "nombre": "Ginecología",
+   "capitulos": [
+    {
+     "nombre": "Endocrinología Ginecológica, Ciclo Menstrual y SUA",
+     "temas": [
+      {
+       "titulo": "Amenorrea",
+       "code": "2.01.1.064"
+      },
+      {
+       "titulo": "Oligomenorrea y Síndrome de Ovario Poliquístico (SOP)",
+       "code": "2.01.1.065"
+      },
+      {
+       "titulo": "Sangrado Uterino Anormal (SUA)",
+       "code": "2.01.1.067"
+      },
+      {
+       "titulo": "Patología Benigna del Útero",
+       "code": "2.01.1.068"
+      },
+      {
+       "titulo": "Patología Maligna del Útero (Endometrio)",
+       "code": "2.01.1.070"
+      },
+      {
+       "titulo": "Leucorrea",
+       "code": "2.01.1.072"
+      }
+     ]
+    },
+    {
+     "nombre": "Endometriosis, Piso Pélvico, Infertilidad y Anticoncepción",
+     "temas": []
+    },
+    {
+     "nombre": "Infecciones Ginecológicas, Patología Vulvar y Climaterio",
+     "temas": [
+      {
+       "titulo": "Quiste y Absceso de Glándula de Bartolino",
+       "code": "2.01.1.073"
+      },
+      {
+       "titulo": "Prevención del Cáncer de Cuello Uterino",
+       "code": "2.01.1.074"
+      },
+      {
+       "titulo": "Patología Maligna del Cuello Uterino (NIC y CCU)",
+       "code": "2.01.1.075"
+      },
+      {
+       "titulo": "Algias Pélvicas Agudas (APA)",
+       "code": "2.01.1.077"
+      },
+      {
+       "titulo": "Proceso Inflamatorio Pélvico (PIP / EIP)",
+       "code": "2.01.1.078"
+      },
+      {
+       "titulo": "Algias Pélvicas Crónicas (APC) y Dismenorrea",
+       "code": "2.01.1.079"
+      },
+      {
+       "titulo": "Endometriosis",
+       "code": "2.01.1.080"
+      },
+      {
+       "titulo": "Infertilidad",
+       "code": "2.01.1.081"
+      },
+      {
+       "titulo": "Métodos Anticonceptivos",
+       "code": "2.01.1.082"
+      },
+      {
+       "titulo": "Climaterio y Menopausia",
+       "code": "2.01.1.083"
+      },
+      {
+       "titulo": "Prolapso Genital",
+       "code": "2.01.1.084"
+      },
+      {
+       "titulo": "Ginecología Infantil",
+       "code": "2.01.1.085"
+      }
+     ]
+    },
+    {
+     "nombre": "Oncología Ginecológica y Patología Mamaria",
+     "temas": [
+      {
+       "titulo": "Tumor Ovárico (Tumor Anexial)",
+       "code": "2.01.1.076"
+      }
+     ]
+    }
+   ]
+  },
+  "pediatría": {
+   "nombre": "Pediatría",
+   "capitulos": [
+    {
+     "nombre": "Crecimiento, Desarrollo y Vacunas PNI",
+     "temas": [
+      {
+       "titulo": "Síndrome de Distress Respiratorio del Recién Nacido (SDR)",
+       "code": "2.01.1.126"
+      },
+      {
+       "titulo": "Tipos de Recién Nacido",
+       "code": "2.01.1.128"
+      },
+      {
+       "titulo": "Patología Neonatal General",
+       "code": "2.01.1.120"
+      },
+      {
+       "titulo": "Microcefalia, Macrocefalia y Cefalea en Niños",
+       "code": "2.01.1.079"
+      },
+      {
+       "titulo": "Temas de Neurología Pediátrica",
+       "code": "2.01.1.083"
+      },
+      {
+       "titulo": "Síndrome de Down (Trisomía 21)",
+       "code": "2.01.1.134"
+      },
+      {
+       "titulo": "Inmunodeficiencias en Pediatría",
+       "code": "2.01.1.056"
+      },
+      {
+       "titulo": "Fiebre en Pediatría",
+       "code": "2.01.1.017"
+      },
+      {
+       "titulo": "Muerte Súbita del Lactante y ALTE",
+       "code": "2.01.2.017"
+      },
+      {
+       "titulo": "Diarrea en Pediatría",
+       "code": "2.01.1.039"
+      },
+      {
+       "titulo": "Reflujo, Dolor Abdominal y Constipación en Pediatría",
+       "code": "2.01.1.046"
+      },
+      {
+       "titulo": "Púrpura y Anemia en Pediatría",
+       "code": "2.01.1.035"
+      },
+      {
+       "titulo": "Diagnóstico Nutricional y Talla Baja en Pediatría",
+       "code": "2.01.1.061"
+      },
+      {
+       "titulo": "Nefrología en Pediatría",
+       "code": "2.01.1.049"
+      },
+      {
+       "titulo": "Infecciones Respiratorias en Pediatría",
+       "code": "2.01.1.015"
+      }
+     ]
+    },
+    {
+     "nombre": "Respiratorio Pediátrico y Urgencias",
+     "temas": [
+      {
+       "titulo": "Síndrome Bronquial Obstructivo (SBO) en Pediatría",
+       "code": "2.01.1.021"
+      },
+      {
+       "titulo": "Vacunas y Alimentación en Pediatría",
+       "code": "2.01.2.001"
+      }
+     ]
+    },
+    {
+     "nombre": "Infecciones, Exantemas y Digestivo Pediátrico",
+     "temas": []
+    },
+    {
+     "nombre": "Neonatología y Sala de Partos",
+     "temas": [
+      {
+       "titulo": "Ictericia Neonatal",
+       "code": "2.01.1.121"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

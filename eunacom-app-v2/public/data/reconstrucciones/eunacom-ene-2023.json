@@ -1,0 +1,2377 @@
+{
+  "id": "eunacom-ene-2023",
+  "titulo": "EUNACOM Enero 2023",
+  "año": 2023,
+  "mes": "Enero",
+  "questions": [
+    {
+      "id": 1,
+      "question": "¿Cuál corresponde a un indicador de demografía dinámica?",
+      "options": [
+        "Tasa de mortalidad infantil",
+        "Tasa de prevalencia de diabetes",
+        "Índice de masa corporal poblacional",
+        "Tasa de alfabetismo",
+        "Porcentaje de cobertura vacunal"
+      ],
+      "correctAnswer": "a",
+      "explanation": "La demografía dinámica estudia los cambios de la población en el tiempo mediante eventos vitales, como natalidad, mortalidad, fecundidad y migración. La tasa de mortalidad infantil es un indicador de ese tipo porque mide muertes de menores de un año en relación con los nacidos vivos. La prevalencia de diabetes y el índice de masa corporal son indicadores de salud, no de movimiento poblacional, y el alfabetismo y la cobertura vacunal son indicadores sociales o de servicios. Perla: la demografía estática describe la población en un momento, como edad, sexo y distribución geográfica."
+    },
+    {
+      "id": 2,
+      "question": "¿Cuál es el mejor indicador para evaluar la efectividad de una campaña de vacunación contra la influenza?",
+      "options": [
+        "Tasa de mortalidad por influenza",
+        "Cobertura vacunal alcanzada",
+        "Tasa de incidencia semanal",
+        "Número de hospitalizaciones evitadas",
+        "Porcentaje de población inmunizada"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Para evaluar si una campaña de vacunación contra la influenza fue efectiva, el mejor indicador es la tasa de incidencia de la enfermedad, que mide el resultado en la población: si la vacuna funciona, los casos nuevos disminuyen. La cobertura vacunal y el porcentaje inmunizado miden el alcance o la actividad de la campaña, no su efecto. La mortalidad por influenza y las hospitalizaciones evitadas son resultados más tardíos, más influidos por otros factores y más difíciles de atribuir a la vacuna. Perla: cobertura es un indicador de proceso, incidencia es un indicador de resultado."
+    },
+    {
+      "id": 3,
+      "question": "¿A qué corresponde el siguiente indicador: \"Muertes antes de los 28 días / Total de nacidos vivos\"?",
+      "options": [
+        "Tasa de mortalidad perinatal",
+        "Tasa de mortalidad neonatal",
+        "Tasa de mortalidad infantil",
+        "Tasa de mortalidad posneonatal",
+        "Índice de mortalidad materna"
+      ],
+      "correctAnswer": "b",
+      "explanation": "El indicador con numerador muertes antes de los 28 días de vida y denominador nacidos vivos es la tasa de mortalidad neonatal, que corresponde al periodo desde el nacimiento hasta los 27 días completos. La mortalidad infantil abarca todo el primer año, y la posneonatal comprende desde los 28 días hasta antes del año. La mortalidad perinatal incluye mortinatos desde las 22 semanas más muertes hasta los 7 días, y el índice de mortalidad materna usa muertes maternas por 100.000 nacidos vivos. Perla: neonatal más posneonatal suman la mortalidad infantil."
+    },
+    {
+      "id": 4,
+      "question": "Un paciente con antecedente de cáncer de próstata sufre un TEP, falla respiratoria, paro cardíaco y muerte. ¿Cuál es la causa inmediata de muerte en el certificado de defunción?",
+      "options": [
+        "Cáncer de próstata",
+        "Tromboembolismo pulmonar",
+        "Paro cardíaco",
+        "Falla respiratoria",
+        "Trombosis venosa profunda"
+      ],
+      "correctAnswer": "d",
+      "explanation": "En el certificado de defunción la causa inmediata es la última alteración que lleva directamente a la muerte, y se anota la cadena de causas hasta la causa básica. En este caso la secuencia es cáncer de próstata como causa básica, trombosis y TEP como complicación, y falla respiratoria como causa directa. El paro cardiorrespiratorio es el mecanismo terminal común a toda muerte y no debe consignarse como causa. El TEP es una causa intermedia y el cáncer de próstata, la causa básica. Perla: la causa básica es la que inició la cadena y es la que se usa para estadísticas de mortalidad."
+    },
+    {
+      "id": 5,
+      "question": "¿Cuál de las siguientes enfermedades corresponde a una licencia médica tipo I (enfermedad o accidente común)?",
+      "options": [
+        "Amigdalitis aguda",
+        "Accidente laboral con fractura",
+        "Enfermedad profesional por ruido",
+        "Reposo por embarazo de alto riesgo",
+        "Licencia por maternidad"
+      ],
+      "correctAnswer": "a",
+      "explanation": "La licencia tipo 1 es la de enfermedad o accidente común, como una amigdalitis aguda. El accidente laboral con fractura corresponde a licencia por accidente del trabajo (tipo 5) y la enfermedad profesional por ruido a licencia tipo 6. El reposo por embarazo de alto riesgo es licencia por patología del embarazo (tipo 7) y la licencia por maternidad (prenatal y posnatal) es tipo 3. Perla: la tipo 4 es por enfermedad grave del niño menor de un año."
+    },
+    {
+      "id": 6,
+      "question": "Una embarazada de 28 semanas, afiliada a Isapre, presenta síntomas de aborto y se emite licencia por 2 semanas. ¿Quién debe pagarle la licencia?",
+      "options": [
+        "El empleador directamente",
+        "FONASA",
+        "Isapre",
+        "Mutualidad de seguridad",
+        "Caja de compensación"
+      ],
+      "correctAnswer": "c",
+      "explanation": "En una trabajadora afiliada a Isapre, el subsidio por incapacidad laboral de una licencia médica, incluida la por patología del embarazo, lo paga la Isapre, tras la tramitación de la licencia en la COMPIN o la propia Isapre según corresponda. Fonasa paga a sus afiliados, no a los de Isapre. El empleador no paga directamente la licencia, aunque debe tramitarla, y las mutuales cubren accidentes del trabajo y enfermedades profesionales. Las cajas de compensación pagan sólo si el trabajador está afiliado a Fonasa y a la caja, no a Isapre. Perla: la licencia debe presentarse en un plazo de tres días hábiles al empleador."
+    },
+    {
+      "id": 7,
+      "question": "Se tiene una población con pirámide poblacional de base ancha y vértice angosto. ¿En qué tipo de medidas debe enfocarse la salud pública?",
+      "options": [
+        "Manejo de enfermedades crónicas y oncológicas",
+        "Planificación familiar, saneamiento básico y vacunación",
+        "Rehabilitación y cuidados paliativos",
+        "Prevención cardiovascular en adultos mayores",
+        "Tamizaje de cáncer en adultos"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Una pirámide de base ancha y vértice angosto es de tipo expansivo: alta natalidad, alta mortalidad y población joven, típica de países en vías de desarrollo. Las prioridades de salud pública son planificación familiar, saneamiento básico y vacunación, además de salud materno-infantil. El manejo de enfermedades crónicas y oncológicas, la rehabilitación y cuidados paliativos, la prevención cardiovascular del adulto mayor y el tamizaje de cáncer corresponden a poblaciones envejecidas con pirámide constrictiva o estacionaria. Perla: Chile hoy tiene una pirámide en transición avanzada, con envejecimiento."
+    },
+    {
+      "id": 8,
+      "question": "Recién nacido pequeño para la edad gestacional (2.500 g). ¿Qué conducta tomar en relación a la alimentación?",
+      "options": [
+        "Iniciar fórmula láctea hipercalórica",
+        "Instalar sonda nasogástrica para alimentación",
+        "Ayuno 6 horas y luego fórmula de prematuro",
+        "Pecho materno precoz y control de glicemia a las 2 horas",
+        "Suero glucosado al 10% endovenoso"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Recién nacido pequeño para la edad gestacional de término de 2.500 g: su principal riesgo es la hipoglicemia por escasas reservas de glucógeno. La conducta es favorecer la lactancia materna precoz y controlar la glicemia a las dos horas de vida, junto con las demás tomas de glicemia según protocolo. No se justifica sonda, ayuno ni fórmula hipercalórica y el suero glucosado endovenoso se reserva para hipoglicemia sintomática o persistente. Perla: también hay que evitar hipotermia, mantener el contacto piel con piel y vigilar policitemia."
+    },
+    {
+      "id": 9,
+      "question": "Recién nacido hipotónico, poco reactivo, cianótico, con meconio espeso. ¿Cuál debe ser la conducta inicial?",
+      "options": [
+        "Poner en calor radiante, aspirar vía aérea superior y estimular",
+        "Intubación orotraqueal inmediata",
+        "Ventilación con presión positiva de inmediato",
+        "Compresiones torácicas y adrenalina",
+        "Aspirar meconio con sonda y ventilar"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Recién nacido hipotónico, poco reactivo y cianótico, con meconio espeso: según el algoritmo de reanimación neonatal los pasos iniciales son calor radiante, posición de la cabeza, aspiración de la vía aérea superior si hay secreciones, secado y estimulación. Sólo si persiste apnea o frecuencia cardíaca menor de 100 se pasa a ventilación con presión positiva. No corresponde la intubación inmediata de rutina ni las compresiones y adrenalina, que se usan con frecuencia cardíaca menor de 60 tras ventilar adecuadamente. Perla: la aspiración traqueal sólo se hace si hay obstrucción de la vía aérea."
+    },
+    {
+      "id": 10,
+      "question": "¿Cuál es la complicación más probable en un recién nacido pequeño para la edad gestacional (2.500 g) de término en las primeras horas?",
+      "options": [
+        "Hiperbilirrubinemia",
+        "Hipocalcemia",
+        "Policitemia",
+        "Sepsis neonatal",
+        "Hipoglicemia"
+      ],
+      "correctAnswer": "e",
+      "explanation": "El recién nacido pequeño para la edad gestacional de término tiene reservas de glucógeno y grasa disminuidas, además de menor gluconeogénesis, por lo que la complicación más probable en las primeras horas es hipoglicemia. La policitemia, la hipocalcemia y la hiperbilirrubinemia también pueden presentarse, pero más tarde o con menor frecuencia, y la sepsis no es la complicación esperable en horas. Por eso se hace control precoz de glicemia y alimentación temprana. Perla: otros riesgos son hipotermia, asfixia perinatal y aspiración de meconio."
+    },
+    {
+      "id": 11,
+      "question": "Recién nacido de 4-5 semanas con vómitos postprandiales lácteos, enflaquecido y deshidratado. ¿Cuál es el examen inicial para el estudio?",
+      "options": [
+        "Radiografía de abdomen simple",
+        "Ecografía abdominal",
+        "TAC de abdomen con contraste",
+        "Endoscopía digestiva alta",
+        "Tránsito esofagogastroduodenal"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Lactante de 4 a 5 semanas con vómitos postprandiales lácteos, enflaquecido y deshidratado orienta a estenosis hipertrófica del píloro. El examen inicial de elección es la ecografía abdominal, que muestra engrosamiento del músculo pilórico (mayor de 3-4 mm) y canal alargado, con alta sensibilidad y sin radiación. La radiografía simple es inespecífica, el tránsito esofagogastroduodenal es una alternativa de segunda línea si la ecografía no es concluyente, y la TAC y la endoscopía no se usan. Perla: el trastorno metabólico típico es alcalosis metabólica hipoclorémica e hipokaliémica."
+    },
+    {
+      "id": 12,
+      "question": "Niño que después de los 6 meses presenta candidiasis bucal, otitis media recurrente y 2 neumonías hospitalizadas. ¿Cuál es la inmunodeficiencia más probable?",
+      "options": [
+        "Inmunodeficiencia celular (DiGeorge)",
+        "Déficit de complemento",
+        "Inmunodeficiencia humoral (agammaglobulinemia)",
+        "Inmunodeficiencia combinada severa (SCID)",
+        "Enfermedad granulomatosa crónica"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Niño mayor de 6 meses con infecciones bacterianas sinopulmonares recurrentes, otitis y neumonías, tras desaparecer los anticuerpos maternos, sugiere un déficit de inmunidad humoral, como agammaglobulinemia ligada al X. La edad es la clave, ya que antes de los 6 meses la IgG materna protege. Una inmunodeficiencia combinada severa se presenta antes, con diarrea crónica, infecciones oportunistas graves y falla de medro, y DiGeorge con cardiopatía e hipocalcemia. El déficit de complemento da infecciones por Neisseria y la enfermedad granulomatosa crónica abscesos por catalasa positivos. Perla: se confirma con inmunoglobulinas bajas y ausencia de linfocitos B."
+    },
+    {
+      "id": 13,
+      "question": "Niño con rinorrea purulenta que desarrolla fiebre y aumento de volumen palpebral. ¿Cuál es el diagnóstico más probable?",
+      "options": [
+        "Celulitis preseptal",
+        "Dacriocistitis aguda",
+        "Conjuntivitis bacteriana",
+        "Absceso periorbitario",
+        "Sinusitis etmoidal sin complicación"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Rinorrea purulenta que evoluciona con fiebre y aumento de volumen palpebral en un niño indica una complicación de la rinosinusitis hacia la órbita y sus partes blandas vecinas. La conjuntivitis no provoca fiebre ni edema palpebral importante, y la dacriocistitis se localiza en el ángulo interno del ojo. La sinusitis sin complicación no explica el edema del párpado. Entre las complicaciones orbitarias, el cuadro con fiebre y edema palpebral progresivo sugiere formación de un absceso periorbitario, que requiere hospitalización, antibióticos endovenosos y TAC. Perla: proptosis, oftalmoplejía o dolor al mover el ojo indican compromiso postseptal.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Rinorrea purulenta con fiebre y edema palpebral: celulitis preseptal es la opción disponible y más probable, absceso periorbitario requiere colección"
+    },
+    {
+      "id": 14,
+      "question": "Niño con 10 días de congestión nasal y rinorrea, hace 2 días con fiebre y rinorrea mucopurulenta. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Amoxicilina por 10 días vía oral",
+        "Azitromicina por 5 días",
+        "Cotrimoxazol por 7 días",
+        "Tratamiento sintomático (suero fisiológico nasal)",
+        "Amoxicilina-clavulánico por 14 días"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Niño con más de 10 días de síntomas respiratorios sin mejoría, o con empeoramiento (fiebre y secreción mucopurulenta tras 8 días) cumple criterios de sinusitis bacteriana aguda. El tratamiento de primera línea es amoxicilina por 10 días. El tratamiento sintomático solo corresponde a infección viral con menos de 10 días y sin empeoramiento, la azitromicina y el cotrimoxazol no son de elección por resistencia del neumococo, y amoxicilina-clavulánico se reserva para falla de tratamiento, asistencia a sala cuna o uso reciente de antibióticos. Perla: la sinusitis viral dura menos de 7-10 días y mejora progresivamente."
+    },
+    {
+      "id": 15,
+      "question": "Niña escolar con tos seca, crepitaciones bilaterales e infiltrados intersticiales en la radiografía de tórax. ¿Cuál es el agente etiológico más probable?",
+      "options": [
+        "Streptococcus pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Virus sincicial respiratorio",
+        "Haemophilus influenzae",
+        "Chlamydia trachomatis"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Escolar con tos seca persistente, crepitaciones bilaterales e infiltrados intersticiales en la radiografía corresponde a neumonía atípica, cuyo agente más frecuente a esa edad es Mycoplasma pneumoniae, de inicio insidioso y con compromiso general leve. Streptococcus pneumoniae causa neumonía lobar con fiebre alta y condensación, el virus sincicial respiratorio afecta a lactantes con bronquiolitis, Haemophilus influenzae es poco frecuente en niños vacunados y Chlamydia trachomatis produce neumonía en lactantes menores. Perla: el tratamiento es con macrólido, como azitromicina."
+    },
+    {
+      "id": 16,
+      "question": "Niño de 2 meses con conjuntivitis a los 12 días, luego tos seca, crepitaciones y sibilancias. ¿Cuál es el agente etiológico más probable?",
+      "options": [
+        "Streptococcus pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Virus sincicial respiratorio",
+        "Ureaplasma urealyticum",
+        "Chlamydia trachomatis"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Lactante de 2 meses con conjuntivitis en las primeras dos semanas de vida y luego tos seca, crepitaciones y sibilancias, afebril o con poca fiebre: neumonía por Chlamydia trachomatis, adquirida en el canal del parto. Es el patrón clásico de la neumonía afebril del lactante menor, con tos coqueluchoide y eosinofilia. El virus sincicial respiratorio causa bronquiolitis con fiebre variable y sin conjuntivitis previa, S. pneumoniae da neumonía lobar febril, Mycoplasma es infrecuente a esa edad y Ureaplasma se asocia a prematuros con displasia. Perla: se trata con macrólido, azitromicina o eritromicina."
+    },
+    {
+      "id": 17,
+      "question": "Niño con fiebre de 7 días, ojo rojo, lengua roja, adenopatías cervicales y exantema maculopapular. ¿Cuál es la complicación más probable?",
+      "options": [
+        "Artritis reactiva",
+        "Miocarditis aguda",
+        "Aneurismas coronarios",
+        "Meningitis aséptica",
+        "Uveítis anterior"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Niño con fiebre de al menos cinco días, conjuntivitis no purulenta (ojo rojo), lengua en fresa, adenopatía cervical y exantema cumple criterios de enfermedad de Kawasaki. Su complicación más temida es la formación de aneurismas coronarios, que ocurren en cerca del 25% si no se trata, y que se previenen con inmunoglobulina endovenosa en los primeros 10 días y aspirina. La miocarditis puede ocurrir pero es menos frecuente y la uveítis anterior es una manifestación leve. La artritis reactiva y la meningitis aséptica no son las complicaciones relevantes. Perla: se debe hacer ecocardiograma al diagnóstico."
+    },
+    {
+      "id": 18,
+      "question": "Niño con adenopatías cervicales y granulomas hepatoesplénicos en la ecografía abdominal. ¿Cuál es el agente etiológico más probable?",
+      "options": [
+        "Bartonella henselae",
+        "Toxoplasma gondii",
+        "Epstein-Barr virus",
+        "Mycobacterium tuberculosis",
+        "Leishmania sp."
+      ],
+      "correctAnswer": "a",
+      "explanation": "Niño con adenopatías cervicales y granulomas hepatoesplénicos en la ecografía: el agente más probable es Bartonella henselae, causante de la enfermedad por arañazo de gato, que puede presentarse con linfadenitis regional y, en formas diseminadas, con lesiones granulomatosas en hígado y bazo. Toxoplasma y Epstein-Barr causan adenopatías pero no granulomas hepatoesplénicos típicos, M. tuberculosis produce granulomas con caseificación y suele haber otros síntomas, y Leishmania da hepatoesplenomegalia con pancitopenia sin adenopatías cervicales predominantes. Perla: el antecedente de contacto con gatos y la mordedura o arañazo orientan al diagnóstico."
+    },
+    {
+      "id": 19,
+      "question": "Niño con 6 hemangiomas en tronco y extremidades. ¿Qué examen solicitar inicialmente?",
+      "options": [
+        "RNM de cerebro",
+        "TAC de tórax",
+        "Gammagrafía ósea",
+        "Ecografía abdominal",
+        "Angiografía por resonancia"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Un lactante con cinco o más hemangiomas cutáneos tiene riesgo de hemangiomas viscerales, especialmente hepáticos, que pueden causar insuficiencia cardíaca de alto débito, hipotiroidismo consuntivo o hepatomegalia. Por eso el estudio inicial es una ecografía abdominal, examen inocuo y accesible que permite detectarlos. La resonancia de cerebro se pide en hemangiomas faciales extensos (síndrome PHACE), la TAC de tórax, la gammagrafía ósea y la angiografía por resonancia no son estudios de rutina en hemangiomatosis. Perla: se controla además la función tiroidea si hay compromiso hepático."
+    },
+    {
+      "id": 20,
+      "question": "Recién nacido de término sin testículos palpables, pene de 2 cm. Además de solicitar ecografía, ¿cuál es la conducta más adecuada?",
+      "options": [
+        "Derivar a urología de inmediato",
+        "Control en un mes",
+        "Iniciar testosterona tópica",
+        "Derivar a genética para cariotipo urgente",
+        "Cirugía correctiva a los 3 meses"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Recién nacido de término con testículos no palpables en ambas bolsas y pene de apenas 2 cm (micropene) no es una criptorquidia aislada: sugiere un trastorno del desarrollo sexual, por ejemplo una hiperplasia suprarrenal congénita en un 46,XX virilizado, y puede ser una urgencia médica por riesgo de crisis perdedora de sal. La conducta es evaluación urgente con cariotipo, 17-hidroxiprogesterona y electrolitos junto con la ecografía. Esperar un mes o programar cirugía a los 3 meses deja pasar el diagnóstico, y la testosterona tópica no corresponde. Perla: en la criptorquidia unilateral con genitales normales basta el control a los 6 meses.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: RN con testículos no palpables bilaterales y pene de 2 cm sugiere trastorno del desarrollo sexual, la versión del 2022 (#244) tiene clave cariograma, aquí control en un mes"
+    },
+    {
+      "id": 21,
+      "question": "Niño de 3 años con prepucio estrecho, con control de esfínteres hace 6 meses. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Circuncisión inmediata",
+        "Aplicar corticoide tópico",
+        "Control en un año",
+        "Dilatación manual bajo anestesia",
+        "Derivar a urología pediátrica urgente"
+      ],
+      "correctAnswer": "c",
+      "explanation": "La fimosis fisiológica es normal en la infancia, ya que el prepucio se vuelve retraíble de forma progresiva y lo logra en la mayoría hacia los 3 a 5 años. En un niño de 3 años sin infecciones ni complicaciones, la conducta es tranquilizar a la familia, enseñar higiene sin forzar la retracción y controlar. La circuncisión, la dilatación bajo anestesia y la derivación urgente no están indicadas. El corticoide tópico se reserva para fimosis persistente después de los 5 años o sintomática. Perla: balanitis recurrente, infecciones urinarias o ballooning al orinar son indicaciones de tratar antes."
+    },
+    {
+      "id": 22,
+      "question": "Niño con fiebre, odinofagia, ojo rojo bilateral y conjuntivitis. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Aseo ocular con suero fisiológico",
+        "Colirio antibiótico tópico",
+        "Aciclovir oftálmico",
+        "Azitromicina oral",
+        "Clorfenamina oral"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Niño con fiebre, odinofagia y conjuntivitis bilateral: fiebre faringoconjuntival por adenovirus, una conjuntivitis viral autolimitada. El tratamiento es de soporte: aseo ocular con suero fisiológico, compresas frías, lágrimas artificiales y medidas de contagio, ya que es muy contagiosa. Los antibióticos tópicos u orales no son útiles en una conjuntivitis viral, el aciclovir oftálmico se usa en queratitis herpética y los antihistamínicos orales servirían en una conjuntivitis alérgica con prurito. Perla: la conjuntivitis bacteriana se caracteriza por secreción mucopurulenta y pegado de párpados al despertar."
+    },
+    {
+      "id": 23,
+      "question": "Niño con fiebre de 10 días, cefalea, mialgias, diarrea y luego heces duras, hígado y bazo palpables. ¿Cuál es el examen más adecuado para iniciar estudio?",
+      "options": [
+        "Coproparasitológico seriado",
+        "Coprocultivo",
+        "Serología para Epstein-Barr",
+        "Hemocultivo",
+        "Prueba de Widal"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Fiebre prolongada de 10 días con cefalea, mialgias, diarrea que evoluciona a constipación y hepatoesplenomegalia son los hallazgos de fiebre tifoidea por Salmonella typhi. El examen de elección para iniciar el estudio es el hemocultivo, que es positivo en la primera o segunda semana. El coprocultivo se positiviza más tarde y es menos sensible, la prueba de Widal tiene baja especificidad y no se recomienda como diagnóstico, y el coproparasitológico y la serología para Epstein-Barr no corresponden. Perla: el tratamiento es con ceftriaxona o ciprofloxacino según sensibilidad."
+    },
+    {
+      "id": 24,
+      "question": "Niño con reacción anafiláctica al huevo hace 1 mes. ¿Qué vacuna está contraindicada?",
+      "options": [
+        "Triple viral (SRP)",
+        "Influenza inactivada",
+        "Hepatitis A",
+        "Varicela",
+        "Fiebre amarilla"
+      ],
+      "correctAnswer": "e",
+      "explanation": "La vacuna contra la fiebre amarilla se cultiva en huevo de gallina y contiene proteínas del huevo, por lo que la anafilaxia previa al huevo es una contraindicación. La triple viral actual se cultiva en fibroblastos de embrión de pollo y contiene cantidades mínimas de ovoalbúmina, por lo que puede administrarse incluso en alérgicos, si es necesario bajo supervisión. La influenza inactivada tiene cantidades bajas y hoy se permite con precauciones, y la hepatitis A y la varicela no contienen proteínas del huevo. Perla: se vacuna con observación en un centro con capacidad de manejar anafilaxia."
+    },
+    {
+      "id": 25,
+      "question": "Niño de 9 meses que gatea, toma cubos con pinza intermedia, dice bisílabos, se incomoda con extraños. ¿Cuál es el diagnóstico?",
+      "options": [
+        "Retraso global del desarrollo",
+        "Desarrollo normal",
+        "Retraso del lenguaje",
+        "Trastorno del espectro autista",
+        "Retraso motor leve"
+      ],
+      "correctAnswer": "b",
+      "explanation": "A los 9 meses el lactante gatea, usa la pinza inferior o intermedia para tomar objetos pequeños, balbucea bisílabos y presenta angustia ante extraños, que aparece entre los 6 y 9 meses. Todo esto corresponde a un desarrollo psicomotor normal para la edad. No hay retraso global, motor ni del lenguaje, y la ansiedad ante extraños, lejos de sugerir autismo, indica un apego adecuado. Perla: el desarrollo se evalúa con la escala EEDP a los 8 meses y la TEPSI a los 3 años."
+    },
+    {
+      "id": 26,
+      "question": "Niño de 1 mes con desviación de la mirada de manera intermitente. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Derivar a oftalmología de urgencia",
+        "Solicitar TAC de cerebro",
+        "Mantener controles habituales de niño sano",
+        "Iniciar parche ocular",
+        "Solicitar fondo de ojo urgente"
+      ],
+      "correctAnswer": "c",
+      "explanation": "En los primeros meses de vida es normal que el lactante presente desviaciones intermitentes de la mirada, porque la coordinación binocular se establece hacia los 4 a 6 meses. Un estrabismo intermitente a 1 mes de edad es fisiológico y sólo requiere continuar los controles habituales del niño sano. La derivación se plantea si es constante, si persiste después de los 4 a 6 meses o si hay leucocoria, asimetría del reflejo rojo u otros signos de alarma. Por eso no corresponde TAC, fondo de ojo urgente, parche ni derivación de urgencia."
+    },
+    {
+      "id": 27,
+      "question": "Niño con estrabismo fijo asociado a pérdida del rojo pupilar. El diagnóstico más probable es:",
+      "options": [
+        "Retinoblastoma",
+        "Catarata congénita",
+        "Glaucoma congénito",
+        "Hemangioma retinal",
+        "Uveítis anterior"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Estrabismo fijo con pérdida del reflejo rojo pupilar (leucocoria) en un niño es retinoblastoma hasta demostrar lo contrario, el tumor intraocular maligno más frecuente de la infancia. La leucocoria y el estrabismo son sus formas de presentación habituales. La catarata congénita también produce leucocoria pero rara vez estrabismo fijo, el glaucoma congénito cursa con epífora, fotofobia y megalocórnea, el hemangioma retinal es raro y la uveítis anterior cursa con ojo rojo. Perla: requiere derivación urgente y examen de fondo de ojo bajo anestesia."
+    },
+    {
+      "id": 28,
+      "question": "Niño con lesiones costrosas amarillentas periorifaciales. ¿Cuál es el agente causal más probable?",
+      "options": [
+        "Streptococcus pyogenes",
+        "Herpes simplex virus",
+        "Candida albicans",
+        "Staphylococcus aureus",
+        "Molluscum contagiosum"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Lesiones costrosas de color amarillo miel (melicéricas) alrededor de nariz y boca son características del impétigo. El agente más frecuente hoy es Staphylococcus aureus, solo o asociado a Streptococcus pyogenes, que es el segundo agente. El herpes simplex produce vesículas agrupadas sobre base eritematosa y dolor, la Candida albicans causa lesiones eritematosas con pústulas satélites en pliegues, y el molusco contagioso son pápulas umbilicadas sin costra. Perla: el tratamiento es mupirocina tópica o, si es extenso, cloxacilina o cefalosporina de primera generación."
+    },
+    {
+      "id": 29,
+      "question": "Niño de 8 meses con fiebre, orina por recolector con leucocituria y bacterias abundantes. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Iniciar antibiótico oral de inmediato",
+        "Repetir el examen de orina por sondeo vesical",
+        "Hospitalizar y tratar ITU febril",
+        "Solicitar ecografía renal y vesical",
+        "Derivar a nefrología pediátrica"
+      ],
+      "correctAnswer": "b",
+      "explanation": "En un lactante de 8 meses con fiebre, un examen de orina tomado por recolector tiene alta tasa de falsos positivos por contaminación, por lo que no basta para diagnosticar infección urinaria. Antes de iniciar el tratamiento hay que confirmar la infección con una muestra obtenida por sondeo vesical (o punción suprapúbica) para urocultivo y examen de orina. Recién entonces corresponde antibiótico y estudio de imágenes. Iniciar antibiótico, hospitalizar o derivar a nefrología sin una muestra confiable expone al niño a tratamientos innecesarios. Perla: el urocultivo por sondeo es positivo con más de 10.000 UFC por ml."
+    },
+    {
+      "id": 30,
+      "question": "Niña escolar con fiebre y exantema en mejillas y tronco (aspecto de 'bofetada'). ¿Cuál es el agente más probable?",
+      "options": [
+        "Virus del sarampión",
+        "Virus de la rubéola",
+        "Herpes virus 6",
+        "Enterovirus",
+        "Parvovirus B19"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Escolar con fiebre leve y exantema en las mejillas de aspecto 'de bofetada' que luego se extiende al tronco y extremidades en patrón reticulado: eritema infeccioso o quinta enfermedad, causada por parvovirus B19. El sarampión cursa con fiebre alta, tos, coriza, conjuntivitis y manchas de Koplik, la rubéola con adenopatías retroauriculares, el herpes virus 6 con fiebre alta seguida de exantema al ceder (roséola) y los enterovirus con exantemas inespecíficos o lesiones mano-pie-boca. Perla: el parvovirus puede causar aplasia en hemolíticos y hydrops en embarazadas."
+    },
+    {
+      "id": 31,
+      "question": "Lactante menor con fiebre alta; cuando cede aparece rash maculopapular en tronco y extremidades. ¿Cuál es el agente más probable?",
+      "options": [
+        "Parvovirus B19",
+        "Enterovirus",
+        "Virus herpes 6",
+        "Adenovirus",
+        "Virus varicela-zóster"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Lactante menor con fiebre alta de tres a cinco días que, al ceder, es seguida de un exantema maculopapular en tronco y extremidades: roséola infantil o exantema súbito, causado por el herpes virus humano 6. El exantema que aparece con la defervescencia es el dato característico. Parvovirus B19 produce el eritema de las mejillas, el enterovirus y el adenovirus dan cuadros febriles con exantemas inespecíficos, y la varicela se presenta con vesículas en distintas etapas. Perla: la complicación más frecuente es la convulsión febril."
+    },
+    {
+      "id": 32,
+      "question": "Niño de 4 años con orinas oscuras, masa palpable en flanco izquierdo y hematuria sin leucocituria. ¿El diagnóstico más probable es?",
+      "options": [
+        "Tumor de Wilms",
+        "Neuroblastoma",
+        "Quiste renal simple",
+        "Hidronefrosis severa",
+        "Linfoma retroperitoneal"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Niño de 4 años con masa palpable en el flanco, hematuria y sin leucocituria: el diagnóstico más probable es tumor de Wilms (nefroblastoma), el tumor renal más frecuente de la infancia, que suele presentarse como masa abdominal asintomática, a veces con hematuria e hipertensión. El neuroblastoma suele ser una masa suprarrenal que cruza la línea media, afecta niños más pequeños y no da hematuria, mientras que el quiste simple, la hidronefrosis y el linfoma no se asocian a este cuadro. Perla: el examen inicial es ecografía abdominal y luego TAC."
+    },
+    {
+      "id": 33,
+      "question": "Niño con mal incremento pondoestatural, se cansa al alimentarse y presenta soplo holosistólico III en mesocardio. ¿Diagnóstico más probable?",
+      "options": [
+        "Estenosis pulmonar",
+        "Comunicación interauricular",
+        "Tetralogía de Fallot",
+        "Comunicación interventricular",
+        "Coartación de aorta"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Lactante con mal incremento ponderal, fatiga al alimentarse (insuficiencia cardíaca) y soplo holosistólico en el mesocardio, en el borde esternal izquierdo, es una comunicación interventricular, la cardiopatía congénita más frecuente. El shunt izquierda-derecha produce sobrecarga de volumen y falla de medro. La comunicación interauricular da un soplo sistólico de eyección con desdoblamiento fijo del segundo ruido, la estenosis pulmonar un soplo eyectivo, la tetralogía de Fallot cianosis y la coartación aórtica diferencia de pulsos y presión entre brazos y piernas. Perla: las CIV pequeñas suelen cerrar espontáneamente."
+    },
+    {
+      "id": 34,
+      "question": "Niño de 3 meses con radiografía de pelvis con ángulos acetabulares bajo 30° bilaterales. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Iniciar arnés de Pavlik de inmediato",
+        "Mantener controles habituales",
+        "Derivar a traumatología pediátrica urgente",
+        "Solicitar ecografía de caderas",
+        "Iniciar tracción cutánea"
+      ],
+      "correctAnswer": "b",
+      "explanation": "El índice acetabular normal en un lactante de 3 meses es menor de 30 grados, y valores mayores sugieren displasia. Una radiografía con ángulos acetabulares bajo 30 grados bilaterales es normal, por lo que no se requiere tratamiento ni estudios adicionales, y se continúa con los controles habituales del niño sano. El arnés de Pavlik, la tracción o la derivación urgente se usan cuando hay displasia o luxación confirmada. Perla: a los 3 meses el tamizaje de displasia de cadera en Chile es la radiografía de pelvis."
+    },
+    {
+      "id": 35,
+      "question": "Niño con equimosis frecuentes, TTPA prolongado al triple, hermano fallecido por hemorragia intracraneal. ¿Cuál es el examen para el diagnóstico?",
+      "options": [
+        "Tiempo de hemorragia (Duke)",
+        "Recuento de plaquetas y función plaquetaria",
+        "Factor de Von Willebrand y cofactor de ristocetina",
+        "Proteínas C y S",
+        "Factores de coagulación VIII y IX"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Niño con equimosis frecuentes, TTPA muy prolongado y un hermano fallecido por hemorragia intracraneal sugiere una coagulopatía hereditaria ligada al X, o sea hemofilia A o B. El diagnóstico se hace dosando los factores VIII y IX. El tiempo de hemorragia, el recuento y la función plaquetaria evalúan la hemostasia primaria, y la enfermedad de von Willebrand tiene TTPA prolongado variable, pero no suele causar hemorragias intracraneales como la hemofilia. Las proteínas C y S estudian trombofilia, no sangrado. Perla: en hemofilia el TP y el recuento plaquetario son normales."
+    },
+    {
+      "id": 36,
+      "question": "Niño hijo de madre vegana, solo pecho materno, con pancitopenia y macrocitosis en el frotis. ¿Diagnóstico más probable?",
+      "options": [
+        "Déficit de vitamina B12",
+        "Anemia ferropénica",
+        "Anemia hemolítica autoinmune",
+        "Leucemia linfoblástica aguda",
+        "Déficit de ácido fólico"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Lactante amamantado exclusivamente por una madre vegana, que no consume productos animales, con pancitopenia y macrocitosis, tiene déficit de vitamina B12. La madre tiene escasas reservas, la leche materna aporta poca B12 y el niño desarrolla anemia megaloblástica con pancitopenia y, a veces, síntomas neurológicos. La anemia ferropénica es microcítica, la hemolítica autoinmune tiene reticulocitos altos y Coombs positivo, y la leucemia debe sospecharse, pero la macrocitosis y el antecedente alimentario orientan a B12. El ácido fólico se descarta porque la leche materna lo aporta. Perla: el tratamiento es con B12 parenteral."
+    },
+    {
+      "id": 37,
+      "question": "Niña que no se comunica con compañeros, responde agresivamente ante cambios en sus rutinas y guarda muñecas sin jugar con ellas. ¿Diagnóstico más probable?",
+      "options": [
+        "Trastorno por déficit atencional con hiperactividad",
+        "Trastorno de ansiedad generalizada",
+        "Trastorno del espectro autista",
+        "Trastorno de conducta",
+        "Retraso global del desarrollo"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Niña que no se comunica ni se relaciona con sus compañeros, reacciona con agresividad ante los cambios de rutina y guarda las muñecas sin jugar simbólicamente: déficit de comunicación e interacción social con conductas rígidas y juego no funcional, características del trastorno del espectro autista. En el TDAH predominan la inatención e hiperactividad, en el trastorno de ansiedad hay preocupación excesiva, en el trastorno de conducta existen violaciones de normas sociales y en el retraso global hay déficit en todas las áreas del desarrollo. Perla: la detección precoz se hace con M-CHAT a los 18 y 24 meses."
+    },
+    {
+      "id": 38,
+      "question": "Mujer que quiere embarazo, con antecedente de hijo con anencefalia y TSH levemente elevada. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Tratar hipotiroidismo y luego iniciar ácido fólico 0,4 mg/día",
+        "Ácido fólico 0,4 mg/día desde ahora",
+        "Derivar a neurología fetal antes de planificar embarazo",
+        "Iniciar ácido fólico 4 mg/día 3 meses previo al embarazo",
+        "Solicitar TORCH y estudio genético previo"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Mujer con antecedente de un hijo con anencefalia, que es un defecto del tubo neural, y que desea un nuevo embarazo: la conducta es suplementar con ácido fólico 4 mg al día desde al menos tres meses antes de la concepción, dosis alta que reduce la recurrencia. La dosis de 0,4 mg es para la población general. La TSH levemente elevada no impide indicar el ácido fólico ni es prioritaria, y no se necesitan derivación a neurología fetal, TORCH ni estudio genético por tratarse de un defecto multifactorial. Perla: se continúa hasta las 12 semanas de embarazo."
+    },
+    {
+      "id": 39,
+      "question": "Embarazada de 35 semanas con cultivo para Estreptococo grupo B positivo. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Iniciar amoxicilina oral por 10 días ahora",
+        "Iniciar penicilina endovenosa durante el trabajo de parto",
+        "Erradicar con clindamicina vaginal",
+        "Repetir cultivo a las 37 semanas",
+        "No requiere tratamiento adicional"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Una gestante colonizada por Streptococcus del grupo B, con cultivo positivo, tiene riesgo de transmitirlo al recién nacido durante el parto, con sepsis neonatal precoz. Aunque el cultivo se toma a las 35-37 semanas, el tratamiento no se hace antes: se administra profilaxis intraparto con penicilina endovenosa, 5 millones de unidades de carga y luego 2,5 millones cada 4 horas hasta el parto. Los antibióticos orales o vaginales previos no erradican la colonización de forma duradera, y no tratar expone al neonato. Perla: en alérgicas a penicilina se usa cefazolina o clindamicina según sensibilidad."
+    },
+    {
+      "id": 40,
+      "question": "Mujer con úlcera indolora en la horquilla vulvar y adenopatías inguinales. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Penicilina benzatina",
+        "Aciclovir oral",
+        "Metronidazol oral",
+        "Doxiciclina por 21 días",
+        "Ceftriaxona IM dosis única"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Úlcera genital indolora en la horquilla vulvar con adenopatías inguinales es un chancro de sífilis primaria. El tratamiento de elección es penicilina benzatina 2,4 millones de UI intramuscular en dosis única. El aciclovir se emplea en herpes genital, que cursa con vesículas dolorosas, el metronidazol en tricomoniasis o vaginosis, la doxiciclina por 21 días en linfogranuloma venéreo y la ceftriaxona en gonorrea. Perla: se debe estudiar VIH y otras ITS y tratar a las parejas sexuales."
+    },
+    {
+      "id": 41,
+      "question": "Embarazada con antecedente de cesárea previa, durante el parto presenta cese de contracciones, sangrado y bradicardia fetal. ¿Diagnóstico más probable?",
+      "options": [
+        "Desprendimiento prematuro de placenta",
+        "Placenta previa sangrante",
+        "Prolapso de cordón umbilical",
+        "Embolia de líquido amniótico",
+        "Rotura uterina"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Gestante con cesárea previa que, en pleno trabajo de parto, presenta cese de las contracciones, sangrado y bradicardia fetal: rotura uterina, una emergencia obstétrica cuyo principal factor de riesgo es la cicatriz uterina. El desprendimiento prematuro de placenta da hipertonía uterina dolorosa, la placenta previa causa sangrado indoloro previo al trabajo de parto, el prolapso de cordón se evidencia al examen vaginal y la embolia de líquido amniótico cursa con colapso cardiorrespiratorio súbito. Perla: el manejo es laparotomía de urgencia."
+    },
+    {
+      "id": 42,
+      "question": "Embarazo de término, 4 cm de dilatación, cuello 100% borrado, MEFI con aceleraciones. ¿Cuál es la conducta?",
+      "options": [
+        "Cesárea de urgencia",
+        "Amniotomía y oxitocina",
+        "Controlar en 2 horas",
+        "Aplicar gel de misoprostol intravaginal",
+        "Solicitar pH en calota fetal"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Embarazo de término con 4 cm de dilatación y borramiento completo está en fase activa del trabajo de parto, y la monitorización electrónica fetal con aceleraciones indica bienestar fetal. No hay indicación de intervenir, por lo que la conducta es continuar el control y reevaluar en 2 horas. La cesárea, la amniotomía con oxitocina, el misoprostol para inducción y el pH de calota se reservan para estados fetales no tranquilizadores, detención de la progresión o inducción. Perla: la dilatación debe progresar al menos 1 cm por hora en la fase activa."
+    },
+    {
+      "id": 43,
+      "question": "Embarazada 36 semanas, cesárea previa, disminución de MF, RBNE no reactivo, bolsillo de LA 1x1 cm, Bishop 3. ¿Cuál es la conducta?",
+      "options": [
+        "Interrumpir por cesárea",
+        "Maduración cervical con misoprostol e inducción",
+        "Hospitalizar y repetir PBF en 24 horas",
+        "Administrar betametasona y esperar 48 horas",
+        "Corticoide pulmonar y control ambulatorio"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Con RBNE no reactivo, oligoamnios y disminución de movimientos a las 36 semanas, con cesárea previa y cuello desfavorable, se interrumpe por cesárea, la inducción con misoprostol está contraindicada."
+    },
+    {
+      "id": 44,
+      "question": "Paciente que tuvo relaciones sexuales hace 96 horas sin protección, solicita anticoncepción de emergencia. ¿Qué indicar?",
+      "options": [
+        "Mifepristona 200 mg vía oral dosis única",
+        "DIU de cobre inmediato",
+        "Ulipristal acetato 30 mg vía oral",
+        "Levonorgestrel 0,750 mg cada 12 horas vía oral",
+        "Etinilestradiol 50 mcg + levonorgestrel (Yuzpe)"
+      ],
+      "correctAnswer": "d",
+      "explanation": "A las 96 horas de una relación sin protección, el esquema de anticoncepción de emergencia que ofrece la norma chilena es levonorgestrel, que puede indicarse hasta 5 días después, aunque su eficacia disminuye con el tiempo. La mifepristona no está disponible como anticoncepción de emergencia en la práctica, el método Yuzpe es menos eficaz y peor tolerado, y el DIU de cobre es muy eficaz pero requiere inserción y no es el esquema habitual de urgencia. Perla: lo ideal es administrarlo cuanto antes, y si hay vómitos antes de 2 horas se repite la dosis.",
+      "revisar": true,
+      "audit_nota": "CLAVE_ERRONEA: A 96 h levonorgestrel 0,75 c/12h (esquema antiguo) esta fuera de ventana de eficacia, libro: ulipristal hasta 120 h (o DIU Cu), explicacion generica"
+    },
+    {
+      "id": 45,
+      "question": "Paciente con hijo de 8 meses, aún en lactancia. ¿Cuál es el método anticonceptivo más adecuado?",
+      "options": [
+        "Anticonceptivos orales combinados",
+        "Dispositivo intrauterino con levonorgestrel",
+        "Anillo vaginal mensual",
+        "Parche anticonceptivo transdérmico",
+        "Implante subdérmico de etonorgestrel"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Puérpera con hijo de 8 meses que sigue amamantando: ya no cumple criterios de método de amenorrea de lactancia, que dura 6 meses, y debe usar un método sin estrógenos. El dispositivo intrauterino con levonorgestrel es de alta eficacia y compatible con la lactancia. Los anticonceptivos combinados orales, el anillo vaginal y el parche contienen estrógenos, que pueden disminuir la producción de leche, por lo que no se recomiendan. El implante de etonogestrel también es compatible, pero la alternativa más adecuada entre las opciones de la norma es el DIU. Perla: los métodos de sólo progestina son de elección en lactancia.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Lactancia 8 meses: DIU-LNG (B) e implante (E) son ambos validos de solo progestageno"
+    },
+    {
+      "id": 46,
+      "question": "Mujer en menopausia con bochornos y sudoración, antecedente de IAM a los 49 años. ¿Cuál es la terapia más adecuada?",
+      "options": [
+        "Terapia hormonal con estrógenos solos",
+        "Terapia hormonal combinada (estrógeno + progestina)",
+        "Tibolona oral",
+        "Clonidina transdérmica",
+        "Escitalopram 10 mg/día"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Mujer en menopausia con síntomas vasomotores y antecedente de infarto agudo al miocardio: la terapia hormonal, ya sea estrógeno solo o combinado, y la tibolona están contraindicadas en enfermedad cardiovascular establecida, porque aumentan el riesgo de eventos trombóticos y cardiovasculares. Las alternativas no hormonales son los inhibidores de recaptación de serotonina, como escitalopram, la venlafaxina, la gabapentina o la clonidina. Entre las opciones, el escitalopram 10 mg/día es la más adecuada y con mejor evidencia que la clonidina transdérmica. Perla: la terapia hormonal se usa en mujeres menores de 60 años sin contraindicaciones."
+    },
+    {
+      "id": 47,
+      "question": "Mujer en menopausia con sequedad vaginal y dispareunia, atrofia de la mucosa vaginal. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Lubricante vaginal sin hormonas",
+        "Terapia hormonal sistémica",
+        "Promestrieno tópico vaginal",
+        "Estriol oral",
+        "Tibolona oral"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Mujer menopáusica con sequedad vaginal, dispareunia y atrofia de la mucosa vaginal: síndrome genitourinario de la menopausia. El tratamiento de elección es estrógeno tópico vaginal, como promestrieno, estriol o estradiol, que tiene mínima absorción sistémica y es muy eficaz. Los lubricantes sin hormonas dan alivio temporal pero no corrigen la atrofia. La terapia hormonal sistémica, el estriol oral y la tibolona oral exponen a riesgos sistémicos innecesarios cuando el único síntoma es genitourinario. Perla: el estrógeno vaginal puede usarse incluso en mujeres con contraindicación a terapia sistémica, con precaución."
+    },
+    {
+      "id": 48,
+      "question": "Mujer joven con metrorragia importante, hipotensa, taquicárdica, sangrado del OCE y saco gestacional sin LCF en ecografía. ¿Cuál es la conducta?",
+      "options": [
+        "Legrado uterino",
+        "Misoprostol vaginal y observación",
+        "Metotrexato IM y control",
+        "Laparotomía exploradora de urgencia",
+        "Hospitalizar y esperar expulsión espontánea"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Mujer joven con metrorragia importante, hipotensión y taquicardia, con sangrado por el orificio cervical externo y saco gestacional sin latidos: aborto inevitable o en curso con inestabilidad hemodinámica. La conducta es evacuación uterina inmediata mediante legrado (o aspiración), junto con estabilización con volumen. El misoprostol y la espera de la expulsión espontánea son manejos para pacientes estables, y el metotrexato se usa en embarazo ectópico. La laparotomía no corresponde porque el saco es intrauterino. Perla: si hay sepsis se agregan antibióticos antes de evacuar."
+    },
+    {
+      "id": 49,
+      "question": "Mujer con sangrado intermenstrual; ecografía muestra pólipo endometrial de 15 mm. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Legrado uterino diagnóstico-terapéutico",
+        "Anticonceptivos orales para control del sangrado",
+        "Seguimiento ecográfico en 6 meses",
+        "Realizar histeroscopia",
+        "Histerectomía"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Mujer con sangrado intermenstrual y pólipo endometrial de 15 mm en la ecografía: el sangrado sintomático y el tamaño mayor de 1 cm indican resección. La conducta es realizar histeroscopia con polipectomía, que permite ver y extirpar el pólipo bajo visión directa y enviarlo a biopsia. El legrado a ciegas puede dejar restos, los anticonceptivos orales controlan el sangrado pero no tratan el pólipo, el seguimiento solo es para pólipos pequeños asintomáticos y la histerectomía es excesiva. Perla: los pólipos sintomáticos o en posmenopáusicas se extirpan siempre."
+    },
+    {
+      "id": 50,
+      "question": "Embarazada sobre 20 semanas con dolor epigástrico, hipertensión, transaminasas elevadas y trombocitopenia. ¿Diagnóstico más probable?",
+      "options": [
+        "Preeclampsia severa sin criterios de HELLP",
+        "Síndrome de HELLP",
+        "Colestasia intrahepática del embarazo",
+        "Hepatitis aguda viral",
+        "Hígado graso agudo del embarazo"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Gestante sobre 20 semanas con dolor epigástrico, hipertensión, transaminasas elevadas y trombocitopenia: la tríada de hemólisis, enzimas hepáticas elevadas y plaquetas bajas define el síndrome de HELLP, una forma grave de preeclampsia. La preeclampsia severa sin HELLP no tiene trombocitopenia ni alteración enzimática, la colestasia intrahepática da prurito con aumento de ácidos biliares sin hipertensión, la hepatitis viral cursa con transaminasas muy altas sin trombocitopenia significativa y el hígado graso agudo con hipoglicemia y coagulopatía. Perla: el tratamiento es sulfato de magnesio, control de presión y término del embarazo."
+    },
+    {
+      "id": 51,
+      "question": "Puérpera con fiebre, eritema mamario, calor local y aumento de volumen fluctuante. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Antibiótico oral y continuar lactancia",
+        "Antibiótico endovenoso y suspender lactancia",
+        "Antiinflamatorios y masaje local",
+        "Antibiótico y bromocriptina para suspender lactancia",
+        "Drenaje quirúrgico y antibióticos"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Puérpera con fiebre, eritema mamario, calor local y aumento de volumen fluctuante tiene una mastitis abscedada: ya existe una colección purulenta que no se resuelve sólo con antibióticos. El manejo es drenaje quirúrgico o por punción aspirativa con ecografía, más antibióticos con cobertura de Staphylococcus aureus. Los antibióticos solos y los antiinflamatorios con masaje corresponden a la mastitis sin absceso. No es necesario suspender la lactancia, y la bromocriptina no se usa para ello. Perla: se continúa amamantando o extrayendo leche, salvo que el drenaje lo impida."
+    },
+    {
+      "id": 52,
+      "question": "Mujer con múltiples abscesos de Bartolino tratados con punción, ahora con aumento de volumen doloroso sin eritema ni fiebre. ¿Cuál es la conducta?",
+      "options": [
+        "Punción y drenaje nuevamente",
+        "Antibioterapia oral por 10 días",
+        "Bartholinoneocistostomía (marsupialización)",
+        "Exéresis de la glándula",
+        "Antibiótico endovenoso hospitalizada"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Mujer con abscesos de la glándula de Bartolino recurrentes tratados con punción, ahora con un nuevo aumento de volumen sin signos de infección aguda: quiste o absceso recurrente de Bartolino. El tratamiento de elección es la marsupialización (bartholinoneocistostomía), que crea un nuevo orificio de drenaje y conserva la glándula. La punción y el drenaje simple tienden a recidivar, los antibióticos orales o endovenosos no se necesitan sin fiebre ni celulitis, y la exéresis de la glándula se reserva para fracasos o sospecha de neoplasia en mujeres mayores. Perla: en mayores de 40 años se debe biopsiar por riesgo de carcinoma."
+    },
+    {
+      "id": 53,
+      "question": "Mujer de 22 años con ACO, metrorragia persistente 2 semanas y dolor hipogástrico hace 3 días, endometrio 15 mm. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Solicitar β-HCG",
+        "Ecografía transvaginal urgente",
+        "Legrado uterino diagnóstico",
+        "Suspender ACO y observar",
+        "Solicitar hemograma y coagulación"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Mujer de 22 años con anticonceptivos orales, metrorragia persistente por dos semanas y dolor hipogástrico, con endometrio de 15 mm: el primer paso en toda mujer en edad fértil con hemorragia anormal es descartar embarazo con β-HCG, ya que una pérdida o un embarazo ectópico pueden explicar el cuadro y cambiaría el manejo de todo el resto. La ecografía transvaginal urgente, el legrado y los exámenes hematológicos se solicitan después, según el resultado. Suspender los anticonceptivos y observar retrasa el diagnóstico. Perla: la β-HCG siempre antes de cualquier procedimiento."
+    },
+    {
+      "id": 54,
+      "question": "Embarazada sobre 20 semanas con cefalea, fotopsias y presión 160/110 mmHg. ¿Cuál es el tratamiento inicial más adecuado?",
+      "options": [
+        "Nifedipino 10 mg sublingual",
+        "Hidralazina 5 mg EV",
+        "Sulfato de magnesio 4 g EV",
+        "Labetalol 20 mg EV",
+        "Metildopa 500 mg oral"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Gestante sobre 20 semanas con cefalea, fotopsias y presión de 160/110 mmHg tiene preeclampsia con criterios de severidad, es decir, una crisis hipertensiva. El tratamiento inicial es bajar la presión con antihipertensivo endovenoso de acción rápida, y el labetalol endovenoso es de primera línea, junto con sulfato de magnesio para prevenir la eclampsia. El nifedipino sublingual puede causar hipotensión brusca y no se recomienda, la hidralazina es una alternativa de segunda línea con dosis menores, y la metildopa oral no actúa con la rapidez necesaria. Perla: la meta es mantener la presión sistólica entre 140 y 150 mmHg y la diastólica entre 90 y 100 mmHg.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Cefalea y fotopsias con PA 160/110 son síntomas neurológicos: corresponde sulfato de magnesio, contradice Diciembre 2022 P63 (mismo cuadro, clave MgSO4)."
+    },
+    {
+      "id": 55,
+      "question": "Puérpera en su 10° día con PCR SARS-CoV-2 positivo y síntomas leves. ¿Cuál es la conducta respecto a la lactancia?",
+      "options": [
+        "Suspender lactancia hasta completar 10 días de aislamiento",
+        "Mantener la lactancia con uso de mascarilla",
+        "Extraer leche y pasteurizar antes de dar al bebé",
+        "Suspender lactancia y cambiar a fórmula",
+        "Mantener lactancia sin restricciones"
+      ],
+      "correctAnswer": "b",
+      "explanation": "La infección materna por SARS-CoV-2 leve no contraindica la lactancia, ya que el virus no se transmite por la leche y los anticuerpos maternos pueden proteger al niño. La conducta recomendada es mantener la lactancia con medidas para evitar el contagio por gotitas: mascarilla, higiene de manos y precauciones respiratorias. No se justifica suspenderla, extraer y pasteurizar la leche ni cambiar a fórmula. La opción de mantener sin ninguna restricción no considera las medidas para evitar la transmisión respiratoria directa al lactante. Perla: se mantiene el contacto piel con piel con las precauciones descritas."
+    },
+    {
+      "id": 56,
+      "question": "Embarazada con náuseas y vómitos importantes que impactan su calidad de vida. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Metoclopramida oral",
+        "Ondansetrón endovenoso",
+        "Dieta fraccionada y observación",
+        "Dimenhidrinato oral",
+        "Doxilamina y piridoxina"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Gestante con náuseas y vómitos importantes que afectan su calidad de vida: el tratamiento farmacológico de primera línea es doxilamina más piridoxina, que es segura en el embarazo y eficaz, después de las medidas dietéticas como comidas fraccionadas. Metoclopramida y ondansetrón son opciones de segunda línea si no hay respuesta, y el dimenhidrinato es una alternativa con evidencia menor. Sólo observar con dieta no es suficiente cuando el cuadro ya afecta la calidad de vida. Perla: en hiperémesis con deshidratación se hospitaliza para hidratación endovenosa y suplementación con tiamina."
+    },
+    {
+      "id": 57,
+      "question": "Mujer con PAP con NIE III hace 3 años, sin controles, ahora con lesión exofítica ulcerada en cuello uterino. ¿Cuál es la conducta?",
+      "options": [
+        "Colposcopía y tratamiento inmediato",
+        "CONO diagnóstico-terapéutico",
+        "Biopsia cervical",
+        "Histerectomía total",
+        "Repetir PAP y controlar en 3 meses"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Mujer con antecedente de neoplasia intraepitelial de alto grado sin seguimiento por tres años que ahora presenta una lesión exofítica ulcerada en el cuello uterino: sospecha de cáncer cervicouterino invasor. La conducta es tomar una biopsia dirigida de la lesión, que confirma el diagnóstico y permite estadificar. La colposcopía con tratamiento inmediato y el cono se usan en lesiones preinvasoras, la histerectomía no puede hacerse sin diagnóstico histológico y repetir el PAP es inadecuado ante una lesión visible. Perla: el cáncer invasor confirmado se deriva a ginecooncología y se estadifica clínicamente según FIGO."
+    },
+    {
+      "id": 58,
+      "question": "Mujer con PAP con NIE III y colposcopía normal con legrado endocervical normal. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Cono cervical",
+        "Crioterapia cervical",
+        "Seguimiento con PAP en 6 meses",
+        "Histerectomía simple",
+        "LEEP inmediato"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Mujer con PAP que informa NIE III (lesión de alto grado) y una colposcopía normal con legrado endocervical normal: hay discordancia entre citología y colposcopía, y una lesión de alto grado no puede quedar sin estudio, porque puede estar en el canal endocervical. La conducta es realizar un cono cervical diagnóstico y terapéutico, que permite descartar un cáncer invasor y tratar la lesión. La crioterapia o el LEEP sin biopsia no resuelven la discordancia, el seguimiento citológico no es seguro y la histerectomía no es el tratamiento inicial. Perla: la colposcopía insatisfactoria es otra indicación de cono."
+    },
+    {
+      "id": 59,
+      "question": "Usuaria de DIU hace 5 años, amenorrea de 8 meses y galactorrea bilateral, examen ginecológico normal. ¿Qué solicitar?",
+      "options": [
+        "β-HCG sérico",
+        "Ecografía transvaginal",
+        "FSH y LH",
+        "Prolactinemia",
+        "TSH y T4 libre"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Usuaria de DIU con amenorrea prolongada y galactorrea bilateral, con examen ginecológico normal: la galactorrea con amenorrea sugiere hiperprolactinemia, por lo que el examen indicado es la prolactinemia. La β-HCG tiene poca probabilidad con un DIU y ocho meses de amenorrea, la ecografía transvaginal y la FSH-LH evalúan causas ováricas o uterinas, y la TSH puede solicitarse para descartar hipotiroidismo, causa de hiperprolactinemia, pero después de medir la prolactina. Perla: si la prolactina está elevada se pide resonancia de silla turca para descartar prolactinoma."
+    },
+    {
+      "id": 60,
+      "question": "Mujer con múltiples cesáreas previas, dismenorrea e hipermenorrea, útero aumentado de tamaño, blando y móvil. ¿Diagnóstico más probable?",
+      "options": [
+        "Miomatosis uterina",
+        "Adenomiosis",
+        "Endometriosis pélvica",
+        "Enfermedad inflamatoria pélvica crónica",
+        "Síndrome adherencial postoperatorio"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Mujer con antecedente de varias cesáreas, dismenorrea, hipermenorrea y un útero aumentado de tamaño, blando y móvil, tiene adenomiosis, que corresponde a la presencia de tejido endometrial dentro del miometrio, y se asocia a multiparidad y cirugías uterinas. El útero globuloso y blando orienta a esta causa. Los miomas dan un útero aumentado de consistencia dura e irregular, la endometriosis pélvica produce un útero fijo, de movilidad reducida, con dolor y nódulos en los ligamentos uterosacros, y la enfermedad inflamatoria crónica y las adherencias postoperatorias cursan con dolor pelviano y fijación, no con hipermenorrea. Perla: el diagnóstico se apoya en ecografía o resonancia."
+    },
+    {
+      "id": 61,
+      "question": "Postmenopáusica con metrorragia y endometrio de 18 mm. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Ecografía transvaginal en 3 meses",
+        "Histeroscopía diagnóstica",
+        "Legrado uterino bajo anestesia",
+        "Iniciar gestágenos y controlar",
+        "Solicitar biopsia endometrial"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Mujer posmenopáusica con metrorragia y endometrio de 18 mm tiene un engrosamiento marcado, ya que en posmenopausia con sangrado un endometrio mayor de 4 a 5 mm exige descartar patología maligna. La conducta es obtener tejido mediante biopsia endometrial, ambulatoria y de alta rentabilidad diagnóstica. Repetir la ecografía en tres meses o iniciar gestágenos sólo retrasa el diagnóstico de un posible cáncer de endometrio. El legrado bajo anestesia y la histeroscopía se reservan cuando la biopsia es insuficiente o no concluyente. Perla: el cáncer de endometrio es la neoplasia ginecológica más frecuente en países desarrollados."
+    },
+    {
+      "id": 62,
+      "question": "Mujer joven con dolor súbito en FID, hipotensión y taquicardia súbitas, dolor en ambas fosas ilíacas. ¿Diagnóstico más probable?",
+      "options": [
+        "Apendicitis aguda complicada",
+        "Quiste ovárico torcido",
+        "Embarazo ectópico roto",
+        "Salpingitis aguda con absceso tubo-ovárico",
+        "Rotura folicular hemorrágica"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Mujer joven con dolor súbito en fosa ilíaca, hipotensión y taquicardia y dolor en ambas fosas ilíacas, signos de hemoperitoneo con inestabilidad hemodinámica: embarazo ectópico roto, que debe sospecharse en toda mujer en edad fértil con dolor y shock. La apendicitis cursa con fiebre y dolor localizado progresivo, el quiste torcido con dolor súbito y náuseas pero sin hipovolemia, la salpingitis con absceso presenta fiebre y flujo y la rotura folicular suele ser autolimitada. Perla: se solicita β-HCG y ecografía FAST, y el manejo es cirugía de urgencia."
+    },
+    {
+      "id": 63,
+      "question": "Mujer joven con dolor pélvico súbito, náuseas, vómitos y masa anexial dura de 7 cm al examen. ¿Diagnóstico más probable?",
+      "options": [
+        "Quiste ovárico torsionado",
+        "Embarazo ectópico roto",
+        "Absceso tubo-ovárico",
+        "Mioma pediculado torsionado",
+        "Endometrioma roto"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Mujer joven con dolor pélvico súbito, náuseas y vómitos y una masa anexial dura de 7 cm: torsión de un quiste ovárico, que ocurre con masas de más de 5 cm que giran sobre su pedículo e infartan el ovario. El embarazo ectópico roto cursa con hipovolemia y amenorrea, el absceso tubo-ovárico con fiebre y leucocitosis, el mioma pediculado torcido es de origen uterino y el endometrioma roto produce peritonitis química. Perla: es una urgencia quirúrgica, y se prefiere la detorsión conservadora del ovario."
+    },
+    {
+      "id": 64,
+      "question": "Mujer mayor con baja de peso, dolor abdominal y masa anexial palpable. ¿Cuál es el examen inicial más adecuado?",
+      "options": [
+        "TAC de abdomen y pelvis",
+        "RNM de pelvis con contraste",
+        "Marcadores tumorales (CA-125, HE4)",
+        "Ecografía transvaginal",
+        "PET-CT"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Mujer mayor con baja de peso, dolor abdominal y una masa anexial palpable tiene sospecha de neoplasia ovárica, y el examen inicial es la ecografía transvaginal, que caracteriza la masa (tamaño, tabiques, componentes sólidos, vascularización) y es accesible y sin radiación. La TAC y la resonancia se utilizan después para estadificar o aclarar dudas, el PET-CT tiene un rol limitado, y los marcadores como CA-125 y HE4 son complementarios, ya que pueden elevarse por otras causas. Perla: los índices ecográficos como IOTA y el ROMA ayudan a estimar la malignidad."
+    },
+    {
+      "id": 65,
+      "question": "Paciente con pirosis y regurgitación, EDA muestra línea Z a 20 cm e impresión diafragmática a 30 cm. ¿Diagnóstico más probable?",
+      "options": [
+        "Esófago de Barrett",
+        "Hernia hiatal por deslizamiento (tipo I)",
+        "Hernia hiatal paraesofágica (tipo II)",
+        "Acalasia",
+        "Esofagitis erosiva grado B"
+      ],
+      "correctAnswer": "b",
+      "explanation": "En la endoscopía la línea Z, que marca la unión escamocolumnar, está por encima de la impresión diafragmática: el estómago sube hacia el tórax a través del hiato, pero la unión gastroesofágica se desplaza con él. Eso define la hernia hiatal por deslizamiento (tipo I), la más frecuente (más del 90%) y la que se asocia a reflujo con pirosis y regurgitación. En la paraesofágica (tipo II) la unión se mantiene en su posición y el fondo gástrico asciende junto al esófago. Barrett es un cambio epitelial, la acalasia produce disfagia y la esofagitis erosiva no se define por esta distancia. Perla: la hernia deslizante favorece el reflujo."
+    },
+    {
+      "id": 66,
+      "question": "Adulto fumador con ictericia, coluria, prurito y acolia, con patrón colestásico. ¿Diagnóstico más probable?",
+      "options": [
+        "Coledocolitiasis",
+        "Colangitis esclerosante primaria",
+        "Hepatitis viral colestásica",
+        "Colangiocarcinoma",
+        "Cáncer de páncreas"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Adulto fumador con ictericia, coluria, acolia y prurito, es decir síndrome colestásico obstructivo, tiene cáncer de la cabeza del páncreas hasta demostrar lo contrario. El tabaco es factor de riesgo, y la ictericia indolora progresiva es el modo de presentación habitual. La coledocolitiasis suele cursar con dolor biliar y episodios previos, la colangitis esclerosante primaria afecta a pacientes jóvenes con enfermedad inflamatoria intestinal, el colangiocarcinoma es menos frecuente y la hepatitis viral colestásica es rara y con transaminasas altas. Perla: el signo de Courvoisier-Terrier es una vesícula palpable e indolora."
+    },
+    {
+      "id": 67,
+      "question": "Paciente con dolor en hipocondrio derecho y coluria, patrón colestásico y dolor a la palpación del hipocondrio. ¿Diagnóstico más probable?",
+      "options": [
+        "Colecistitis aguda",
+        "Colangitis aguda (Charcot)",
+        "Coledocolitiasis aguda",
+        "Hepatitis alcohólica",
+        "Cólico biliar simple"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Dolor en hipocondrio derecho, coluria y un patrón colestásico en el laboratorio indican obstrucción de la vía biliar: coledocolitiasis. La colecistitis aguda cursa con fiebre y signo de Murphy pero sin colestasia habitual, la colangitis exige además fiebre e ictericia (tríada de Charcot), la hepatitis alcohólica presenta transaminasas elevadas con predominio AST y antecedente de alcohol, y el cólico biliar simple no se acompaña de alteración de pruebas hepáticas. Perla: la ecografía muestra dilatación del colédoco y se confirma con colangio-RM o ecoendoscopía, y se trata con CPRE."
+    },
+    {
+      "id": 68,
+      "question": "Paciente con dolor en HCD, fiebre, ictericia y coluria, con patrón colestásico. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Solicitar ecografía abdominal",
+        "CPRE de urgencia",
+        "Colecistectomía laparoscópica inmediata",
+        "Colangiografía intraoperatoria",
+        "Antibióticos y drenaje percutáneo"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Dolor en hipocondrio derecho, fiebre e ictericia con coluria y patrón colestásico constituyen la tríada de Charcot de la colangitis aguda. En este escenario el primer paso para confirmar la obstrucción biliar y su causa es la ecografía abdominal, que muestra dilatación de la vía biliar y litiasis, acompañada de hospitalización, hidratación y antibióticos. El drenaje de la vía biliar por CPRE se decide según la gravedad y la respuesta al tratamiento. La colecistectomía inmediata y la colangiografía intraoperatoria no resuelven la obstrucción urgente, y el drenaje percutáneo es una alternativa si la CPRE no es posible. Perla: la pentada de Reynolds indica colangitis grave.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Dolor HCD, fiebre, ictericia y coluria es colangitis: B (CPRE urgente) defendible, A (eco) si el paciente es estable. Explicación con frase ajena sobre bilirrubina."
+    },
+    {
+      "id": 69,
+      "question": "Hombre con diarrea disentérica, aftas bucales y antecedente de fístula perianal tratada. ¿Diagnóstico más probable?",
+      "options": [
+        "Colitis ulcerosa",
+        "Síndrome de intestino irritable",
+        "Colitis infecciosa por Shigella",
+        "Enfermedad de Crohn",
+        "Colitis isquémica"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Hombre con diarrea disentérica, aftas bucales y antecedente de fístula perianal: enfermedad de Crohn, que puede afectar cualquier segmento del tubo digestivo desde la boca hasta el ano y que se asocia a fístulas y enfermedad perianal. La colitis ulcerosa compromete solo colon y recto, sin fístulas, el intestino irritable no produce sangrado ni lesiones orales, la colitis infecciosa por Shigella es aguda y la colitis isquémica afecta a pacientes mayores con factores vasculares. Perla: la colonoscopia con biopsia muestra lesiones discontinuas y granulomas."
+    },
+    {
+      "id": 70,
+      "question": "Paciente con artritis reumatoide en tratamiento con AINEs, presenta melena. ¿Diagnóstico más probable?",
+      "options": [
+        "Cáncer gástrico",
+        "Úlcera gastroduodenal",
+        "Angiodisplasia gástrica",
+        "Esofagitis erosiva",
+        "Síndrome de Mallory-Weiss"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente con artritis reumatoide que usa AINEs de forma crónica y que presenta melena: el diagnóstico más probable es úlcera gastroduodenal por AINE, que inhibe la síntesis de prostaglandinas protectoras de la mucosa. El cáncer gástrico y la angiodisplasia pueden sangrar, pero no se asocian al antecedente descrito. La esofagitis erosiva es una causa de hemorragia digestiva alta menos frecuente y de sangrado leve, y el Mallory-Weiss sigue a vómitos intensos y produce hematemesis. Perla: el manejo incluye suspender AINEs, inhibidor de bomba de protones y endoscopía."
+    },
+    {
+      "id": 71,
+      "question": "Paciente con antecedente de úlcera gastroduodenal y anemia ferropénica. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Iniciar hierro oral y controlar hemograma",
+        "Solicitar estudio de deposiciones para sangre oculta",
+        "Biopsias gástricas y test de ureasa",
+        "Erradicar H. pylori empíricamente",
+        "Solicitar endoscopía digestiva alta"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Paciente con antecedente de úlcera gastroduodenal que presenta anemia ferropénica: hay que buscar una pérdida digestiva crónica y el estudio de elección es la endoscopía digestiva alta, que localiza la lesión, permite tomar biopsias y test de ureasa y eventualmente tratar. Dar solo hierro oral trata la consecuencia pero no la causa, la sangre oculta en deposiciones es menos sensible y no cambia la conducta, y la erradicación empírica de H. pylori no estudia si hay una lesión sangrante o maligna. Perla: si la endoscopía alta es normal se continúa con colonoscopia."
+    },
+    {
+      "id": 72,
+      "question": "Paciente con dolor en FII, febril y signo de Blumberg en FII. ¿Cuál es el examen de elección?",
+      "options": [
+        "Ecografía abdominal",
+        "Colonoscopía",
+        "TAC de abdomen y pelvis",
+        "Enema baritado",
+        "Laparoscopia diagnóstica"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente con dolor en fosa ilíaca izquierda, fiebre y signo de Blumberg tiene una diverticulitis aguda complicada con irritación peritoneal. El examen de elección es la TAC de abdomen y pelvis con contraste, que confirma la inflamación, evalúa complicaciones como absceso, perforación o fístula y orienta el manejo. La ecografía depende del operador y es menos sensible, la colonoscopía y el enema baritado están contraindicados en la fase aguda por riesgo de perforación, y la laparoscopía no es el estudio inicial. Perla: la colonoscopía se hace 6 a 8 semanas después para descartar neoplasia."
+    },
+    {
+      "id": 73,
+      "question": "Paciente con hipotiroidismo, diarrea acuosa de meses y palidez. ¿Diagnóstico más probable?",
+      "options": [
+        "Enfermedad celíaca",
+        "Colitis microscópica",
+        "Hipotiroidismo como causa directa de diarrea",
+        "Síndrome de intestino irritable",
+        "Gastroenteritis crónica eosinofílica"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente con hipotiroidismo (enfermedad autoinmune), diarrea crónica acuosa y palidez por anemia: enfermedad celíaca, que se asocia a otras enfermedades autoinmunes como la tiroiditis de Hashimoto y a malabsorción con déficit de hierro. El hipotiroidismo provoca constipación y no diarrea, la colitis microscópica afecta a mujeres mayores sin anemia ferropénica, el intestino irritable es un diagnóstico de exclusión sin anemia y la gastroenteritis eosinofílica es rara. Perla: se confirma con anticuerpos antitransglutaminasa IgA y biopsia duodenal."
+    },
+    {
+      "id": 74,
+      "question": "Paciente con diarrea disentérica y baja de peso. ¿Cuál es el examen de elección?",
+      "options": [
+        "Coprocultivo y coproparasitológico",
+        "TAC de abdomen con contraste",
+        "Tránsito de intestino delgado",
+        "Colonoscopía con biopsias",
+        "Cápsula endoscópica"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente con diarrea disentérica (con sangre) y baja de peso: es un cuadro crónico con signos de alarma, que debe orientar a enfermedad inflamatoria intestinal o neoplasia colorrectal. El examen de elección es la colonoscopía con biopsias, que permite ver la mucosa y obtener diagnóstico histológico. Los coprocultivos y el coproparasitológico buscan infecciones agudas, la TAC y el tránsito de intestino delgado son menos sensibles para lesiones mucosas del colon y la cápsula endoscópica estudia el intestino delgado. Perla: se descarta primero infección con coprocultivo antes de hacer la colonoscopía en cuadros agudos."
+    },
+    {
+      "id": 75,
+      "question": "Paciente con hemorragia digestiva masiva; colonoscopía muestra flujo activo de sangre fresca por válvula ileocecal. ¿Diagnóstico más probable?",
+      "options": [
+        "Hemorragia por angiodisplasia cecal",
+        "Divertículo de Meckel",
+        "Enfermedad de Crohn ileal complicada",
+        "Intususcepción íleo-cólica",
+        "Carcinoma de ciego sangrante"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Hemorragia digestiva baja masiva con flujo activo de sangre fresca que proviene desde la válvula ileocecal: el origen está en el intestino delgado distal, por lo que el diagnóstico más probable es un divertículo de Meckel, que contiene mucosa gástrica ectópica y sangra. La angiodisplasia cecal sangraría desde el ciego, no a través de la válvula, y el carcinoma de ciego produce sangrado crónico y anemia. La enfermedad de Crohn ileal causa sangrado de menor cuantía, y la intususcepción es de lactantes. Perla: el estudio con cintigrafía con tecnecio-99m detecta mucosa gástrica ectópica.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Sangre por válvula ileocecal sin edad: Meckel (joven) vs angiodisplasia/cáncer (mayor), reconstrucción derivada de Dic 2022 P40."
+    },
+    {
+      "id": 76,
+      "question": "Paciente con diarrea disentérica aguda y panel gastrointestinal positivo para Campylobacter. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Ciprofloxacino oral por 3 días",
+        "Metronidazol oral por 7 días",
+        "Cotrimoxazol oral por 5 días",
+        "Amoxicilina oral por 7 días",
+        "Azitromicina vía oral"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Diarrea disentérica aguda con Campylobacter confirmado: el tratamiento antibiótico de elección en los casos que lo requieren es azitromicina oral, porque las quinolonas tienen alta tasa de resistencia en Campylobacter. El metronidazol se emplea en amebiasis y giardiasis, el cotrimoxazol y la amoxicilina no son eficaces por resistencia, y el ciprofloxacino ya no es de primera línea. Perla: muchos casos son autolimitados y sólo requieren hidratación, el antibiótico se reserva para cuadros graves, disentéricos, prolongados o en inmunosuprimidos."
+    },
+    {
+      "id": 77,
+      "question": "Niño con quemadura en palmas y dedos, eritema importante y ampollas, inquieto e irritable en urgencias. ¿Cuál es la conducta inicial?",
+      "options": [
+        "Aplicar apósitos de plata y hospitalizar",
+        "Enfriar con agua fría y cubrir con gasa estéril",
+        "Indicar analgesia endovenosa",
+        "Hospitalizar para manejo de quemaduras",
+        "Debridación bajo anestesia general inmediata"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Niño con quemadura en palmas y dedos, eritema importante y ampollas, inquieto e irritable: es una quemadura de segundo grado en zona especial por compromiso funcional, y el dolor intenso es el problema inmediato. La conducta inicial es analgesia adecuada, endovenosa, junto con enfriar la zona y cubrirla de forma estéril, y luego evaluar hospitalización por tratarse de manos. Los apósitos de plata y la hospitalización vienen después del control del dolor, y la debridación bajo anestesia general inmediata no corresponde en la urgencia inicial. Perla: las quemaduras de manos, cara, pies y genitales siempre se derivan a centro especializado."
+    },
+    {
+      "id": 78,
+      "question": "Paciente con daño hepático crónico, sopor, fiebre, ictericia y ascitis a tensión. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Estudio de líquido ascítico (paracentesis diagnóstica)",
+        "Iniciar antibiótico de amplio espectro empírico",
+        "Hospitalizar y tratar encefalopatía hepática",
+        "TAC de abdomen urgente",
+        "Transfundir y corregir coagulación"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente cirrótico con ascitis a tensión, fiebre, sopor e ictericia: debe descartarse peritonitis bacteriana espontánea, y el paso inicial es la paracentesis diagnóstica con estudio del líquido ascítico (recuento de polimorfonucleares mayor de 250 por mm3, cultivo). El resultado define el tratamiento antibiótico con cefalosporina de tercera generación más albúmina. Iniciar antibiótico de amplio espectro sin diagnóstico es prematuro, la encefalopatía hepática suele ser desencadenada por la infección y la TAC y las transfusiones no son la conducta inicial. Perla: la paracentesis es segura incluso con coagulopatía."
+    },
+    {
+      "id": 79,
+      "question": "Paciente con cirrosis hepática y dos lesiones hepáticas hipoecogénicas de 2 cm heterogéneas en ecografía. ¿Diagnóstico más probable?",
+      "options": [
+        "Metástasis hepáticas",
+        "Absceso hepático piógeno",
+        "Hemangioma hepático",
+        "Carcinoma hepatocelular",
+        "Colangiocarcinoma intrahepático"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente con cirrosis hepática y lesiones hepáticas focales hipoecogénicas y heterogéneas de 2 cm: carcinoma hepatocelular, la neoplasia primaria más frecuente en el hígado cirrótico. Las lesiones heterogéneas en un hígado con cirrosis deben considerarse HCC hasta demostrar lo contrario. Las metástasis son más frecuentes en hígado sano, el absceso piógeno cursa con fiebre y dolor, el hemangioma es hiperecogénico y bien definido y el colangiocarcinoma es menos frecuente. Perla: el diagnóstico se hace por imágenes (TAC o RM trifásica) con realce arterial y lavado venoso, sin necesidad de biopsia."
+    },
+    {
+      "id": 80,
+      "question": "Adulto joven con masa blanda palpable entre el mentón y el cartílago tiroides. ¿Diagnóstico más probable?",
+      "options": [
+        "Adenoma tiroideo",
+        "Quiste tirogloso",
+        "Quiste branquial",
+        "Linfadenitis cervical",
+        "Lipoma cervical"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Masa blanda en la línea media del cuello, entre el mentón y el cartílago tiroides, en un adulto joven: quiste tirogloso, remanente del conducto tirogloso que asciende con la protrusión de la lengua y la deglución. El quiste branquial es lateral, anterior al músculo esternocleidomastoideo, el adenoma tiroideo se localiza en el tiroides, la linfadenitis es dolorosa y asociada a infección y el lipoma es una masa subcutánea que no se mueve con la deglución. Perla: el tratamiento es la cirugía de Sistrunk, que incluye el cuerpo del hueso hioides."
+    },
+    {
+      "id": 81,
+      "question": "Paciente con HTA en tratamiento triple (enalapril, amlodipino e hidroclorotiazida) con presiones elevadas persistentes. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Aumentar dosis de enalapril al máximo",
+        "Agregar beta-bloqueador oral",
+        "Suspender hidroclorotiazida y agregar furosemida",
+        "Derivar a nefrología de urgencia",
+        "Agregar espironolactona e iniciar estudio de HTA secundaria"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Hipertensión que persiste elevada con tres fármacos de clases diferentes, incluido un diurético, a dosis adecuadas: hipertensión resistente. La conducta es agregar espironolactona, que es el cuarto fármaco con mejor evidencia, e iniciar el estudio de causas secundarias, como hiperaldosteronismo, apnea del sueño, estenosis de arterias renales y enfermedad renal. Aumentar el enalapril al máximo o agregar un betabloqueador es menos eficaz, cambiar la hidroclorotiazida por furosemida se hace en insuficiencia renal y no hay una urgencia que justifique derivar a nefrología de inmediato. Perla: se debe confirmar adherencia y descartar efecto de bata blanca."
+    },
+    {
+      "id": 82,
+      "question": "Paciente con HTA de difícil control, cefalea, palpitaciones y lesión suprarrenal derecha de 5 cm en TAC. ¿Diagnóstico más probable?",
+      "options": [
+        "Adenoma suprarrenal productor de aldosterona",
+        "Carcinoma suprarrenal",
+        "Feocromocitoma",
+        "Quiste suprarrenal simple",
+        "Hiperplasia suprarrenal nodular"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente con hipertensión de difícil control, cefalea, palpitaciones y una masa suprarrenal de 5 cm: feocromocitoma, tumor de células cromafines que secreta catecolaminas, con la tríada de cefalea, palpitaciones y sudoración. Un adenoma productor de aldosterona causa hipertensión con hipokalemia, pero suele ser pequeño y no da palpitaciones. El carcinoma suprarrenal es raro, el quiste simple es asintomático y la hiperplasia nodular es multinodular y bilateral. Perla: se confirma con metanefrinas plasmáticas o urinarias, y antes de la cirugía se bloquean primero los receptores alfa."
+    },
+    {
+      "id": 83,
+      "question": "Paciente con HTA de difícil control, creatinina levemente elevada e hiperkalemia. ¿Cuál es el estudio a solicitar?",
+      "options": [
+        "Ecografía Doppler de arterias renales",
+        "Renograma isotópico con captopril",
+        "Arteriografía renal selectiva",
+        "AngioTAC renal",
+        "Biopsia renal"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente con hipertensión de difícil control, creatinina levemente elevada: sospecha de hipertensión renovascular por estenosis de arterias renales, y el estudio de elección inicial es la ecografía Doppler de arterias renales, no invasiva y accesible. El renograma con captopril y la angioTAC renal son alternativas posteriores, la arteriografía renal es el método de referencia pero invasivo, y la biopsia renal no está indicada. Perla: la estenosis puede ser aterosclerótica en mayores o por displasia fibromuscular en mujeres jóvenes, y los IECA pueden empeorar la función renal en estenosis bilateral."
+    },
+    {
+      "id": 84,
+      "question": "Diabético con nefropatía, HTA reciente, creatinina 1,5 mg/dL y proteinuria. ¿Cuál es el tratamiento de elección?",
+      "options": [
+        "Amlodipino",
+        "Atenolol",
+        "Hidroclorotiazida",
+        "Enalapril",
+        "Losartán"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente diabético con nefropatía, hipertensión y proteinuria: el tratamiento de elección son los inhibidores de la enzima convertidora de angiotensina, como enalapril, porque reducen la proteinuria, enlentecen la progresión de la enfermedad renal y protegen el riesgo cardiovascular. Los ARA II, como losartán, son una alternativa en intolerancia al IECA por tos. Amlodipino, atenolol e hidroclorotiazida no ofrecen nefroprotección equivalente. Perla: se debe controlar creatinina y potasio al iniciar IECA, y no combinarlo con un ARA II."
+    },
+    {
+      "id": 85,
+      "question": "Paciente con HTA en triple terapia (IECA, amlodipino, HCTZ), con edema en extremidades inferiores y presión 120/70. ¿Cuál es la conducta?",
+      "options": [
+        "Agregar furosemida oral",
+        "Suspender amlodipino",
+        "Reducir dosis de IECA",
+        "Agregar espironolactona",
+        "Derivar a cardiología por insuficiencia cardíaca"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente con hipertensión en triple terapia que presenta edema de extremidades inferiores con presión controlada en 120/70: el edema bilateral de los tobillos es un efecto adverso frecuente del amlodipino, dependiente de la dosis, por vasodilatación arteriolar. Con presión óptima, la conducta es suspender el amlodipino o reducir su dosis, no agregar diuréticos que no tratan la causa. Los diuréticos no son eficaces para este edema, el IECA no lo causa y no hay datos de insuficiencia cardíaca que justifiquen derivar a cardiología. Perla: asociar un IECA puede reducir el edema por amlodipino."
+    },
+    {
+      "id": 86,
+      "question": "Adulto mayor hipertenso con cardiopatía coronaria, en tratamiento con carvedilol, atorvastatina e HCTZ, presiones elevadas con función renal y potasio normales. ¿Cuál es el tratamiento de elección?",
+      "options": [
+        "Amlodipino",
+        "Hidralazina",
+        "Metildopa",
+        "Nifedipino de liberación prolongada",
+        "Losartán"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Adulto mayor hipertenso con cardiopatía coronaria que ya usa un betabloqueador (carvedilol) y un diurético tiazídico, con presión aún elevada y función renal y potasio normales: el siguiente fármaco debe ser un inhibidor del sistema renina-angiotensina, como el losartán, que además ofrece protección cardiovascular. La hidralazina y la metildopa no son de elección por menor evidencia, y el nifedipino y el amlodipino son alternativas, pero en cardiopatía coronaria se prefiere IECA o ARA II. Perla: hay que controlar creatinina y potasio al iniciarlo."
+    },
+    {
+      "id": 87,
+      "question": "Paciente con infecciones respiratorias recurrentes y expectoración matinal de 200 mL al día. ¿Cuál es el examen de elección para el estudio?",
+      "options": [
+        "Broncoscopía con lavado broncoalveolar",
+        "Espirometría con test de reversibilidad",
+        "TAC de tórax de alta resolución",
+        "Radiografía de tórax seriada",
+        "Cultivo de esputo"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente con infecciones respiratorias recurrentes y expectoración matinal abundante (200 mL al día), que sugiere bronquiectasias. El examen de elección para confirmar el diagnóstico es la TAC de tórax de alta resolución, que muestra dilatación bronquial con signo del anillo de sello. La radiografía puede ser normal o poco específica, la espirometría evalúa la función pulmonar pero no confirma bronquiectasias, el cultivo de esputo identifica el germen y la broncoscopía se reserva para casos seleccionados. Perla: los agentes más frecuentes en colonización son Pseudomonas y Haemophilus."
+    },
+    {
+      "id": 88,
+      "question": "Paciente con expectoración hemoptoica y eliminación de contenido 'en uvas'. Radiografía con imagen compatible. ¿Diagnóstico más probable?",
+      "options": [
+        "Quiste hidatídico pulmonar",
+        "Absceso pulmonar",
+        "Bronquiectasias",
+        "Cáncer pulmonar cavitado",
+        "Aspergilosis pulmonar invasiva"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente con expectoración hemoptoica y eliminación de contenido en forma de uvas (membranas de hidátides) con imagen radiológica compatible: quiste hidatídico pulmonar roto hacia un bronquio, causado por Echinococcus granulosus, enfermedad endémica en Chile. El absceso pulmonar y el cáncer cavitado no expulsan membranas, las bronquiectasias dan expectoración purulenta y la aspergilosis invasiva ocurre en inmunosuprimidos. Perla: la rotura puede causar anafilaxia, y el tratamiento es cirugía más albendazol."
+    },
+    {
+      "id": 89,
+      "question": "Trabajador de la minería, fumador leve, con disnea, sibilancias, hiperinsuflación y espirometría obstructiva no reversible. ¿Diagnóstico más probable?",
+      "options": [
+        "EPOC por tabaquismo",
+        "Asma ocupacional",
+        "Fibrosis pulmonar idiopática",
+        "Silicosis pulmonar",
+        "Neumoconiosis por carbón (antracosis)"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Trabajador de la minería con exposición a polvo de sílice que presenta disnea, sibilancias y compromiso pulmonar crónico: silicosis, la neumoconiosis más frecuente en mineros del cobre y otros metales, que puede cursar con patrón obstructivo por bronquitis crónica asociada. Aunque fume levemente, el tabaquismo leve no basta para explicar el cuadro, por lo que debe considerarse la exposición ocupacional. La neumoconiosis del carbón se da en mineros del carbón, el asma ocupacional es reversible, y la fibrosis pulmonar idiopática produce un patrón restrictivo. Perla: la silicosis aumenta el riesgo de tuberculosis y de cáncer pulmonar.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Minero: silicosis y antracosis son ambas plausibles, obstruccion no reversible sugiere EPOC, explicacion ajena"
+    },
+    {
+      "id": 90,
+      "question": "Paciente fumador con baja de peso, hemoptisis ocasional y dolor costal. Radiografía con masa pulmonar. ¿Diagnóstico más probable?",
+      "options": [
+        "Tuberculosis pulmonar cavitada",
+        "Cáncer pulmonar",
+        "Absceso pulmonar",
+        "Sarcoidosis pulmonar",
+        "Linfoma pulmonar primario"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente fumador con baja de peso, hemoptisis ocasional, dolor costal y una masa pulmonar en la radiografía: cáncer pulmonar hasta demostrar lo contrario. El tabaquismo es el principal factor de riesgo y el cuadro de síntomas constitucionales con masa lo hace el diagnóstico más probable. La tuberculosis cavitada cursa con fiebre y sudoración, el absceso con fiebre y expectoración fétida, la sarcoidosis con adenopatías hiliares bilaterales y el linfoma pulmonar primario es poco frecuente. Perla: se confirma con TAC y biopsia, y se estadifica con PET-CT."
+    },
+    {
+      "id": 91,
+      "question": "Paciente con VIH sin TARV, fiebre, baja de peso, hemoptisis, baciloscopías negativas y cultivo MGIT positivo. ¿Cuál es la conducta?",
+      "options": [
+        "Iniciar TARV e investigar otras infecciones oportunistas",
+        "Solicitar broncoscopía y biopsia transbronquial",
+        "Iniciar profilaxis con isoniazida y observar",
+        "Repetir baciloscopías y esperar resultado de cultivo",
+        "Iniciar tratamiento estándar para tuberculosis"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Paciente con VIH sin tratamiento antirretroviral que presenta fiebre, baja de peso y hemoptisis, con baciloscopías negativas pero cultivo positivo para Mycobacterium tuberculosis: tiene tuberculosis activa confirmada. La baciloscopía es poco sensible en VIH, y el cultivo positivo confirma el diagnóstico, por lo que se debe iniciar tratamiento estándar antituberculoso de inmediato. No corresponde esperar, repetir exámenes ni dar sólo profilaxis. El TARV se inicia dentro de las primeras semanas después, para evitar interacciones y síndrome de reconstitución inmune. Perla: en VIH con tuberculosis, el TARV se inicia en las primeras 2 semanas si el CD4 es bajo."
+    },
+    {
+      "id": 92,
+      "question": "Paciente enflaquecido, febril, con hemoptisis y baciloscopías negativas. ¿Cuál es el examen más adecuado para continuar el estudio?",
+      "options": [
+        "Cultivo en medio Löwenstein-Jensen",
+        "Broncoscopía con lavado broncoalveolar",
+        "PCR para Mycobacterium tuberculosis",
+        "Adenosina deaminasa (ADA) en esputo",
+        "Biopsia pulmonar por toracoscopía"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente enflaquecido, febril y con hemoptisis y baciloscopías negativas: persiste la sospecha de tuberculosis pulmonar, que se diagnostica en baciloscopías negativas con métodos más sensibles. El examen siguiente es la PCR para Mycobacterium tuberculosis (por ejemplo Xpert MTB/RIF), que detecta el bacilo con mayor sensibilidad y rapidez, y además informa resistencia a rifampicina. El cultivo en Löwenstein-Jensen es sensible pero tarda semanas, la broncoscopía es invasiva y se reserva para fracaso de esputo, el ADA se mide en líquidos pleurales y no en esputo, y la biopsia por toracoscopía es excesiva. Perla: el cultivo sigue siendo el estándar para confirmar.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Con BK negativa PCR vs cultivo es discutible segun norma, enunciado resumido y explicacion generica"
+    },
+    {
+      "id": 93,
+      "question": "Paciente usuario de amiodarona con disnea progresiva y tos; radiografía con infiltrados bilaterales. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Suspender amiodarona",
+        "Iniciar corticoides sistémicos",
+        "Agregar antibiótico de amplio espectro",
+        "Solicitar broncoscopía diagnóstica",
+        "Aumentar dosis de amiodarona y agregar corticoide"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente usuario de amiodarona con disnea progresiva, tos e infiltrados bilaterales: toxicidad pulmonar por amiodarona, que puede presentarse como neumonitis intersticial. La conducta fundamental es suspender el fármaco, y se evalúa agregar corticoides si el cuadro es grave. Aumentar la dosis empeoraría el daño, no hay base para un antibiótico de amplio espectro sin datos de infección y la broncoscopía no es imprescindible para el diagnóstico. Perla: además de pulmón, la amiodarona afecta tiroides, hígado y córnea."
+    },
+    {
+      "id": 94,
+      "question": "Paciente con dolor articular en MCF e IFP, con rigidez matinal importante. ¿Cuál es el examen específico a solicitar?",
+      "options": [
+        "Factor reumatoide (IgM)",
+        "ANA y anti-DNA doble cadena",
+        "Ácido úrico sérico",
+        "Anticuerpos anti-CCP",
+        "HLA-B27"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente con dolor en articulaciones metacarpofalángicas e interfalángicas proximales y rigidez matinal importante: artritis reumatoide. El examen más específico es el anticuerpo anti-CCP (péptido citrulinado cíclico), con especificidad mayor de 90% y valor pronóstico. El factor reumatoide es más sensible pero menos específico, ya que se eleva en otras enfermedades, los ANA y anti-DNA corresponden a lupus, el ácido úrico a gota y el HLA-B27 a espondiloartropatías. Perla: la presencia de anti-CCP indica enfermedad erosiva más agresiva."
+    },
+    {
+      "id": 95,
+      "question": "Paciente con artralgias en IFD e IFP, rigidez matinal de 3-5 minutos, dolor que aumenta con actividad. Radiografía: disminución de espacio articular, esclerosis subcondral y osteofitos. ¿Diagnóstico?",
+      "options": [
+        "Artritis reumatoide",
+        "Artrosis",
+        "Artritis psoriásica",
+        "Artritis gotosa crónica",
+        "Espondilitis anquilosante"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente con dolor en articulaciones interfalángicas distales y proximales, con rigidez matinal breve de 3 a 5 minutos, dolor que aumenta con la actividad y una radiografía con disminución del espacio articular, esclerosis subcondral y osteofitos: artrosis. La rigidez matinal corta (menos de 30 minutos) distingue la artrosis de la artritis reumatoide, que dura más de una hora y respeta las interfalángicas distales. La artritis psoriásica y la gotosa dan erosiones y tofos, y la espondilitis anquilosante compromete la columna. Perla: los nódulos de Heberden y Bouchard son típicos."
+    },
+    {
+      "id": 96,
+      "question": "Paciente con varios episodios de artritis de rodilla; punción muestra cristales de pirofosfato de calcio intracelulares. ¿Tratamiento para prevenir nuevas crisis?",
+      "options": [
+        "AINES a demanda",
+        "Alopurinol",
+        "Metotrexato oral semanal",
+        "Infiltración con corticoides",
+        "Colchicina profiláctica"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Paciente con crisis recurrentes de artritis en la rodilla y cristales de pirofosfato de calcio: pseudogota o enfermedad por depósito de cristales de pirofosfato. Para prevenir nuevas crisis se utiliza colchicina en dosis bajas diarias. Los AINEs a demanda y las infiltraciones tratan las crisis agudas pero no las previenen, el alopurinol baja el ácido úrico y es útil en gota, no en condrocalcinosis, y el metotrexato se reserva para casos refractarios. Perla: en crisis aguda se usan AINEs, colchicina o infiltración con corticoide, y debe buscarse una causa asociada como hemocromatosis o hiperparatiroidismo."
+    },
+    {
+      "id": 97,
+      "question": "Paciente con parestesias nocturnas en una mano que ceden al sacudir las manos. ¿Diagnóstico más probable?",
+      "options": [
+        "Neuropatía cubital",
+        "Síndrome de Raynaud",
+        "Síndrome del túnel carpiano",
+        "Radiculopatía C6",
+        "Polineuropatía diabética"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente con parestesias nocturnas en una mano que ceden al sacudirla: síndrome del túnel carpiano por compresión del nervio mediano en el canal carpiano, que genera parestesias en los tres primeros dedos y que despierta de noche. La neuropatía cubital afecta el cuarto y quinto dedo, el síndrome de Raynaud cursa con cambios de color por frío, la radiculopatía C6 produce dolor cervical irradiado y la polineuropatía diabética es simétrica, distal y en guante y calcetín. Perla: los signos de Tinel y Phalen apoyan el diagnóstico y el tratamiento inicial es férula nocturna."
+    },
+    {
+      "id": 98,
+      "question": "Paciente con psoriasis, disminución de agudeza visual, ojo rojo profundo y fotofobia importante. ¿Diagnóstico más probable?",
+      "options": [
+        "Uveítis anterior aguda",
+        "Epiescleritis",
+        "Glaucoma agudo de ángulo cerrado",
+        "Conjuntivitis bacteriana aguda",
+        "Queratitis herpética"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente con psoriasis que presenta baja de agudeza visual, ojo rojo profundo (inyección ciliar) y fotofobia importante: uveítis anterior aguda, asociada a enfermedades como las espondiloartropatías y la artritis psoriásica. La epiescleritis es más leve y sin pérdida visual, el glaucoma agudo cursa con dolor intenso, pupila en media midriasis y halos, la conjuntivitis bacteriana tiene secreción y no afecta la visión y la queratitis herpética produce lesión dendrítica en la córnea. Perla: el tratamiento es con corticoides tópicos y midriáticos."
+    },
+    {
+      "id": 99,
+      "question": "Paciente hipertenso con dificultad para la lectura y visión deformada de objetos pese a lentes recientes. ¿Diagnóstico más probable?",
+      "options": [
+        "Retinopatía hipertensiva",
+        "Oclusión de vena central de la retina",
+        "Neuropatía óptica isquémica anterior",
+        "Degeneración macular relacionada con la edad (DMRE)",
+        "Catarata nuclear"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente hipertenso con dificultad para leer y visión deformada de los objetos (metamorfopsia) pese a lentes recientes: degeneración macular relacionada con la edad, que compromete la visión central. La metamorfopsia y el escotoma central son característicos de la patología macular. La retinopatía hipertensiva produce alteraciones vasculares y suele ser asintomática, la oclusión de la vena central de la retina causa pérdida visual súbita, la neuropatía óptica isquémica da pérdida de campo visual y la catarata nuclear provoca visión borrosa y miopización. Perla: la forma húmeda se trata con antiangiogénicos intravítreos y se vigila con la rejilla de Amsler."
+    },
+    {
+      "id": 100,
+      "question": "Paciente con cálculo de 4 mm en uréter, hidroureteronefrosis, orina inflamatoria y fiebre. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Litotripsia extracorpórea de urgencia",
+        "Instalar catéter doble jota",
+        "Manejo ambulatorio con hidratación y analgesia",
+        "Antibiótico oral y control en 48 horas",
+        "Nefrolitotomía percutánea"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Cólico renal por un cálculo pequeño de 4 mm que se acompaña de hidroureteronefrosis, orina inflamatoria y fiebre es una uropatía obstructiva infectada, una urgencia urológica con riesgo de urosepsis. El manejo consiste en descomprimir la vía urinaria con catéter doble jota o nefrostomía, junto con antibióticos. La litotripsia, la nefrolitotomía y cualquier procedimiento para resolver el cálculo se hacen después, cuando la infección está controlada. El manejo ambulatorio o con antibiótico oral y control a las 48 horas es inseguro, porque la obstrucción persiste. Perla: cálculo obstructivo con fiebre es drenaje urgente."
+    },
+    {
+      "id": 101,
+      "question": "Paciente con litiasis a repetición, orina inflamatoria y cristales de fosfato magnesio amónico con litiasis coraliforme. ¿Qué microorganismo crecerá en el urocultivo?",
+      "options": [
+        "Escherichia coli",
+        "Klebsiella pneumoniae",
+        "Pseudomonas aeruginosa",
+        "Staphylococcus saprophyticus",
+        "Proteus mirabilis"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Litiasis coraliforme con cristales de fosfato amónico magnésico (estruvita) es la litiasis infecciosa, producida por bacterias que poseen ureasa, que alcalinizan la orina y precipitan estruvita. El germen clásico es Proteus mirabilis. Escherichia coli y Klebsiella (esta última a veces con algo de ureasa) y Pseudomonas no son los agentes típicos, y Staphylococcus saprophyticus causa cistitis en mujeres jóvenes. Perla: el pH urinario es alcalino y el tratamiento requiere eliminar todo el cálculo, además de antibióticos."
+    },
+    {
+      "id": 102,
+      "question": "Paciente institucionalizado con Alzheimer, postrado, con sonda vesical cambiada hace 2 semanas, urocultivo con E. coli multisensible asintomática. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Tratar con ciprofloxacino oral por 7 días",
+        "Cambiar la sonda y tratar 3 días",
+        "Mantener observación sin tratar",
+        "Tratar con nitrofurantoína oral por 5 días",
+        "Hospitalizar para antibiótico endovenoso"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente institucionalizado, postrado, con sonda vesical y urocultivo con E. coli sin síntomas urinarios ni fiebre: bacteriuria asintomática, que no se trata, ni siquiera en pacientes con sonda. Tratar sólo favorece resistencia, efectos adversos e infecciones por gérmenes más resistentes. La indicación de tratamiento se reserva para embarazadas y para procedimientos urológicos con sangrado mucoso. Por eso no corresponde ciprofloxacino, nitrofurantoína, cambio de sonda con antibiótico ni hospitalización. Perla: se trata sólo si aparecen síntomas o signos de infección sistémica."
+    },
+    {
+      "id": 103,
+      "question": "Paciente de 83 años con APE 10, adenocarcinoma de próstata Gleason 3+3 en 0,3% de la muestra, estudio de diseminación negativo. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Vigilancia activa con control en 3 meses",
+        "Prostatectomía radical",
+        "Radioterapia de haz externo",
+        "Braquiterapia prostática",
+        "Deprivación androgénica"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Hombre de 83 años con adenocarcinoma de próstata de bajo riesgo: Gleason 3+3, solo 0,3% de la muestra comprometido, APE 10 y estudio de diseminación negativo. Por su baja agresividad y su limitada expectativa de vida, el manejo adecuado es la vigilancia activa, con controles periódicos de APE, tacto y eventual nueva biopsia. La prostatectomía, la radioterapia, la braquiterapia y la deprivación androgénica tienen morbilidad (incontinencia, disfunción eréctil, efectos metabólicos) sin beneficio claro en este contexto. Perla: el riesgo de morir de cáncer de próstata en bajo riesgo es menor que el de otras causas."
+    },
+    {
+      "id": 104,
+      "question": "Adulto mayor con astenia, anemia, trombocitopenia, leucopenia, LDH elevada y VCM 123. ¿Diagnóstico más probable?",
+      "options": [
+        "Leucemia aguda",
+        "Síndrome mielodisplásico",
+        "Anemia aplásica",
+        "Anemia megaloblástica",
+        "Linfoma no Hodgkin con compromiso medular"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Adulto mayor con astenia, anemia con VCM de 123 (macrocitosis marcada), leucopenia y trombocitopenia, junto con LDH elevada por eritropoyesis ineficaz y destrucción intramedular: anemia megaloblástica, por déficit de vitamina B12 o folato. La pancitopenia con macrocitosis y LDH muy alta es típica. La leucemia aguda se acompaña de blastos, la anemia aplásica es normocítica con médula vacía, el mielodisplásico es posible pero con LDH menos elevada y el linfoma con compromiso medular no da macrocitosis marcada. Perla: se confirma con B12, folato y frotis con hipersegmentación de neutrófilos."
+    },
+    {
+      "id": 105,
+      "question": "Paciente con cáncer de próstata y calcio de 14 mg/dL. ¿Cuál es la conducta inicial más adecuada?",
+      "options": [
+        "Bifosfonatos endovenosos (ácido zoledrónico)",
+        "Suero fisiológico endovenoso (hidratación agresiva)",
+        "Calcitonina intranasal",
+        "Prednisona oral 40 mg/día",
+        "Diálisis de urgencia"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente con cáncer de próstata y calcio de 14 mg/dL: hipercalcemia maligna moderada a grave, que provoca deshidratación por diuresis osmótica. La conducta inicial es la hidratación agresiva con suero fisiológico endovenoso, que restaura el volumen y favorece la calciuresis. Los bifosfonatos, como el ácido zoledrónico, se inician luego, pues tardan 2 a 4 días en actuar. La calcitonina es de acción rápida pero transitoria, los corticoides se usan en linfomas y mieloma y la diálisis se reserva para casos refractarios con insuficiencia renal. Perla: los diuréticos de asa sólo se usan si hay sobrecarga de volumen."
+    },
+    {
+      "id": 106,
+      "question": "Paciente con leucocitosis, 80% blastos linfoides, hiperuricemia, hipocalcemia y fósforo límite alto. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Quimioterapia de inducción inmediata",
+        "Rasburicasa e iniciar quimioterapia",
+        "Transfusión de glóbulos rojos y plaquetas",
+        "Hemodiálisis urgente",
+        "Suero fisiológico endovenoso y alopurinol (prevención de síndrome de lisis tumoral)"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Leucemia linfoblástica con hiperleucocitosis, hiperuricemia, hipocalcemia y fósforo en el límite alto: ya hay datos de síndrome de lisis tumoral, antes incluso de iniciar quimioterapia. La conducta es prevenir y tratar con hidratación endovenosa vigorosa y reductores de ácido úrico, como alopurinol, y monitorizar electrolitos antes de la quimioterapia. Iniciar la quimioterapia de inmediato agravaría la lisis, la transfusión y la diálisis no son el manejo inicial, y la rasburicasa se reserva para alto riesgo o hiperuricemia grave. Perla: la hiperkalemia es la complicación más peligrosa del síndrome de lisis."
+    },
+    {
+      "id": 107,
+      "question": "Paciente con bradicardia de 30 lpm e hiperkalemia de 8,3 mEq/L. ¿Cuál es la conducta inicial más adecuada?",
+      "options": [
+        "Bicarbonato de sodio endovenoso",
+        "Insulina + glucosa endovenosa",
+        "Gluconato de calcio endovenoso",
+        "Kayexalate oral",
+        "Hemodiálisis de urgencia"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente con bradicardia de 30 lpm e hiperkalemia de 8,3 mEq/L tiene hiperkalemia grave con manifestaciones cardíacas. La primera medida es el gluconato de calcio endovenoso, que estabiliza la membrana del miocardio y protege de arritmias en minutos, aunque no baja el potasio. Luego se usan insulina con glucosa y bicarbonato para desplazar el potasio al intracelular, y la resina de intercambio (kayexalate) y la hemodiálisis para eliminarlo. Perla: el electrocardiograma muestra ondas T altas, ensanchamiento del QRS y, finalmente, patrón sinusoidal."
+    },
+    {
+      "id": 108,
+      "question": "Paciente encontrada en el baño con compromiso de conciencia y calefont apagado, saturación O2 normal en urgencias. ¿Cuál es el examen de elección?",
+      "options": [
+        "Carboxihemoglobina",
+        "Gases arteriales convencionales",
+        "TAC de cerebro sin contraste",
+        "Niveles de cianuro en sangre",
+        "Hemograma y electrolitos"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente encontrada en el baño con calefón y compromiso de conciencia: intoxicación por monóxido de carbono, que se produce por combustión incompleta en artefactos a gas en ambientes cerrados. La saturación normal por oximetría de pulso es engañosa, porque la carboxihemoglobina se lee como oxihemoglobina. Por eso el examen de elección es medir carboxihemoglobina en sangre (cooximetría). La gasometría convencional no la detecta, el cianuro se considera en incendios, y la TAC y el hemograma no son diagnósticos. Perla: el tratamiento es oxígeno al 100% y, en casos graves, oxígeno hiperbárico."
+    },
+    {
+      "id": 109,
+      "question": "Paciente en tratamiento con flufenazina, presenta alteración de conciencia, fiebre, rigidez de extremidades y taquicardia. ¿Diagnóstico más probable?",
+      "options": [
+        "Hipertermia maligna anestésica",
+        "Síndrome serotoninérgico",
+        "Crisis distónica aguda",
+        "Síndrome neuroléptico maligno",
+        "Encefalitis autoinmune"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente en tratamiento con flufenazina, un antipsicótico típico, que presenta alteración de conciencia, fiebre, rigidez muscular y taquicardia: síndrome neuroléptico maligno, una reacción idiosincrática grave a antagonistas dopaminérgicos. El síndrome serotoninérgico se asocia a ISRS e inhibidores de MAO y cursa con clonus e hiperreflexia, la hipertermia maligna ocurre con anestésicos inhalatorios, la crisis distónica no tiene fiebre ni compromiso autonómico y la encefalitis autoinmune no se vincula al fármaco. Perla: el tratamiento es suspender el neuroléptico, medidas de soporte y dantroleno o bromocriptina."
+    },
+    {
+      "id": 110,
+      "question": "Paciente con tiroidectomía total e hipoparatiroidismo, presenta debilidad, parestesias y signo de Chvostek positivo. ¿Cuál es el tratamiento inicial?",
+      "options": [
+        "Calcitriol oral más calcio oral",
+        "Gluconato de calcio endovenoso",
+        "Carbonato de calcio 1 g oral",
+        "PTH recombinante subcutáneo",
+        "Terlipresina endovenosa"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente con tiroidectomía total e hipoparatiroidismo que presenta debilidad, parestesias y signo de Chvostek: hipocalcemia sintomática, con tetania incipiente. El tratamiento inicial es gluconato de calcio endovenoso, que corrige rápidamente la calcemia y previene espasmo laríngeo y convulsiones. El calcio y calcitriol por vía oral son el tratamiento de mantención, la PTH recombinante se usa en casos refractarios y la terlipresina no tiene lugar. Perla: se debe monitorizar el electrocardiograma por prolongación del QT."
+    },
+    {
+      "id": 111,
+      "question": "Hombre joven con rinorrea serosa, congestión nasal y descarga posterior. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Corticoide intranasal",
+        "Descongestionantes tópicos nasales (oximetazolina)",
+        "Amoxicilina oral por 7 días",
+        "Solución salina hipertónica nasal",
+        "Antihistamínicos vía oral"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Hombre joven con rinorrea serosa, congestión nasal y descarga posterior: rinitis alérgica. Los antihistamínicos orales son tratamiento de primera línea en el control de los síntomas, con buena respuesta de la rinorrea, el prurito y los estornudos. Los corticoides intranasales son de elección si predomina la congestión o los síntomas son persistentes o moderados a graves. Los descongestionantes tópicos como oximetazolina producen efecto rebote si se usan más de 3 a 5 días, la amoxicilina no tiene indicación sin signos de bacteria y la solución salina hipertónica es sólo coadyuvante. Perla: se debe evitar el alérgeno.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: Rinorrea serosa con congestión nasal y descarga posterior: en rinitis alérgica el corticoide intranasal es de primera línea, la clave antihistamínico solo vale si el cuadro es de resfrío/rinitis leve"
+    },
+    {
+      "id": 112,
+      "question": "Adulto que consulta por lesión pruriginosa de 3 meses en párpado inferior que aumentó de volumen. ¿Diagnóstico más probable?",
+      "options": [
+        "Chalazión crónico",
+        "Orzuelo interno",
+        "Carcinoma basocelular",
+        "Carcinoma espinocelular",
+        "Melanoma ocular"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Adulto con lesión de párpado inferior de varios meses de evolución que crece, la zona más frecuente de este cáncer por exposición solar: carcinoma basocelular, el tumor palpebral maligno más común. Se presenta como nódulo perlado con telangiectasias, a veces ulcerado y pruriginoso. El chalazión y el orzuelo son lesiones inflamatorias, el chalazión es indoloro y se resuelve y el orzuelo es doloroso y agudo. El carcinoma espinocelular y el melanoma son mucho menos frecuentes en el párpado. Perla: ante una lesión sospechosa se realiza biopsia y cirugía con márgenes."
+    },
+    {
+      "id": 113,
+      "question": "Paciente con piercing en oreja; al retirarlo persiste aumento de volumen y eritema en la zona. ¿Cuál es el agente etiológico más probable?",
+      "options": [
+        "Pseudomonas aeruginosa",
+        "Staphylococcus aureus",
+        "Streptococcus pyogenes",
+        "Candida albicans",
+        "Mycobacterium fortuitum"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Persistencia de eritema y aumento de volumen en la oreja después de retirar un piercing en el cartílago: pericondritis auricular, cuyo agente más frecuente es Pseudomonas aeruginosa, porque coloniza el cartílago avascular. El tratamiento debe cubrir Pseudomonas con ciprofloxacino. Staphylococcus aureus y Streptococcus pyogenes causan infecciones del lóbulo y de partes blandas, la Candida albicans es infrecuente y Mycobacterium fortuitum puede dar infección tardía o subaguda tras procedimientos, pero no es la causa más probable. Perla: la perforación del lóbulo se complica con S. aureus y la del cartílago con Pseudomonas."
+    },
+    {
+      "id": 114,
+      "question": "Adulto mayor con Alzheimer presenta lesiones ulceradas en la pierna de aspecto sospechoso. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Iniciar antibiótico tópico y cubrir",
+        "Curación avanzada con alginato de calcio",
+        "Solicitar Doppler venoso de extremidades",
+        "Tomar biopsia de las lesiones",
+        "Derivar a dermatología en control habitual"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Adulto mayor con lesiones ulceradas de aspecto sospechoso en la pierna: cualquier úlcera crónica o de aspecto atípico debe estudiarse con biopsia para descartar neoplasia, como carcinoma espinocelular o basocelular, o melanoma, antes de tratar como úlcera común. Los antibióticos tópicos, las curaciones avanzadas y el Doppler venoso tratan o estudian úlceras vasculares, y derivar en un control habitual retrasa el diagnóstico. Perla: la úlcera que no cicatriza en 4 a 6 semanas se biopsia, y la complicación maligna de una úlcera crónica se llama úlcera de Marjolin."
+    },
+    {
+      "id": 115,
+      "question": "Paciente de 90 años con 3 lesiones pigmentadas de crecimiento progresivo en la pierna. La mayor se muestra en imagen. ¿Diagnóstico más probable?",
+      "options": [
+        "Queratosis seborreica pigmentada",
+        "Melanoma con satelitosis",
+        "Carcinoma basocelular pigmentado",
+        "Nevo melanocítico displásico",
+        "Dermatofibroma pigmentado"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente de 90 años con tres lesiones pigmentadas en la pierna, de crecimiento progresivo, la mayor con características sospechosas: melanoma con satelitosis, es decir, lesiones satélite pigmentadas cercanas al tumor primario, por diseminación cutánea. La queratosis seborreica, el nevo displásico y el dermatofibroma son benignos o estables, y el carcinoma basocelular pigmentado rara vez es múltiple en esa forma. El crecimiento progresivo es un signo de alarma. Perla: se aplica la regla ABCDE (asimetría, bordes, color, diámetro y evolución) y se confirma con biopsia.",
+      "image": {
+        "src": "/data/reconstrucciones/img/enero-2023_p115.jpg",
+        "credit": "AMIR Dermatología, p. 78",
+        "nota": "Imagen representativa (no es la del examen original)"
+      }
+    },
+    {
+      "id": 116,
+      "question": "Adulto mayor con dolor en cuero cabelludo seguido de vesículas en esa zona. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Aciclovir tópico 5% en crema",
+        "Famciclovir 500 mg cada 8 horas por 7 días",
+        "Prednisona oral 40 mg/día por 5 días",
+        "Gabapentina 300 mg cada 8 horas",
+        "Valaciclovir 1 g cada 8 horas vía oral por 7 días"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Adulto mayor con dolor en el cuero cabelludo seguido de vesículas en la zona: herpes zóster. El tratamiento es antiviral oral, idealmente dentro de las primeras 72 horas, y valaciclovir 1 g cada 8 horas por 7 días es una pauta de primera línea con buena biodisponibilidad. El aciclovir tópico no es efectivo, la prednisona sola no trata el virus y la gabapentina sólo alivia el dolor neuropático. El famciclovir es un antiviral alternativo, pero la pauta de valaciclovir es la que corresponde a la norma. Perla: en zóster del territorio oftálmico se deriva a oftalmología."
+    },
+    {
+      "id": 117,
+      "question": "Embarazada menor de 20 semanas, parvularia, con contacto con niño con varicela. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Administrar inmunoglobulina antivaricela de inmediato",
+        "Administrar vacuna de varicela",
+        "Solicitar serología materna (IgG anti-varicela)",
+        "Indicar aciclovir oral profiláctico",
+        "Hospitalizar y observar"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Embarazada menor de 20 semanas, parvularia, que tuvo contacto con un niño con varicela: lo primero es saber si es inmune, para eso se solicita serología IgG antivaricela. Si es inmune, no se requiere intervención. Si es susceptible, se indica inmunoglobulina específica dentro de los 10 días del contacto. La inmunoglobulina de inmediato sin serología puede ser innecesaria, la vacuna está contraindicada en el embarazo por ser de virus vivos atenuados, y el aciclovir profiláctico y la hospitalización no corresponden. Perla: la varicela en embarazo puede causar neumonía materna y síndrome de varicela congénita."
+    },
+    {
+      "id": 118,
+      "question": "Lactante con eritema del pañal que no responde a óxido de zinc y muestra lesiones satélite. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Clotrimazol tópico",
+        "Mupirocina tópica",
+        "Hidrocortisona tópica 1%",
+        "Óxido de zinc en mayor concentración",
+        "Fluconazol oral"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Lactante con dermatitis del pañal que no responde a óxido de zinc y presenta lesiones satélite (pápulas y pústulas periféricas): dermatitis del pañal sobreinfectada por Candida albicans. El tratamiento es un antifúngico tópico, como clotrimazol o nistatina, junto con las medidas de higiene y cambio frecuente. La mupirocina corresponde a impétigo, la hidrocortisona al eritema inflamatorio sin infección, más óxido de zinc no resuelve la candidiasis y el fluconazol oral se reserva para cuadros extensos o recurrentes. Perla: los corticoides potentes están contraindicados en el área del pañal por absorción."
+    },
+    {
+      "id": 119,
+      "question": "Paciente con eritema y úlceras en areola mamaria de 4 meses de evolución. ¿Diagnóstico más probable?",
+      "options": [
+        "Eczema atópico del pezón",
+        "Dermatitis de contacto",
+        "Carcinoma inflamatorio de mama",
+        "Enfermedad de Paget del pezón",
+        "Psoriasis invertida"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente con eritema y úlceras en la areola mamaria de cuatro meses de evolución, que no responden al tratamiento habitual: enfermedad de Paget del pezón, que se asocia a un carcinoma ductal subyacente en la gran mayoría de los casos. El eczema, la dermatitis de contacto y la psoriasis suelen ser bilaterales y responder a tratamiento tópico, y el cáncer inflamatorio produce edema y eritema difuso de toda la mama, de evolución rápida. La cronicidad y la unilateralidad orientan a Paget. Perla: se confirma con biopsia del pezón y se estudia la mama con mamografía."
+    },
+    {
+      "id": 120,
+      "question": "Diabético hipertenso con dolor torácico súbito, luego compromiso de conciencia y ausencia de pulso. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Desfibrilación inmediata sin RCP previa",
+        "Iniciar compresiones torácicas externas (RCP)",
+        "Intubación orotraqueal inmediata",
+        "Administrar adrenalina 1 mg EV de inmediato",
+        "Acceso venoso y carga de volumen"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente diabético e hipertenso con dolor torácico súbito, compromiso de conciencia y ausencia de pulso: paro cardiorrespiratorio. La conducta inmediata es iniciar compresiones torácicas externas (RCP) de alta calidad, pidiendo ayuda y un desfibrilador. La desfibrilación se aplica tan pronto como esté disponible el equipo, sin interrumpir la RCP, pero no antes de ella cuando no hay un desfibrilador a mano. La intubación, la adrenalina y el acceso venoso son maniobras posteriores que no deben retrasar las compresiones. Perla: ritmo desfibrilable es fibrilación ventricular o taquicardia ventricular sin pulso."
+    },
+    {
+      "id": 121,
+      "question": "Paciente con cefalea súbita y hemiplejia del hemicuerpo izquierdo, sin alteraciones sensitivas ni del habla. ¿Diagnóstico más probable?",
+      "options": [
+        "Hemorragia intracerebral en cápsula interna",
+        "AVE isquémico de territorio carotídeo",
+        "Hematoma subdural agudo",
+        "AVE isquémico de territorio basilar",
+        "Infarto lacunar"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Hemiplejia de un hemicuerpo sin alteraciones sensitivas ni del habla ni de funciones corticales corresponde a un síndrome lacunar de tipo hemiparesia motora pura, causado por infarto lacunar de pequeño vaso, localizado en la cápsula interna o el puente, en pacientes con hipertensión y diabetes. Un infarto de territorio carotídeo grande daría afasia, alteración sensitiva y heminegligencia, y el territorio basilar daría compromiso de pares craneanos y conciencia. El hematoma subdural se asocia a traumatismo. La cefalea súbita obliga a descartar una hemorragia con TAC de cerebro. Perla: el síndrome lacunar tiene buen pronóstico."
+    },
+    {
+      "id": 122,
+      "question": "Paciente que durante el sueño se levanta, grita y golpea, al despertar refiere que soñaba que se defendía. ¿Diagnóstico más probable?",
+      "options": [
+        "Sonambulismo",
+        "Terror nocturno (pavor nocturnus)",
+        "Trastorno conductual del sueño REM",
+        "Pesadillas recurrentes",
+        "Epilepsia nocturna del lóbulo frontal"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente que durante el sueño se levanta, grita y golpea, y que al despertar recuerda que soñaba que se defendía: trastorno conductual del sueño REM, en que se pierde la atonía muscular normal de esta fase y la persona actúa sus sueños, con recuerdo del contenido. El sonambulismo y el terror nocturno ocurren en sueño no REM, sobre todo en niños, con amnesia del episodio. Las pesadillas no producen conducta motora, y la epilepsia frontal nocturna cursa con movimientos estereotipados y sin recuerdo onírico. Perla: es un marcador precoz de sinucleinopatías como la enfermedad de Parkinson y la demencia por cuerpos de Lewy."
+    },
+    {
+      "id": 123,
+      "question": "Paciente con astenia, disminución de la libido, disfunción eréctil progresiva y alteración visual en zonas temporales. ¿Cuál es el examen de elección?",
+      "options": [
+        "RNM de silla turca",
+        "Campo visual computarizado",
+        "TAC de cerebro con contraste",
+        "Testosterona total sérica y FSH/LH",
+        "Ecografía testicular bilateral"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Paciente con astenia, disminución de la libido, disfunción eréctil progresiva y alteración visual en las zonas temporales (hemianopsia bitemporal): sospecha de un adenoma hipofisiario que comprime el quiasma óptico, probablemente un prolactinoma con hipogonadismo. El examen de elección para confirmar la masa selar es la resonancia magnética de silla turca. El campo visual cuantifica el compromiso visual pero no diagnostica la causa, la TAC es menos sensible, y la testosterona, FSH/LH y la ecografía testicular no explican la alteración visual. Perla: se complementa con prolactina y la evaluación del eje hipofisiario."
+    },
+    {
+      "id": 124,
+      "question": "Niño operado de cirugía cerebral, luego presenta hipernatremia y poliuria. ¿Diagnóstico más probable?",
+      "options": [
+        "Síndrome de secreción inadecuada de ADH (SIADH)",
+        "Diabetes mellitus tipo 1",
+        "Hiperaldosteronismo secundario",
+        "Diabetes insípida central",
+        "Polidipsia psicogénica"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Niño operado de cirugía cerebral, que luego presenta hipernatremia y poliuria: diabetes insípida central por déficit de hormona antidiurética tras daño de la región hipotalámico-hipofisiaria. La orina diluida con pérdida de agua libre eleva el sodio plasmático. El SIADH produce hiponatremia con orina concentrada, la diabetes mellitus tipo 1 cursa con glucosuria e hiperglicemia, el hiperaldosteronismo secundario da retención de sodio e hipokalemia y la polidipsia psicogénica produce hiponatremia o sodio normal. Perla: el tratamiento es desmopresina."
+    },
+    {
+      "id": 125,
+      "question": "Paciente usuaria de lamotrigina, ácido valproico y litio, presenta diuresis de 12.600 mL/día, deshidratación e hipernatremia. ¿Cuál es la causa más probable?",
+      "options": [
+        "Ácido valproico",
+        "Carbonato de litio (diabetes insípida nefrogénica)",
+        "Lamotrigina",
+        "Polidipsia psicogénica inducida por antipsicóticos",
+        "Hiperglicemia osmótica"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente que usa litio y que presenta diuresis de 12.600 mL al día, deshidratación e hipernatremia: diabetes insípida nefrogénica inducida por litio, que es resistente a la acción de la hormona antidiurética en el túbulo colector. Es la causa más frecuente de diabetes insípida nefrogénica adquirida. Ni el ácido valproico ni la lamotrigina producen este cuadro, la polidipsia psicogénica genera hiponatremia, y la hiperglicemia osmótica se acompaña de glucosuria. Perla: se maneja con hidratación, diuréticos tiazídicos o amilorida, y evaluación de suspender el litio."
+    },
+    {
+      "id": 126,
+      "question": "Paciente usuaria de litio en sopor profundo, litemia de 2,6 mEq/L. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Lavado gástrico y carbón activado",
+        "Solución salina 0,9% endovenosa",
+        "Suspender litio y observar",
+        "Diuresis forzada con furosemida",
+        "Hemodiálisis de urgencia"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Paciente que usa litio y que presenta sopor profundo y una litemia de 2,6 mEq/L: intoxicación grave por litio, con compromiso neurológico. La hemodiálisis de urgencia es el tratamiento más efectivo para eliminar el litio, y está indicada cuando hay síntomas neurológicos graves o niveles sobre 2,5 mEq/L con deterioro renal. El carbón activado no adsorbe el litio, y el lavado gástrico sirve sólo en ingestas agudas muy recientes. La solución salina ayuda en intoxicaciones leves, la diuresis forzada con furosemida no es útil y suspender el litio y observar es insuficiente. Perla: puede haber un efecto rebote al terminar la diálisis."
+    },
+    {
+      "id": 127,
+      "question": "Adulta mayor con Parkinson hospitalizada por ITU, presenta desorientación e ideas deliriosas. ¿Cuál es el tratamiento más adecuado (además de tratar la ITU)?",
+      "options": [
+        "Haloperidol IM",
+        "Lorazepam oral",
+        "Risperidona a bajas dosis",
+        "Quetiapina oral",
+        "Contención física y ambiental"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Adulta mayor con enfermedad de Parkinson y delirium secundario a una infección urinaria, con desorientación e ideas deliriosas: además de tratar la causa, se necesita un antipsicótico que no empeore el parkinsonismo. Haloperidol y risperidona son bloqueadores potentes de los receptores D2 y agravan la rigidez y la bradicinesia, por lo que se evitan. El antipsicótico de elección en Parkinson es la quetiapina en dosis bajas (o clozapina), por su mínimo efecto extrapiramidal. Las benzodiacepinas como lorazepam pueden empeorar el delirium, y la contención física es el último recurso. Perla: primero se corrigen factores desencadenantes.",
+      "revisar": true,
+      "audit_nota": "CLAVE_ERRONEA: En Parkinson el haloperidol/risperidona empeoran el parkinsonismo; antipsicótico preferido quetiapina (D). Explicación ajena (AINEs)."
+    },
+    {
+      "id": 128,
+      "question": "Adulto mayor con Alzheimer con agitación nocturna e insomnio, tranquilo durante el día. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Risperidona 8-10 gotas en la noche",
+        "Zolpidem 10 mg al acostarse",
+        "Haloperidol 5 mg IM nocturno",
+        "Clonazepam 0,5 mg oral en la noche",
+        "Melatonina 3 mg al acostarse"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Adulto mayor con enfermedad de Alzheimer, con agitación nocturna e insomnio, tranquilo durante el día: síntomas conductuales de la demencia en el contexto de un síndrome vespertino. Si las medidas no farmacológicas no bastan, un antipsicótico atípico en dosis bajas, como risperidona en gotas por la noche, es una opción razonable. El zolpidem y el clonazepam, una benzodiacepina, aumentan el riesgo de caídas y confusión, el haloperidol intramuscular se reserva para agitación aguda grave, y la melatonina tiene evidencia limitada como único tratamiento. Perla: se usan en el menor tiempo y con la menor dosis posibles, por el riesgo de mortalidad."
+    },
+    {
+      "id": 129,
+      "question": "Paciente con 1 año de alucinaciones visuales, pérdida de memoria progresiva, rigidez, hipocinesia y alteración de la marcha. ¿Diagnóstico más probable?",
+      "options": [
+        "Enfermedad de Parkinson con demencia",
+        "Enfermedad de Alzheimer",
+        "Demencia frontotemporal",
+        "Demencia por cuerpos de Lewy",
+        "Parálisis supranuclear progresiva"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Paciente con alucinaciones visuales de un año de evolución, pérdida de memoria progresiva, rigidez, hipocinesia y trastorno de la marcha: demencia por cuerpos de Lewy, que combina demencia con parkinsonismo, alucinaciones visuales bien formadas y fluctuaciones. En la demencia asociada a Parkinson, la demencia aparece al menos un año después de los síntomas motores, y en el Alzheimer predomina la pérdida de memoria sin parkinsonismo precoz. La demencia frontotemporal cursa con cambios de conducta, y la parálisis supranuclear con alteración de la mirada vertical. Perla: los neurolépticos típicos están contraindicados por su gran sensibilidad."
+    },
+    {
+      "id": 130,
+      "question": "Paciente ingresado con agitación, agresión verbal y movimientos inquietos de manos y pies. ¿Cuál es la conducta inicial más adecuada?",
+      "options": [
+        "Haloperidol 5 mg IM inmediato",
+        "Contención verbal y ambiental",
+        "Lorazepam 2 mg IM",
+        "Contención física",
+        "Olanzapina 10 mg IM"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente ingresado con agitación leve, agresión verbal e inquietud motora: la conducta inicial es la contención verbal y ambiental, es decir, desescalada con un tono calmado, ambiente tranquilo y ofrecer ayuda, que es la medida menos restrictiva. Sólo si fracasa se pasa a la contención farmacológica con haloperidol, olanzapina o benzodiacepinas, y finalmente a la contención física, que es el último recurso. Perla: antes de sedar, buscar la causa orgánica de la agitación, como hipoglicemia, hipoxia, abstinencia o delirium."
+    },
+    {
+      "id": 131,
+      "question": "Paciente con hálito alcohólico en urgencias; TAC descarta lesiones. A las 48 horas, agitación y desorientación. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Haloperidol 5 mg IM",
+        "Tiamina 100 mg EV",
+        "Suero glucosado 10% endovenoso",
+        "Metadona oral",
+        "Lorazepam endovenoso (manejo de síndrome de abstinencia alcohólica)"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Paciente con consumo de alcohol que a las 48 horas de la última ingesta presenta agitación y desorientación: síndrome de abstinencia alcohólica, con riesgo de delirium tremens y convulsiones. El tratamiento de elección son las benzodiacepinas, como lorazepam o diazepam, que previenen convulsiones y reducen la agitación, junto con tiamina previa a la glucosa y rehidratación. El haloperidol baja el umbral convulsivo y se usa solo como coadyuvante, la tiamina sola no controla la agitación, el suero glucosado sin tiamina puede precipitar encefalopatía de Wernicke y la metadona es para opiáceos. Perla: lorazepam es preferible en daño hepático."
+    },
+    {
+      "id": 132,
+      "question": "Paciente que presenció un asalto hace 2 semanas, ahora con angustia, irritabilidad, insomnio y estado de hiperalerta. ¿Diagnóstico más probable?",
+      "options": [
+        "Trastorno por estrés postraumático (TEPT)",
+        "Trastorno adaptativo con ansiedad",
+        "Trastorno por estrés agudo",
+        "Trastorno de pánico",
+        "Trastorno depresivo mayor"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente que presenció un asalto hace dos semanas y presenta angustia, irritabilidad, insomnio e hiperalerta: trastorno por estrés agudo, que se diagnostica cuando los síntomas aparecen entre los 3 días y el mes después del evento traumático. El trastorno por estrés postraumático exige síntomas por más de un mes, el trastorno adaptativo se presenta ante estresores no necesariamente traumáticos y con menos síntomas específicos, el trastorno de pánico cursa con crisis inesperadas y la depresión mayor tiene ánimo bajo y anhedonia. Perla: si los síntomas persisten más de un mes, el diagnóstico pasa a TEPT."
+    },
+    {
+      "id": 133,
+      "question": "Paciente con trastorno de pánico. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Sertralina 50 mg/día",
+        "Alprazolam 0,5 mg cada 8 horas",
+        "Litio 300 mg cada 12 horas",
+        "Haloperidol 5 mg/día",
+        "Valproato 500 mg/día"
+      ],
+      "correctAnswer": "a",
+      "explanation": "El tratamiento de elección del trastorno de pánico es un inhibidor selectivo de recaptación de serotonina, como la sertralina, a dosis bajas que se aumentan progresivamente, junto con psicoterapia cognitivo-conductual. Las benzodiacepinas, como alprazolam, alivian rápido pero producen dependencia y tolerancia, por lo que se usan sólo de forma transitoria al inicio. Litio, haloperidol y valproato son para trastorno bipolar o psicosis y no tienen lugar. Perla: el efecto del ISRS tarda 2 a 4 semanas, y por eso a veces se asocia una benzodiacepina corta al inicio."
+    },
+    {
+      "id": 134,
+      "question": "Paciente que refiere episodios de 'músculos que no responden', palpitaciones y sensación de muerte inminente. Hombre trabajador angustiado. ¿Diagnóstico más probable?",
+      "options": [
+        "Trastorno de ansiedad generalizada",
+        "Arritmia cardíaca paroxística",
+        "Epilepsia parcial compleja",
+        "Trastorno de pánico",
+        "Trastorno de somatización"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Hombre trabajador con episodios de palpitaciones, sensación de que los músculos no responden y sensación de muerte inminente, con angustia: trastorno de pánico, definido por crisis de ansiedad recurrentes e inesperadas con síntomas somáticos intensos y miedo a morir. El trastorno de ansiedad generalizada es una preocupación persistente, no en crisis, la arritmia paroxística y la epilepsia parcial compleja requieren estudio orgánico pero no explican el miedo intenso, y la somatización cursa con múltiples síntomas crónicos. Perla: antes de diagnosticar se descartan hipertiroidismo, arritmias y feocromocitoma."
+    },
+    {
+      "id": 135,
+      "question": "Paciente con trabajo y buenas relaciones, pero cree que sus vecinos entran a su casa mientras ella no está. ¿Diagnóstico más probable?",
+      "options": [
+        "Esquizofrenia paranoide",
+        "Trastorno delirante",
+        "Trastorno esquizoafectivo",
+        "Trastorno de personalidad paranoide",
+        "Trastorno bipolar con síntomas psicóticos"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Paciente con trabajo y buenas relaciones sociales que mantiene una idea delirante única y sistematizada, creer que sus vecinos entran a su casa, sin otros síntomas psicóticos ni deterioro funcional: trastorno delirante. En la esquizofrenia paranoide hay alucinaciones, desorganización y deterioro social, el esquizoafectivo y el bipolar con psicosis tienen síntomas afectivos prominentes, y el trastorno de personalidad paranoide es una desconfianza generalizada sin delirios fijos. Perla: el delirio es no extravagante y la conducta fuera de él es normal."
+    },
+    {
+      "id": 136,
+      "question": "Paciente con hipoacusia y tinnitus, examen otoneurológico normal. ¿Cuál es el examen a solicitar?",
+      "options": [
+        "Potenciales evocados auditivos del tronco cerebral",
+        "Impedanciometría",
+        "RNM de ángulo pontocerebeloso",
+        "TAC de peñascos",
+        "Audiometría"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Paciente con hipoacusia y tinnitus con examen otoneurológico normal: el primer examen es la audiometría, que mide umbrales por vía aérea y ósea y distingue hipoacusia de conducción de neurosensorial, y define su grado. La impedanciometría evalúa el oído medio, los potenciales evocados y la resonancia de ángulo pontocerebeloso se piden cuando hay hipoacusia neurosensorial asimétrica o sospecha retrococlear, y la TAC de peñascos para patología ósea. Perla: la audiometría es el examen básico de entrada en todo paciente con hipoacusia."
+    },
+    {
+      "id": 137,
+      "question": "Paciente con vértigo posicional y maniobra de Dix-Hallpike positiva para canal posterior izquierdo. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Betahistina oral por 4 semanas",
+        "Dimenhidrinato oral por 7 días",
+        "Maniobras de reposición canalicular (Epley)",
+        "Derivar a neurología urgente",
+        "Prednisona oral 1 mg/kg/día"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Paciente con vértigo posicional y maniobra de Dix-Hallpike positiva para el canal posterior izquierdo: vértigo posicional paroxístico benigno. El tratamiento de elección es la maniobra de reposición canalicular, como la de Epley, curativa en la mayoría de los casos en una o pocas sesiones. Betahistina y dimenhidrinato suprimen el vértigo pero no resuelven el problema mecánico y retrasan la compensación, la prednisona no tiene lugar y la derivación urgente a neurología no es necesaria sin signos centrales. Perla: los signos de alarma centrales son nistagmo vertical puro, que no se agota, y déficit neurológico asociado."
+    },
+    {
+      "id": 138,
+      "question": "Paciente usuaria de cotonito con perforación timpánica. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Control en un mes (resolución espontánea)",
+        "Tapón de algodón y antibiótico tópico ótico",
+        "Miringoplastia inmediata",
+        "TAC de hueso temporal",
+        "Derivar a ORL urgente"
+      ],
+      "correctAnswer": "a",
+      "explanation": "La perforación timpánica traumática por cotonito suele ser pequeña y no complicada, y en la gran mayoría cierra espontáneamente en pocas semanas. Por eso la conducta es observar, mantener el oído seco y controlar en alrededor de un mes con otoscopía y, si persiste, audiometría. El tapón de algodón con antibiótico tópico no es necesario sin otorrea ni infección, y las gotas con aminoglucósido son ototóxicas en oído medio expuesto. La miringoplastia solo se plantea si la perforación persiste meses. El TAC y la derivación urgente se reservan para trauma severo, vértigo, parálisis facial o sospecha de lesión osicular."
+    },
+    {
+      "id": 139,
+      "question": "Paciente con dolor torácico retroesternal, antecedente de RGE, en buenas condiciones. ECG con elevación difusa del ST en silla de montar. ¿Diagnóstico más probable?",
+      "options": [
+        "SCA con elevación del ST (SCACEST)",
+        "Angina inestable",
+        "Miocarditis aguda viral",
+        "Pericarditis aguda",
+        "Espasmo coronario (angina de Prinzmetal)"
+      ],
+      "correctAnswer": "d",
+      "explanation": "El dolor torácico retroesternal con elevación difusa del ST en silla de montar (cóncava, en múltiples derivadas sin respetar territorio coronario) es el patrón clásico de pericarditis aguda. Suele haber también descenso del PR y el dolor cambia con la posición o la inspiración. El SCACEST muestra elevación convexa en un territorio determinado con cambios recíprocos; la angina inestable no eleva el ST de forma persistente; en la miocarditis predominan la elevación de troponinas y la disfunción ventricular; y el Prinzmetal produce elevación transitoria localizada, no difusa. Perla: el RGE del caso es un distractor."
+    },
+    {
+      "id": 140,
+      "question": "Paciente con palpitaciones paroxísticas; luego de maniobras vagales el ECG muestra intervalo PR corto y onda delta. ¿Diagnóstico más probable?",
+      "options": [
+        "Taquicardia ventricular paroxística",
+        "Síndrome de Wolff-Parkinson-White",
+        "Flutter auricular con conducción variable",
+        "Taquicardia supraventricular por reentrada nodal",
+        "Síndrome de Brugada"
+      ],
+      "correctAnswer": "b",
+      "explanation": "El intervalo PR corto con onda delta (empastamiento inicial del QRS) en un paciente con palpitaciones paroxísticas define el síndrome de Wolff-Parkinson-White: hay una vía accesoria que preexcita el ventrículo. La taquicardia ventricular y el flutter no se acompañan de preexcitación en ritmo sinusal, y la reentrada nodal tiene PR normal y sin onda delta. El síndrome de Brugada se reconoce por elevación del ST en V1-V2 con morfología de bloqueo de rama derecha. Perla: en WPW con fibrilación auricular están contraindicados el verapamilo, la digoxina y la adenosina; se usa procainamida o cardioversión."
+    },
+    {
+      "id": 141,
+      "question": "Paciente con palpitaciones regulares y taquicardia supraventricular en el ECG. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Verapamilo 5 mg EV lento",
+        "Amiodarona 300 mg EV",
+        "Cardioversión eléctrica sincronizada",
+        "Metoprolol 5 mg EV",
+        "Adenosina 6 mg IV en bolo rápido"
+      ],
+      "correctAnswer": "e",
+      "explanation": "En una taquicardia supraventricular regular con complejo angosto y paciente estable, tras fallar las maniobras vagales el fármaco de elección es adenosina 6 mg en bolo rápido por vía venosa gruesa, seguida de lavado con suero; si no revierte se repite con 12 mg. Su vida media es de segundos y bloquea transitoriamente el nodo AV. Verapamilo o betabloqueadores son segunda línea si falla la adenosina. La amiodarona no es la droga indicada para una TPSV, y la cardioversión eléctrica sincronizada se reserva para inestabilidad hemodinámica (hipotensión, dolor anginoso, shock o falla cardíaca aguda)."
+    },
+    {
+      "id": 142,
+      "question": "Paciente con RTU hace 10 años, sin micción hace 8 horas, sonda que no avanza más allá de uretra bulbar con uretrorragia, sin globo vesical. ¿Cuál es el examen de elección?",
+      "options": [
+        "Ecografía pelviana",
+        "UroTAC sin contraste",
+        "Uretrografía retrógrada",
+        "Cistouretrografía miccional",
+        "Cistoscopía flexible"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Un paciente con antecedente de RTU y retención urinaria, con sonda que se detiene en uretra bulbar y uretrorragia, tiene una sospecha de estenosis o lesión uretral. El examen de elección es la uretrografía retrógrada, que opacifica la uretra anterior inyectando contraste desde el meato y muestra el sitio y largo de la estrechez o extravasación. La cistouretrografía miccional se usa para uretra posterior o reflujo y exige vaciar la vejiga, lo que aquí no es posible. La cistoscopía flexible puede agravar el daño en fase aguda, y la ecografía o el UroTAC sin contraste no delimitan la uretra. Se evita insistir con la sonda."
+    },
+    {
+      "id": 143,
+      "question": "Paciente con mirada forzada hacia la derecha, luego espasmo hemifacial, luego movimientos de sacudidas en las 4 extremidades. ¿Diagnóstico más probable?",
+      "options": [
+        "Crisis focal con generalización secundaria",
+        "Crisis tónico-clónica generalizada primaria",
+        "Estatus epiléptico no convulsivo",
+        "Accidente isquémico transitorio (AIT)",
+        "Crisis mioclónica juvenil"
+      ],
+      "correctAnswer": "a",
+      "explanation": "La mirada forzada hacia un lado y el espasmo hemifacial indican un inicio focal (compromiso de un área frontal/temporal contralateral), y la posterior sacudida de las cuatro extremidades corresponde a la propagación bilateral: una crisis focal con generalización secundaria (focal a tónico-clónica bilateral). En una crisis generalizada primaria no hay signos focales de inicio. El estatus no convulsivo se manifiesta con alteración de conciencia prolongada sin convulsiones, el AIT produce déficit transitorio negativo (no fenómenos positivos), y la crisis mioclónica juvenil corresponde a sacudidas breves al despertar sin signos focales."
+    },
+    {
+      "id": 144,
+      "question": "Paciente con dolor cervical súbito derecho con irradiación a hemicráneo ipsilateral tras ejercicio, más ptosis y miosis. ¿Diagnóstico más probable?",
+      "options": [
+        "Neuralgia del trigémino (rama V1)",
+        "Migraña con aura",
+        "Cefalea en racimos (cluster)",
+        "Disección de arteria carótida interna derecha",
+        "Síndrome de Horner idiopático"
+      ],
+      "correctAnswer": "d",
+      "explanation": "El dolor cervical y hemicraneal súbito tras un esfuerzo, con síndrome de Horner incompleto (ptosis y miosis) ipsilateral, es la presentación típica de la disección de la arteria carótida interna: la pared lesionada comprime la cadena simpática pericarotídea. Es una causa importante de ACV en jóvenes y exige angio-TAC o angio-RM urgente. La cefalea en racimos también puede dar ptosis y miosis, pero se presenta como dolor periorbitario en crisis recurrentes, con lagrimeo y rinorrea, no cervical y súbito tras ejercicio. La neuralgia del trigémino es lancinante y breve, y la migraña con aura no explica el Horner. El Horner idiopático es diagnóstico de exclusión."
+    },
+    {
+      "id": 145,
+      "question": "Paciente con EPOC exacerbado con pH <7,30 y pCO2 >49 mmHg tras O2, broncodilatadores, antibióticos y corticoides. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Intubación orotraqueal e inicio de VMI",
+        "Ventilación mecánica no invasiva (VNI/BIPAP)",
+        "Aumentar FiO2 a 60%",
+        "Heliox y magnesio endovenoso",
+        "Traslado a UCI sin cambiar manejo"
+      ],
+      "correctAnswer": "b",
+      "explanation": "En una exacerbación de EPOC con acidosis respiratoria (pH menor de 7,30 y pCO2 mayor de 49 mmHg) persistente pese a tratamiento médico óptimo, la indicación es ventilación no invasiva con presión positiva (BiPAP), siempre que el paciente esté consciente y colabore. Disminuye la necesidad de intubación, la mortalidad y los días de hospitalización. La intubación se reserva para falla de la VNI, bajo nivel de conciencia, inestabilidad o incapacidad de proteger la vía aérea. Aumentar la FiO2 puede agravar la hipercapnia, el heliox y el magnesio no son parte del manejo habitual, y trasladar sin cambiar el manejo deja la acidosis sin tratar."
+    },
+    {
+      "id": 146,
+      "question": "Diabético fumador con dolor en pantorrillas al caminar 120 metros, ausencia de reflejos patelares, hipoestesia y pulsos pedios débiles. ¿Cuál es el examen de elección?",
+      "options": [
+        "Electromiografía y velocidad de conducción nerviosa",
+        "AngioTAC de extremidades inferiores",
+        "Arteriografía de extremidades inferiores",
+        "Doppler venoso de extremidades inferiores",
+        "Índice tobillo-brazo (ITB)"
+      ],
+      "correctAnswer": "e",
+      "explanation": "El dolor en pantorrillas al caminar una distancia fija es claudicación intermitente, y en un fumador diabético hace sospechar enfermedad arterial periférica; la hipoestesia y los reflejos abolidos sugieren además neuropatía diabética. El examen inicial de elección, simple y de bajo costo, es el índice tobillo-brazo (ITB), con valores menores de 0,9 diagnósticos. La angio-TAC o arteriografía son estudios anatómicos que se piden después, cuando se planea revascularizar. El Doppler venoso busca trombosis o insuficiencia venosa, y la electromiografía solo se solicita para precisar la neuropatía si las dudas persisten."
+    },
+    {
+      "id": 147,
+      "question": "Adulto con disnea de esfuerzos progresiva, diferencia PA sistólica-diastólica amplia, pulsos amplios y soplo diastólico aspirativo. ¿Diagnóstico más probable?",
+      "options": [
+        "Estenosis aórtica severa",
+        "Estenosis mitral con hipertensión pulmonar",
+        "Insuficiencia aórtica",
+        "Insuficiencia mitral crónica",
+        "Comunicación interventricular del adulto"
+      ],
+      "correctAnswer": "c",
+      "explanation": "La insuficiencia aórtica produce una gran presión de pulso (sistólica alta y diastólica baja), pulsos amplios y saltones, y un soplo diastólico aspirativo decrescendo en el foco aórtico, con disnea de esfuerzo por sobrecarga de volumen del ventrículo izquierdo. La estenosis aórtica da soplo sistólico eyectivo y pulso pequeño y tardío; la estenosis mitral, retumbo diastólico apical; la insuficiencia mitral, soplo holosistólico apical; y la CIV, soplo holosistólico en borde esternal izquierdo. Perla: los signos periféricos (Corrigan, Müller, Quincke, De Musset) son típicos de la insuficiencia aórtica severa."
+    },
+    {
+      "id": 148,
+      "question": "Adulto con disnea de esfuerzos, crepitaciones pulmonares, soplo sistólico con desdoblamiento fijo del segundo ruido. ¿Diagnóstico más probable?",
+      "options": [
+        "Comunicación interauricular",
+        "Estenosis pulmonar moderada",
+        "Comunicación interventricular pequeña",
+        "Insuficiencia tricuspídea",
+        "Bloqueo de rama derecha sin cardiopatía"
+      ],
+      "correctAnswer": "a",
+      "explanation": "La disnea de esfuerzo en el adulto con soplo sistólico y desdoblamiento fijo del segundo ruido (que no varía con la respiración) es característica de la comunicación interauricular, la cardiopatía congénita más frecuente que se diagnostica en el adulto. El soplo proviene del flujo aumentado por la válvula pulmonar y el desdoblamiento fijo refleja el cortocircuito izquierda-derecha. La estenosis pulmonar da soplo eyectivo con clic y desdoblamiento amplio pero variable; la CIV pequeña, soplo holosistólico fuerte en el borde esternal izquierdo; la insuficiencia tricuspídea, soplo holosistólico con signos de congestión venosa; y el bloqueo de rama derecha aislado puede desdoblar el segundo ruido pero sin soplo."
+    },
+    {
+      "id": 149,
+      "question": "Paciente con dolor en zona escapular izquierda y lesión ulcerada con halo violáceo. ¿Cuál es el agente causal más probable?",
+      "options": [
+        "Latrodectus mactans (araña del trigo)",
+        "Paederus irritans (bicho candela)",
+        "Miasis cutánea",
+        "Loxosceles laeta (araña de rincón)",
+        "Picadura de abeja con reacción local"
+      ],
+      "correctAnswer": "d",
+      "explanation": "La lesión ulcerada o necrótica con halo violáceo (placa livedoide) y dolor en una zona del tronco o extremidad, de aparición tras la picadura de una araña, corresponde al loxoscelismo cutáneo, causado en Chile por Loxosceles laeta, la araña de rincón. Su veneno contiene esfingomielinasa D que causa necrosis. Latrodectus (araña del trigo) produce latrodectismo, con dolor muscular y contracturas sin úlcera necrótica. Paederus irritans (bicho candela) causa dermatitis lineal vesiculosa, la miasis es una larva en tejido y la abeja da reacción local o anafilaxia. Perla: el loxoscelismo cutáneo-visceral puede dar hemólisis y falla renal."
+    },
+    {
+      "id": 150,
+      "question": "Paciente con polidipsia, poliuria, baja de peso y glicemia >300 mg/dL. ¿Cuál es el tratamiento inicial más adecuado?",
+      "options": [
+        "Metformina 850 mg cada 12 horas",
+        "Iniciar insulina",
+        "Empagliflozina 10 mg/día",
+        "Liraglutida 0,6 mg subcutáneo",
+        "Sitagliptina 100 mg/día"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Un paciente con síntomas cardinales de hiperglucemia (poliuria, polidipsia, baja de peso) y glicemia mayor de 300 mg/dL tiene un déficit insulínico significativo y glucotoxicidad, por lo que debe iniciar insulina de entrada, independientemente de que sea una diabetes tipo 2. Una vez controlada la glucotoxicidad se puede reevaluar y volver a antidiabéticos orales. La metformina sola, los iSGLT2, los análogos de GLP-1 o los iDPP4 tardan en actuar y no corrigen una descompensación franca; los iSGLT2 además aumentan el riesgo de cetoacidosis euglucémica si hay déficit marcado de insulina."
+    },
+    {
+      "id": 151,
+      "question": "Diabético en tratamiento con metformina, Hb1Ac >9%. ¿Cuál es el tratamiento más adecuado?",
+      "options": [
+        "Agregar glibenclamida 5 mg/día",
+        "Agregar sitagliptina 100 mg/día",
+        "Agregar liraglutida 1,2 mg SC",
+        "Aumentar metformina al máximo",
+        "Insulina NPH"
+      ],
+      "correctAnswer": "e",
+      "explanation": "En un diabético tipo 2 con metformina y HbA1c mayor de 9% el control es muy deficiente, y las guías GES del MINSAL indican agregar insulina NPH nocturna (0,1 a 0,2 UI/kg) al tratamiento. Con una HbA1c tan alta, la glibenclamida, la sitagliptina o la liraglutida bajan la hemoglobina glicosilada de manera insuficiente (alrededor de 0,5 a 1,5 puntos). Aumentar la metformina al máximo tampoco es suficiente, pues ya se está cerca del plateau de efecto con 2 g al día. Perla: la dosis de insulina se titula según glicemias de ayuno."
+    },
+    {
+      "id": 152,
+      "question": "Diabético con HbA1c en buen rango, LDL 135 mg/dL y TG 330 mg/dL. ¿Cuál es el tratamiento inicial más adecuado?",
+      "options": [
+        "Fenofibrato",
+        "Gemfibrozilo",
+        "Atorvastatina",
+        "Omega-3 en dosis farmacológica",
+        "Ezetimibe"
+      ],
+      "correctAnswer": "c",
+      "explanation": "En un diabético con LDL 135 mg/dL y triglicéridos 330 mg/dL, el objetivo primario del tratamiento hipolipemiante es el LDL por su riesgo cardiovascular, y el fármaco inicial es una estatina de alta o moderada intensidad como la atorvastatina, que además baja los triglicéridos. Los fibratos (fenofibrato, gemfibrozilo) se consideran cuando los triglicéridos son mayores de 500 mg/dL por riesgo de pancreatitis, o como adyuvantes, y el gemfibrozilo interactúa con estatinas. Ezetimibe es de segunda línea y los omega-3 en dosis farmacológica no reemplazan a la estatina."
+    },
+    {
+      "id": 153,
+      "question": "Paciente con piel seca, bradicardia, hipotensión, compromiso de conciencia, TSH 100 y T4 libre muy baja. ¿Diagnóstico?",
+      "options": [
+        "Coma mixedematoso",
+        "Hipotiroidismo subclínico severo",
+        "Insuficiencia suprarrenal aguda",
+        "Encefalopatía hipoglucémica",
+        "Hipotiroidismo primario descompensado"
+      ],
+      "correctAnswer": "a",
+      "explanation": "La piel seca, bradicardia, hipotensión y alteración de conciencia con TSH muy elevada y T4 libre muy baja configuran un coma mixedematoso, urgencia endocrinológica con alta mortalidad, frecuentemente precipitada por infección, frío o fármacos en un hipotiroideo no tratado. Requiere levotiroxina endovenosa, hidrocortisona hasta descartar insuficiencia suprarrenal y soporte en UCI. El hipotiroidismo subclínico tiene T4 libre normal y sin compromiso de conciencia; en la insuficiencia suprarrenal aguda la TSH no es de esa magnitud; y la encefalopatía hipoglucémica se confirma por glicemia baja. Un hipotiroidismo primario descompensado sin compromiso de conciencia no explica el cuadro."
+    },
+    {
+      "id": 154,
+      "question": "Paciente con antecedente de AVE isquémico; en ecografía Doppler carotídeo se ve nódulo tiroideo de 10 mm, quístico, bordes regulares, sin vascularización. ¿Cuál es la conducta?",
+      "options": [
+        "PAAF del nódulo",
+        "Cintigrafía tiroidea",
+        "Derivar a cirugía de cuello",
+        "Controlar con ecografía en un año",
+        "TSH y T4 libre"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Un nódulo tiroideo de 10 mm, quístico, de bordes regulares y sin vascularización, hallado incidentalmente, tiene características ecográficas de bajo riesgo de malignidad. Con tamaño menor de 1 cm y sin factores de riesgo, no requiere PAAF ni cirugía: se controla con ecografía en un año (o más espaciada). La PAAF se indica con nódulos mayores de 1 cm con rasgos sospechosos (hipoecogenicidad, microcalcificaciones, bordes irregulares, mayor alto que ancho). La cintigrafía se pide si la TSH está suprimida, y la TSH y T4 libre pueden completarse, pero la conducta sobre el nódulo es el seguimiento."
+    },
+    {
+      "id": 155,
+      "question": "Mujer joven con nódulo mamario de 5 cm, móvil, blando, sensible. Ecografía BIRADS-US 2. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Biopsia core guiada por ecografía",
+        "Ecotomografía de control en 6 meses",
+        "Mamografía bilateral",
+        "Resonancia magnética mamaria",
+        "Exéresis quirúrgica"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Una mujer joven con un nódulo mamario móvil, blando y sensible, con ecografía BIRADS-US 2 (hallazgo benigno, como un fibroadenoma o un quiste), solo requiere seguimiento. Dado el tamaño de 5 cm se justifica un control ecográfico en 6 meses para constatar estabilidad. La biopsia core o la exéresis se plantean si hay crecimiento, rasgos atípicos o sospecha de tumor phyllodes, lo que no se describe. La mamografía tiene poca utilidad en mujeres jóvenes por la alta densidad mamaria, y la RNM no está indicada en una lesión benigna de este tipo."
+    },
+    {
+      "id": 156,
+      "question": "Mujer con microcalcificaciones agrupadas en mamografía (no palpables, no visibles en ECO), BIRADS-4. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Seguimiento mamográfico en 6 meses",
+        "Ecografía mamaria dirigida",
+        "RNM mamaria bilateral",
+        "Cuadrantectomía diagnóstica",
+        "Biopsia estereotáxica"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Las microcalcificaciones agrupadas sospechosas (BIRADS-4) que no son palpables ni se ven en la ecografía necesitan diagnóstico histológico, y la técnica indicada es la biopsia estereotáxica, guiada por mamografía. La ecografía dirigida no sirve porque la lesión no se ve por ese método. El seguimiento a 6 meses corresponde a BIRADS-3, y la RNM no reemplaza la biopsia. La cuadrantectomía diagnóstica es excesiva como primer paso, ya que primero hay que confirmar la histología con una técnica mínimamente invasiva y, si es maligna, planificar la cirugía."
+    },
+    {
+      "id": 157,
+      "question": "Paciente con dolor torácico EVA 10/10 retroesternal con irradiación a dorso, pulso radial izquierdo débil y llene capilar enlentecido. ¿Diagnóstico más probable?",
+      "options": [
+        "SCA con elevación del ST",
+        "Tromboembolismo pulmonar masivo",
+        "Disección aórtica",
+        "Rotura esofágica (Boerhaave)",
+        "Neumotórax a tensión"
+      ],
+      "correctAnswer": "c",
+      "explanation": "El dolor torácico intenso de inicio brusco, retroesternal con irradiación al dorso, y la asimetría de pulsos (pulso radial izquierdo débil, con hipoperfusión distal) son el cuadro clásico de disección aórtica, en que el flap íntimo compromete ramas del arco o aorta descendente. En el SCA el dolor no suele irradiar a la espalda ni hay déficit de pulsos; el TEP masivo da disnea e hipotensión; la rotura esofágica se asocia a vómitos y enfisema subcutáneo; y el neumotórax a tensión causa disnea con ausencia de murmullo y desviación traqueal. Se confirma con angio-TAC."
+    },
+    {
+      "id": 158,
+      "question": "Paciente con fractura de muñeca enyesada; 5 horas después presenta dolor intenso, hipoestesia y llene capilar enlentecido. ¿Diagnóstico más probable?",
+      "options": [
+        "Síndrome compartimental agudo",
+        "Trombosis venosa profunda del miembro superior",
+        "Lesión arterial por el yeso",
+        "Compresión del nervio radial",
+        "Reacción alérgica al yeso"
+      ],
+      "correctAnswer": "a",
+      "explanation": "El dolor intenso desproporcionado, la hipoestesia y el llene capilar enlentecido a pocas horas de colocado un yeso en una fractura de muñeca indican síndrome compartimental agudo: el edema postraumático aumenta la presión en un compartimento osteofascial inelástico y compromete la perfusión. Se trata aflojando o retirando urgentemente el yeso (y fasciotomía si persiste). La trombosis venosa del miembro superior no produce este cuadro de isquemia tan precoz, la lesión arterial sería más infrecuente, la compresión radial solo da déficit neurológico localizado, y la alergia al yeso se manifestaría como eritema y prurito."
+    },
+    {
+      "id": 159,
+      "question": "Paciente obeso con dolor en la cara externa de la cadera, claudicación y dolor a la palpación lateral con limitación a la rotación interna. ¿Diagnóstico más probable?",
+      "options": [
+        "Coxartrosis (artrosis de cadera)",
+        "Síndrome de la banda iliotibial",
+        "Tendinopatía del glúteo medio",
+        "Bursitis trocantérica",
+        "Fractura de estrés del cuello femoral"
+      ],
+      "correctAnswer": "d",
+      "explanation": "El dolor en la cara externa de la cadera que reproduce la palpación del trocánter mayor, en un paciente obeso, con claudicación, corresponde a la bursitis trocantérica, hoy incluida en el síndrome doloroso del trocánter mayor. El dolor localizado en el trocánter y no en la ingle la distingue de la coxartrosis, que duele en la ingle e irradia al muslo con limitación de la rotación interna. La banda iliotibial duele más distal, la tendinopatía del glúteo medio comparte rasgos pero la palpación localizada sobre la bursa orienta a la bursitis, y la fractura de estrés del cuello femoral causa dolor inguinal que empeora con la carga."
+    },
+    {
+      "id": 160,
+      "question": "Paciente con traumatismo de rodilla persistente; radiografía muestra reacción perióstica y aumento de densidad en tibia proximal. ¿Diagnóstico más probable?",
+      "options": [
+        "Fractura de estrés tibial",
+        "Osteosarcoma",
+        "Osteomielitis crónica",
+        "Encondroma",
+        "Quiste óseo simple"
+      ],
+      "correctAnswer": "b",
+      "explanation": "La reacción perióstica y el aumento de densidad (esclerosis) en la tibia proximal en un paciente con dolor de rodilla persistente tras un traumatismo, es el hallazgo típico del osteosarcoma, el tumor óseo maligno primario más frecuente en adolescentes y adultos jóvenes, que suele asentar en la metáfisis de huesos largos cerca de la rodilla. Una fractura de estrés produce reacción perióstica lineal y se relaciona con sobrecarga repetida. La osteomielitis crónica cursa con lesiones líticas y esclerosis con secuestros y fiebre; el encondroma y el quiste óseo simple son lesiones benignas bien delimitadas sin reacción perióstica agresiva."
+    },
+    {
+      "id": 161,
+      "question": "Paciente con traumatismo de rodilla; radiografía muestra reacción perióstica, lisis cortical triangular y aumento de densidad en partes blandas. ¿Diagnóstico más probable?",
+      "options": [
+        "Metástasis ósea",
+        "Linfoma óseo primario",
+        "Condrosarcoma",
+        "Osteomielitis aguda",
+        "Tumor óseo maligno primario"
+      ],
+      "correctAnswer": "e",
+      "explanation": "La reacción perióstica agresiva con triángulo de Codman (elevación triangular del periostio), con masa de partes blandas calcificada o densa, indica un tumor óseo maligno primario, como el osteosarcoma, y requiere estudio en un centro de referencia, con RNM y biopsia planificada. Para sostener una metástasis, un linfoma o un condrosarcoma sería necesario más contexto (edad avanzada con tumor primario conocido, patrón permeativo, calcificaciones en anillos o arcos). La osteomielitis aguda tiene fiebre y signos inflamatorios, y suele mostrar cambios radiológicos más tardíos. Con la información dada, la opción más precisa es tumor maligno primario."
+    },
+    {
+      "id": 162,
+      "question": "Paciente con aumento de volumen en muslo derecho; ecografía visualiza lesión sólida en relación al recto anterior. ¿Cuál es el examen a solicitar?",
+      "options": [
+        "Biopsia incisional inmediata",
+        "TAC de muslo con contraste",
+        "RNM de muslo",
+        "PET-CT corporal total",
+        "Arteriografía de extremidad inferior"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Ante una masa sólida de partes blandas en el muslo, que debe sospecharse como sarcoma, el examen de elección para caracterizarla y estadificar su extensión local es la resonancia magnética, por su mejor resolución de tejidos blandos, relación con compartimentos, vasos y nervios. Debe realizarse antes de la biopsia, y esta debe ser planificada por el equipo que hará la cirugía (idealmente core biopsy con trayecto resecable). La biopsia incisional inmediata puede contaminar compartimentos y dificultar la cirugía. El TAC es menos útil en partes blandas, el PET-CT no es el estudio inicial y la arteriografía no es necesaria de rutina."
+    },
+    {
+      "id": 163,
+      "question": "Paciente con dolor retroesternal irradiado a dorso que cedió, presión elevada, sudoración y pulsos distales débiles. ¿Cuál es el examen de elección?",
+      "options": [
+        "AngioTAC de tórax y abdomen",
+        "Ecocardiografía transtorácica urgente",
+        "Coronariografía urgente",
+        "Radiografía de tórax anteroposterior",
+        "Resonancia magnética cardíaca"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Un dolor retroesternal irradiado al dorso con hipertensión, sudoración y pulsos distales débiles hace sospechar un síndrome aórtico agudo (disección). En un paciente estable, el examen de elección para confirmarlo es el angio-TAC de tórax y abdomen, que muestra el flap, la extensión y la afectación de ramas. La ecocardiografía transtorácica tiene baja sensibilidad para la aorta descendente y solo orienta; la coronariografía no diagnostica la disección y puede ser peligrosa; la radiografía de tórax puede mostrar ensanchamiento mediastínico pero no descarta; y la RNM, aunque precisa, es poco disponible y lenta en una urgencia."
+    },
+    {
+      "id": 164,
+      "question": "Paciente con epistaxis, equimosis, gingivorragias frecuentes, antecedente familiar de epistaxis y menorragias, TTPA levemente prolongado. ¿Diagnóstico más probable?",
+      "options": [
+        "Trombocitopenia inmune primaria (PTI)",
+        "Hemofilia A",
+        "Déficit de factor XI",
+        "Enfermedad de Von Willebrand",
+        "Coagulación intravascular diseminada (CID)"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Un sangrado mucocutáneo recurrente (epistaxis, gingivorragias, equimosis, menorragias) con antecedente familiar similar y TTPA levemente prolongado orienta a enfermedad de Von Willebrand, la coagulopatía hereditaria más frecuente. El factor von Willebrand ayuda a la adhesión plaquetaria y transporta al factor VIII, por eso el TTPA puede alargarse algo. En la hemofilia A los sangrados son articulares y musculares, con TTPA muy prolongado y ligada al X (varones). La PTI cursa con plaquetopenia, el déficit de factor XI es raro y no suele dar este cuadro mucocutáneo, y la CID aparece en un contexto grave con consumo de factores."
+    },
+    {
+      "id": 165,
+      "question": "Paciente con irritabilidad, conductas sexuales de riesgo, disminución de necesidad de dormir, más habladora de lo habitual. ¿Diagnóstico más probable?",
+      "options": [
+        "Trastorno de personalidad histriónica",
+        "Trastorno bipolar (episodio maníaco)",
+        "Trastorno por déficit atencional",
+        "Hipomanía inducida por sustancias",
+        "Trastorno ciclotímico"
+      ],
+      "correctAnswer": "b",
+      "explanation": "La irritabilidad, la disminución de la necesidad de dormir, el aumento de la verbosidad y las conductas sexuales de riesgo conforman un episodio maníaco, que configura el diagnóstico de trastorno bipolar. La hipomanía y la manía son parte del espectro bipolar, la diferencia es la intensidad y el deterioro funcional. El TDAH no explica la reducción de la necesidad de sueño ni un cambio episódico del ánimo, el trastorno histriónico es un patrón estable de personalidad, y la ciclotimia exige oscilaciones leves y crónicas por al menos dos años. La hipomanía inducida por sustancias requiere un antecedente de consumo que el caso no menciona."
+    },
+    {
+      "id": 166,
+      "question": "¿Cuál de los siguientes corresponde a un centro de atención secundaria?",
+      "options": [
+        "CESFAM",
+        "CECOSF",
+        "Posta de salud rural",
+        "Hospital comunitario de familia",
+        "COSAM"
+      ],
+      "correctAnswer": "e",
+      "explanation": "El COSAM (centro comunitario de salud mental) es un dispositivo de atención ambulatoria especializada, y por lo tanto corresponde a la atención secundaria de la red asistencial. El CESFAM, el CECOSF y la posta de salud rural pertenecen a la atención primaria, con enfoque familiar y comunitario y resolución de baja complejidad. El hospital comunitario de familia (de baja complejidad) se integra a la red articulando la atención primaria y la hospitalaria sin ser un centro de especialidades. Perla: la atención terciaria corresponde a los hospitales de alta complejidad."
+    },
+    {
+      "id": 167,
+      "question": "Paciente con angustia e insomnio de conciliación luego de enterarse que debe cambiarse de ciudad por trabajo. ¿Diagnóstico más probable?",
+      "options": [
+        "Trastorno de ansiedad generalizada",
+        "Trastorno depresivo mayor",
+        "Trastorno adaptativo",
+        "Trastorno por estrés agudo",
+        "Trastorno de pánico"
+      ],
+      "correctAnswer": "c",
+      "explanation": "La angustia y el insomnio de conciliación que aparecen tras un estresor claramente identificable (un cambio de ciudad por trabajo) y en relación temporal con él, sin cumplir criterios de otro trastorno, corresponden a un trastorno adaptativo. Aparece dentro de los tres meses del estresor y suele ser autolimitado. El trastorno de ansiedad generalizada exige más de seis meses de preocupación excesiva sin un desencadenante único; el depresivo mayor requiere un síndrome completo de al menos dos semanas; el estrés agudo se produce tras un evento traumático grave; y el de pánico se manifiesta con crisis recurrentes inesperadas."
+    },
+    {
+      "id": 168,
+      "question": "Paciente con cáncer de mama en quimioterapia hace 9 días, hace 3 días comienza con fiebre. ¿Cuál es el examen inicial para iniciar estudio?",
+      "options": [
+        "Hemograma",
+        "Hemocultivos periféricos x2",
+        "TAC de tórax-abdomen-pelvis",
+        "PCR y procalcitonina",
+        "Uroanálisis y urocultivo"
+      ],
+      "correctAnswer": "a",
+      "explanation": "En una paciente con quimioterapia hace 9 días y fiebre, el principal riesgo es una neutropenia febril, cuyo nadir se da entre los días 7 y 14. El primer examen que define el cuadro es el hemograma, que cuantifica los neutrófilos (menos de 500 por mm3, o menos de 1.000 con tendencia a bajar) y permite clasificar el riesgo. Los hemocultivos, el urocultivo y la procalcitonina se solicitan en paralelo, pero la decisión de manejar como neutropenia febril parte del recuento. El TAC de tórax, abdomen y pelvis no es un examen inicial y no debe retrasar el inicio de antibióticos.",
+      "revisar": true,
+      "audit_nota": "CLAVE_DISCUTIBLE: En fiebre post-quimioterapia (neutropenia febril) el hemograma define neutropenia pero el manejo exige hemocultivos x2 inmediatos, \"examen inicial\" ambiguo."
+    },
+    {
+      "id": 169,
+      "question": "Paciente hospitalizada con hidrocortisona endovenosa y glicemias elevadas persistentes. ¿Cuál es el examen para el diagnóstico?",
+      "options": [
+        "Glicemia en ayunas",
+        "Test de tolerancia oral a la glucosa",
+        "Insulinemia basal",
+        "Hemoglobina glicosilada (HbA1c)",
+        "Péptido C"
+      ],
+      "correctAnswer": "d",
+      "explanation": "En una paciente hospitalizada con hidrocortisona y glicemias persistentemente elevadas, el estudio busca distinguir una diabetes previa no diagnosticada de la hiperglucemia por corticoides. La HbA1c refleja los últimos tres meses y no se altera por el efecto agudo del esteroide, por lo que orienta si había hiperglicemia preexistente y permite el diagnóstico (6,5% o más). La glicemia en ayunas y la PTGO están alteradas por el corticoide y por la enfermedad aguda, no permitiendo un diagnóstico fiable. La insulinemia y el péptido C evalúan reserva pancreática, pero no diagnostican diabetes."
+    },
+    {
+      "id": 170,
+      "question": "Paciente que comenzó a trotar, presenta dolor en el pie y callosidades; arco plantar pronunciado e hiperqueratosis anterior. ¿A qué corresponde esta alteración?",
+      "options": [
+        "Pie plano",
+        "Pie cavo",
+        "Pie equino",
+        "Pie varo",
+        "Hallux valgus"
+      ],
+      "correctAnswer": "b",
+      "explanation": "El arco plantar aumentado (pronunciado) con hiperqueratosis en la zona anterior del pie, por sobrecarga de la cabeza de los metatarsianos, y dolor al trotar definen un pie cavo. En el pie plano el arco está disminuido o ausente. El pie equino es la fijación en flexión plantar del tobillo (apoya con la punta), el pie varo es una desviación del retropié hacia adentro, y el hallux valgus es la desviación lateral del primer ortejo con juanete. Las callosidades por hiperpresión en el antepié son típicas del cavo, y el tratamiento inicial consiste en plantillas que distribuyan la carga y calzado adecuado."
+    },
+    {
+      "id": 171,
+      "question": "Paciente con dolores óseos, anemia normocítica, VHS >90 y creatinina elevada. ¿Cuál es el estudio para confirmar el diagnóstico?",
+      "options": [
+        "Proteína de Bence-Jones en orina",
+        "Electroforesis de proteínas séricas",
+        "TAC de cuerpo completo dosis baja",
+        "Biopsia ósea de lesión lítica",
+        "Aspirado y biopsia de médula ósea con estudio citogenético"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Los dolores óseos, la anemia normocítica, la VHS mayor de 90 y la creatinina elevada sugieren un mieloma múltiple. Los exámenes de tamizaje son la electroforesis de proteínas séricas y la proteinuria de Bence-Jones, y se complementan con imágenes del esqueleto, pero el diagnóstico de confirmación requiere el aspirado y biopsia de médula ósea, que demuestra más de 10% de plasmocitos clonales, además de la citogenética para el pronóstico. La biopsia de una lesión lítica se reserva para sospecha de plasmocitoma solitario, y el TAC de baja dosis solo evalúa la extensión ósea."
+    },
+    {
+      "id": 172,
+      "question": "Adulto mayor hospitalizado por infección, comienza con desorientación temporoespacial, inatención e ideas deliriosas. ¿Diagnóstico más probable?",
+      "options": [
+        "Demencia de inicio agudo",
+        "Trastorno psicótico breve",
+        "Delirium",
+        "Encefalopatía hepática",
+        "Trastorno disociativo agudo"
+      ],
+      "correctAnswer": "c",
+      "explanation": "Un adulto mayor hospitalizado por una infección que desarrolla de manera aguda desorientación temporoespacial, inatención e ideas deliriosas presenta un delirium (síndrome confusional agudo), un cuadro de curso fluctuante, de causa orgánica (aquí la infección). La demencia tiene un inicio insidioso y la atención se compromete tardíamente. Un trastorno psicótico breve y el cuadro disociativo ocurren con conciencia y atención conservadas, sin causa orgánica evidente. La encefalopatía hepática requiere una hepatopatía conocida. El manejo es tratar la causa, suspender fármacos deliriógenos y medidas no farmacológicas."
+    },
+    {
+      "id": 173,
+      "question": "Paciente con apendicectomía previa, ahora con dolor abdominal cólico, distensión progresiva y sin eliminación de gases ni heces. ¿Diagnóstico más probable?",
+      "options": [
+        "Obstrucción intestinal por bridas",
+        "Vólvulo de colon sigmoide",
+        "Ileo paralítico postoperatorio",
+        "Hernia inguinal incarcerada",
+        "Cáncer de colon obstructivo"
+      ],
+      "correctAnswer": "a",
+      "explanation": "El dolor abdominal cólico, la distensión progresiva y la ausencia de eliminación de gases y deposiciones son un cuadro de obstrucción intestinal, y el antecedente de cirugía abdominal (apendicectomía) hace de las bridas o adherencias la causa más frecuente en adultos. El vólvulo sigmoideo afecta a adultos mayores con constipación y muestra imagen en grano de café. El íleo paralítico es indoloro y sin ruidos hidroaéreos aumentados, la hernia inguinal incarcerada se detecta al examen físico, y el cáncer de colon obstructivo es una causa menos probable con este antecedente."
+    },
+    {
+      "id": 174,
+      "question": "Paciente con distensión abdominal progresiva, dolor cólico, sin gases, dolor epigástrico, cicatriz de Pfannenstiel y pérdida de matidez hepática. ¿Diagnóstico más probable?",
+      "options": [
+        "Obstrucción intestinal por adherencias",
+        "Vólvulo cecal agudo",
+        "Íleo biliar",
+        "Perforación intestinal",
+        "Hemoperitoneo"
+      ],
+      "correctAnswer": "d",
+      "explanation": "La pérdida de matidez hepática (por aire libre bajo el diafragma) con dolor epigástrico súbito y distensión indica una perforación de víscera hueca con neumoperitoneo. Se confirma con radiografía de tórax o abdomen en bipedestación, o TAC, y requiere cirugía de urgencia. La obstrucción por adherencias (con cicatriz previa) produce dolor cólico y distensión, pero no abole la matidez hepática. El vólvulo cecal y el íleo biliar dan obstrucción, y el hemoperitoneo cursa con matidez en flancos y shock. Perla: la pérdida de matidez hepática es un signo clásico de neumoperitoneo."
+    },
+    {
+      "id": 175,
+      "question": "Paciente mayor de 50 años con pólipo resecado en colonoscopía: adenoma velloso con displasia de bajo grado. ¿Cuál es la conducta?",
+      "options": [
+        "Colonoscopía de control en 1 año",
+        "Colonoscopía de control en 3 años",
+        "Colonoscopía de control en 5 años",
+        "Hemicolectomía profiláctica",
+        "Colonoscopía de control en 10 años"
+      ],
+      "correctAnswer": "b",
+      "explanation": "Un adenoma velloso se considera adenoma avanzado, aun con displasia de bajo grado, y tras su resección completa corresponde una colonoscopía de vigilancia en 3 años. Un control a 1 año se reserva para resección fragmentada o dudosa, o para múltiples adenomas de alto riesgo; el de 5 años sirve para uno o dos adenomas tubulares pequeños (menos de 10 mm) de bajo riesgo; y el de 10 años equivale al tamizaje en población sin lesiones. La hemicolectomía profiláctica no se indica, pues el pólipo ya fue resecado por completo con displasia de bajo grado."
+    },
+    {
+      "id": 176,
+      "question": "Universitaria con dificultad para prestar atención, historia de dificultad para concretar tareas y para seguir el hilo de conversación. ¿Diagnóstico más probable?",
+      "options": [
+        "Trastorno de ansiedad generalizada",
+        "Trastorno depresivo mayor",
+        "Trastorno de personalidad limítrofe",
+        "Trastorno del espectro autista (TEA)",
+        "Trastorno por déficit de atención (TDA)"
+      ],
+      "correctAnswer": "e",
+      "explanation": "Una universitaria con dificultad persistente para mantener la atención, para completar tareas y para seguir una conversación, con historia que se remonta a la infancia, corresponde a un trastorno por déficit atencional (TDAH, predominio inatento), que en mujeres suele ser subdiagnosticado y se presenta en el adulto con desorganización. Los trastornos de ansiedad y depresivo mayor pueden alterar la concentración, pero se acompañan de otros síntomas afectivos y no tienen inicio en la infancia. El límite se define por inestabilidad emocional e impulsividad, y el TEA por déficits sociales y conductas repetitivas."
+    },
+    {
+      "id": 177,
+      "question": "\"Número de casos nuevos de una enfermedad en la población susceptible en un determinado tiempo.\" ¿A qué corresponde esta definición?",
+      "options": [
+        "Tasa de prevalencia",
+        "Tasa de mortalidad específica",
+        "Tasa de incidencia",
+        "Tasa de ataque secundario",
+        "Odds ratio"
+      ],
+      "correctAnswer": "c",
+      "explanation": "La definición de número de casos nuevos de una enfermedad en la población susceptible en un tiempo determinado es la incidencia. Mide el riesgo de enfermar y requiere seguimiento de una población libre de la enfermedad. La prevalencia cuantifica los casos existentes (nuevos y antiguos) en un momento o período. La mortalidad específica mide las muertes por una causa, la tasa de ataque secundario corresponde a los casos entre los contactos susceptibles de un caso índice, y el odds ratio es una medida de asociación, no una tasa poblacional."
+    },
+    {
+      "id": 178,
+      "question": "Niño con rash urticarial, edema de labios, taquicardia y sensibilidad abdominal. ¿Cuál es el tratamiento inicial más adecuado?",
+      "options": [
+        "Adrenalina 0,01 mg/kg IM",
+        "Difenhidramina EV",
+        "Hidrocortisona 5 mg/kg EV",
+        "Clorfeniramina oral",
+        "Salbutamol inhalado"
+      ],
+      "correctAnswer": "a",
+      "explanation": "El rash urticarial, el edema de labios (angioedema), la taquicardia y el compromiso gastrointestinal constituyen una anafilaxia, ya que afecta piel y al menos otro sistema. El tratamiento inicial es adrenalina intramuscular (0,01 mg/kg, máximo 0,5 mg) en el muslo, sin retrasarla. Los antihistamínicos, los corticoides y el salbutamol son terapias coadyuvantes que no previenen el colapso cardiovascular ni la obstrucción de la vía aérea, y nunca deben reemplazar o preceder a la adrenalina. Tras administrarla se observa al paciente y se repite la dosis si no responde."
+    },
+    {
+      "id": 179,
+      "question": "Paciente con lesión mamográfica BIRADS 3. ¿Cuál es la conducta más adecuada?",
+      "options": [
+        "Biopsia core guiada por imagen",
+        "Ecografía mamaria dirigida",
+        "RNM mamaria bilateral",
+        "Mamografía de control en 6 meses",
+        "Control en 1 año sin exámenes"
+      ],
+      "correctAnswer": "d",
+      "explanation": "Una lesión mamográfica BIRADS 3 es probablemente benigna (riesgo de cáncer menor de 2%), por lo que no se biopsia: la conducta es el control mamográfico en 6 meses, y luego seguimiento hasta completar estabilidad por 2 años. La biopsia core se reserva para BIRADS 4 y 5. La ecografía dirigida y la RNM no son parte del manejo habitual de un BIRADS 3 y el control en 1 año sin exámenes sería demasiado espaciado para una categoría que exige confirmar estabilidad temprana."
+    },
+    {
+      "id": 180,
+      "question": "Paciente con HTA sobre el rango normal en tratamiento actual, ¿cuál es el medicamento más adecuado a agregar?",
+      "options": [
+        "Amlodipino",
+        "Valsartán (ARA II)",
+        "Hidroclorotiazida",
+        "Carvedilol",
+        "Furosemida"
+      ],
+      "correctAnswer": "b",
+      "explanation": "En un hipertenso que ya recibe tratamiento y no logra la meta, la guía MINSAL (GES) recomienda asociar fármacos de distinto mecanismo, y como esquema escalonado se indica añadir un ARA II (valsartán) o el IECA a la base con tiazida, o un diurético si el paciente ya usa el bloqueo del sistema renina-angiotensina. Con los datos disponibles, el ARA II es la opción con beneficio demostrado de protección cardiovascular y renal. Carvedilol y furosemida no son de elección en HTA no complicada, y la hidroclorotiazida o amlodipino pueden ser asociaciones válidas, pero dependen del tratamiento actual no especificado en el caso."
+    }
+  ]
+}
