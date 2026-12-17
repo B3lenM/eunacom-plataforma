@@ -153,6 +153,7 @@ function renderCuestCatalogo() {
     '<div class="kpi"><b>' + st.errores + '</b><span>banco de errores</span></div>' +
     '<div class="kpi"><b>' + rachaDias() + '</b><span>días de racha</span></div>' +
     '<div style="margin-left:auto" class="row">' +
+    '<button class="btn soft" data-nav="amedida">' + ico('sliders-horizontal', 15) + ' Test a medida</button>' +
     '<button class="btn" data-nav="simulacro">' + ico('timer', 15) + ' Simulacro oficial (180)</button>' +
     '<button class="btn soft" data-nav="prog">' + ico('chart-line', 15) + ' Mi progreso</button>' +
     (st.errores ? '<button class="btn soft" data-nav="cuestcfg|@errores">' + ico('target', 15) + ' Practicar mis errores (' + st.errores + ')</button>' : '') +
@@ -610,7 +611,7 @@ function renderCuestRun() {
   const qid = r.orden[r.idx];
   if (window._qStarted !== qid) { window._qStarted = qid; window._qStart = Date.now(); }   // tiempo por pregunta
   const item = idx[qid];
-  if (!item && r.cid === '@simulacro' && typeof simHidratar === 'function' && !state.simHidr) {
+  if (!item && (r.cid === '@simulacro' || r.cid === '@amedida') && typeof simHidratar === 'function' && !state.simHidr) {
     // simulacro en curso tras recargar la página: se vuelven a cargar los packs usados
     state.simHidr = true;
     $('#content').innerHTML = '<div class="wrap"><div class="empty">' + ico('loader', 18) + ' Cargando tu simulacro en curso…</div></div>';
@@ -914,7 +915,7 @@ function cuestFinalizar(porTiempo) {
   const cuest = cuestPorId(r.cid);
   const h = {
     id: 'h' + Date.now(), cid: r.cid,
-    nombre: cuest ? cuest.nombre : (r.cid === '@simulacro' ? 'Simulacro oficial EUNACOM' : r.cid === '@errores' ? 'Banco de errores' : r.cid === '@marcadas' ? 'Preguntas marcadas' : 'Cuestionario por especialidad'),
+    nombre: cuest ? cuest.nombre : (r.cid === '@simulacro' ? 'Simulacro oficial EUNACOM' : r.cid === '@amedida' ? 'Test a medida' : r.cid === '@errores' ? 'Banco de errores' : r.cid === '@marcadas' ? 'Preguntas marcadas' : 'Cuestionario por especialidad'),
     fecha: new Date().toISOString(), modo: r.modo, ok: ok, total: total, pct: pct,
     seg: Math.round((Date.now() - r.ini) / 1000), porTiempo: !!porTiempo, aprobado: pct >= 60,
     esp: esp, sinClave: sinClave, orden: r.orden, resp: r.resp,
