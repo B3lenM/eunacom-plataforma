@@ -22,6 +22,27 @@ function dmResumen(c) {
   return Object.keys(k).sort(function (a, b) { return k[b] - k[a]; }).map(function (x) { return k[x] + ' ' + (DM_TIPO[x] || x); }).join(' · ');
 }
 
+// ── PPT/PPTX de apoyo que van DEBAJO de cada vídeo (clasificados por vídeo/tema) ──
+function dmPptCard(p) {
+  return '<div class="dm-ppt" data-dm-ppt="' + esc(p.id) + '">' +
+    '<span class="dm-ico dm-k-ppt">' + ico('presentation', 16) + '</span>' +
+    '<div class="dm-ppt-n"><span>Apoyo de clase · PPT' + (p.carpetas && p.carpetas.length ? ' · ' + esc(p.carpetas[0]) : '') + '</span><b>' + esc(p.n) + '</b></div>' +
+    '<a class="btn mini soft" href="' + esc(p.abrir) + '" target="_blank" rel="noopener noreferrer">' + ico('external-link', 12) + ' Abrir en Drive</a>' +
+    '<a class="btn mini ghost" href="' + esc(p.descargar) + '" target="_blank" rel="noopener noreferrer">' + ico('download', 12) + ' Descargar</a>' +
+    '</div>';
+}
+function dmPptDeVideo(videoId) {
+  var p = (((dmData().ppts || {}).porVideo) || {})[videoId];
+  if (!p || !p.length) return '';
+  return '<div class="dm-ppts" data-ppt-video="' + esc(videoId) + '">' + p.map(dmPptCard).join('') + '</div>';
+}
+function dmPptDeTema(temaId) {
+  var p = (((dmData().ppts || {}).porTema) || {})[temaId];
+  if (!p || !p.length) return '';
+  return '<div class="dm-ppts" data-ppt-tema="' + esc(temaId) + '">' + p.map(dmPptCard).join('') + '</div>';
+}
+function dmPptsExtra() { return ((dmData().ppts || {}).extra) || []; }
+
 // ── catálogo de carpetas (Biblioteca ▸ Material de curso) ──
 function renderDriveMaterial() {
   setCrumb('Biblioteca · Material de curso');
@@ -53,6 +74,10 @@ function renderDriveMaterial() {
   }
   h += bloque('Capítulos y rotaciones', estudio);
   h += bloque('Información y rotaciones', info);
+  var extra = dmPptsExtra();
+  if (extra.length) {
+    h += '<div class="section-title">Material extra (PPT sin vídeo asociado)</div><div class="dm-rows">' + extra.map(dmFila).join('') + '</div>';
+  }
   $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
   refreshIcons();
 }
@@ -67,6 +92,7 @@ function dmFila(a) {
     '<span class="badge soft">' + esc(dmTipo(a)) + '</span>' +
     (vis ? '<span class="badge ok">' + ico('eye', 11) + ' se ve aquí</span>' : '<span class="badge soft">' + ico('external-link', 11) + ' se abre en Drive</span>') +
     (a.tambien && a.tambien.length ? '<span class="badge tg" title="También en: ' + esc(a.tambien.join(', ')) + '">' + ico('copy', 11) + ' también en ' + esc(a.tambien[0].slice(0, 28)) + '</span>' : '') +
+    (a.carpetas && a.carpetas.length ? '<span class="badge soft">' + ico('folder', 11) + ' ' + esc(a.carpetas[0].slice(0, 34)) + '</span>' : '') +
     '</div></div>' +
     (vis ? '<button class="btn mini" data-dm-prev="' + esc(a.id) + '">' + ico('eye', 13) + ' Ver aquí</button>' : '') +
     '<a class="btn mini soft" href="' + esc(a.abrir) + '" target="_blank" rel="noopener noreferrer">' + ico('external-link', 13) + ' Abrir en Drive</a>' +

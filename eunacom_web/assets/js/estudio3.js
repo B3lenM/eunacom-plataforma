@@ -32,8 +32,13 @@ function openTema(si, ci, ti, view) {
 
   function panelVideo(cls) {
     var out = '<div class="' + cls + '" id="temaVideo">';
-    if (!(t.videos || []).length) out += '<div class="empty" style="padding:22px">Sin video para este tema (ver "General" en la sección).</div>';
-    else (t.videos || []).forEach(function (v) { out += (t.videos.length > 1 ? '<div class="badge soft" style="margin:8px 0 4px">' + esc(v.titulo) + '</div>' : '') + videoEmbed(v); });
+    if (!(t.videos || []).length) {
+      out += '<div class="empty" style="padding:22px">Sin video para este tema (ver "General" en la sección).</div>';
+      if (typeof dmPptDeTema === 'function') out += dmPptDeTema(t.id);      // PPT del tema cuando no hay vídeo
+    } else (t.videos || []).forEach(function (v) {
+      out += (t.videos.length > 1 ? '<div class="badge soft" style="margin:8px 0 4px">' + esc(v.titulo) + '</div>' : '') + videoEmbed(v);
+      if (typeof dmPptDeVideo === 'function') out += dmPptDeVideo(v.id);   // PPT de apoyo DEBAJO del vídeo
+    });
     var tgT = (typeof tgPorTema === 'function') ? tgPorTema(t.id) : [];
     if (!tgT.length && typeof tgPorCapitulo === 'function' && cap) tgT = tgPorCapitulo(cap.id).slice(0, 6);
     if (tgT.length) {

@@ -8,7 +8,7 @@ function ensureData(view) {
   if (view === 'reconstrucciones') return loadReconIndex();
   if (view === 'videos') return loadVideos();
   if (view === 'pruebas') return loadVideos();
-  if (view === 'estudio' || view === 'sec' || view === 'tema') return loadSecciones();
+  if (view === 'estudio' || view === 'sec' || view === 'tema') return Promise.all([loadSecciones(), loadData('drive_material')]);
   if (view === 'cuest' || view === 'run' || view === 'res' || view === 'prog') return loadCuest();
   if (view === 'tgver' || view === 'visor') return loadTelegram();
   if (view === 'libros') return loadLibros();

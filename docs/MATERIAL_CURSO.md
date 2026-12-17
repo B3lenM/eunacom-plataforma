@@ -24,6 +24,33 @@ pública de Google Drive *capítulos / rotaciones Clínicas II · MED309A 2026*
 
 Los archivos **no se alojan en la web**: se guardan solo IDs de Drive en el JSON (ligero, 134 KB).
 
+## PPT/PPTX clasificados por vídeo (bajo el vídeo del tema)
+
+Los **12 PPT/PPTX únicos** del Drive se clasifican por el vídeo al que pertenecen y **se muestran
+debajo de ese vídeo** en la pestaña *Video* del tema (Estudio → tema).
+
+| PPT | Destino | Dónde se ve |
+|---|---|---|
+| Clase Anemia MEDUC.pptx | vídeo `hemato_2` | Hematología › Anemia: Generalidades |
+| Hemato-intro-2026 (1).pptx | vídeo `hemato_2` | Hematología › Anemia: Generalidades |
+| Electrocardiografía 2026.ppt | vídeo `cardio_18` | Cardiología › Síndrome Coronario Agudo |
+| Fiebre 2026.pptx | vídeo `infecto_47` | Infectología › Fiebre sin Foco y FOD |
+| IRA_Clase_Clinicas2 2026.pptx | vídeo `nefro_4` | Nefrología › Insuficiencia Renal Aguda |
+| Presentación Sd. confusional agudo 2026.pptx | vídeo `neuro_2` | Neurología › Demencia y Delirium |
+| Signos básicos en RxTx.pptx | vídeo `respiratorio_19` | Respiratorio › Radiografías de tórax en infecciones |
+| TEP pregrado agosto 2026.ppt | vídeos `respiratorio_37` y `cardio_46` | Respiratorio y Cardiología › Tromboembolismo Pulmonar |
+| Urgencias TMT infantil.pptx | vídeo `trauma_15` | Traumatología › Traumatología Infantil |
+| Sepsis - Curso Clínicas 3.pptx | tema `t-infectologia-1` (sin vídeo) | Infectología › Sepsis (pestaña Video) |
+| Baja de peso-2.pptx | **Material extra** | Biblioteca ▸ Material de curso |
+| comunicación y profesionalismo 2026.ppt | **Material extra** | Biblioteca ▸ Material de curso |
+
+- El mapa vive en `eunacom_web/assets/data/drive_material.json` → `ppts: { porVideo, porTema, extra }`.
+- La correspondencia se define a mano en `tools/build_drive_material.cjs` (`PPT_DESTINO`, por nombre
+  normalizado); el script valida que el vídeo/tema exista y avisa si algo queda sin destino (→ *extra*).
+- En la vista del tema: `estudio3.js` → `panelVideo()` inserta `dmPptDeVideo(v.id)` tras cada vídeo
+  (y `dmPptDeTema(t.id)` si el tema no tiene vídeo). `ensureData()` de Estudio carga `drive_material.json`.
+- Los nombres con mojibake de Drive (p. ej. «ElectrocardiografÃ­a») se corrigen con `cleanName()`.
+
 ## Datos y regeneración
 
 - `eunacom_web/assets/data/drive_material.json` → `{ carpetas: [ { id, nombre, bloque, esp, tipo, n, archivos: [ { id, n, ext, k, vista, preview, abrir, descargar, tambien } ] } ] }`

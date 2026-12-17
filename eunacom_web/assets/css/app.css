@@ -684,3 +684,14 @@ canvas.chart{max-width:100%;height:auto}
   .dm-head b{flex-basis:100%;order:5;white-space:normal}
 }
 
+
+/* ── PPT de apoyo bajo el vídeo del tema ── */
+.dm-ppts{display:grid;gap:8px;margin:10px 0 4px}
+.dm-ppt{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 13px;
+  background:linear-gradient(135deg,#FFFFFF,#FFF7FA);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.dm-ppt .dm-ppt-n{flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.dm-ppt .dm-ppt-n span{font-size:10.4px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:700}
+.dm-ppt .dm-ppt-n b{font-size:13.4px;font-weight:650;color:var(--txt);overflow-wrap:anywhere;line-height:1.35}
+.dm-ppt .btn.mini{padding:6px 10px;font-size:11.8px}
+@media(max-width:520px){.dm-ppt .dm-ppt-n span{white-space:normal}}
+
