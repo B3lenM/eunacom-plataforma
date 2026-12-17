@@ -72,6 +72,7 @@ function navigate(k) {
   if (p[0] === 'biblioteca') { state.view = 'biblioteca'; state.bibTab = p[1] || 'perfil'; state.driveFolder = p[2] || ''; loading(); ensureData('biblioteca').then(render); return; }
   if (p[0] === 'reto') { state.view = 'reto'; loading(); ensureData('reto').then(render); return; }
   if (p[0] === 'simulacro') { state.view = 'simulacro'; loading(); ensureData('simulacro').then(render); return; }
+  if (p[0] === 'prog') { state.view = 'prog'; if (p[1]) state.progTab = p[1]; loading(); ensureData('prog').then(render); return; }
   var view = null;
   if (p[0] === 'home') view = 'inicio';
   else if (p[0] === 'curso') view = 'curso';

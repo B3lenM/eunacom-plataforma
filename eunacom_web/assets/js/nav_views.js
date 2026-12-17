@@ -59,6 +59,7 @@ function renderNav() {
     html += navItem('gauge', 'Resumen', null, 'prog|resumen', state.progTab === 'resumen' || !state.progTab);
     html += navItem('list-checks', 'Historial', null, 'prog|historial', state.progTab === 'historial');
     html += navItem('activity', 'Áreas de mejora', null, 'prog|areas', state.progTab === 'areas');
+    html += navItem('pie-chart', 'Analítica', null, 'prog|analitica', state.progTab === 'analitica');
     html += navItem('target', 'Banco de errores', errN2, 'prog|banco', state.progTab === 'banco');
     html += navItem('database', 'Respaldo', null, 'prog|datos', state.progTab === 'datos');
     n.innerHTML = html; refreshIcons(); return;

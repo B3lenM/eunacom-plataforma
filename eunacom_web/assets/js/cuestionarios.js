@@ -608,6 +608,7 @@ function renderCuestRun() {
   const total = r.orden.length;
   if (r.idx >= total) r.idx = total - 1;
   const qid = r.orden[r.idx];
+  if (window._qStarted !== qid) { window._qStarted = qid; window._qStart = Date.now(); }   // tiempo por pregunta
   const item = idx[qid];
   if (!item && r.cid === '@simulacro' && typeof simHidratar === 'function' && !state.simHidr) {
     // simulacro en curso tras recargar la página: se vuelven a cargar los packs usados
@@ -701,6 +702,12 @@ function renderCuestRun() {
         : (q.explicacion ? '<div>' + fmtExp(q.explicacion) + '</div>' : '<div style="opacity:.85">Este PDF no trae explicación para esta pregunta; puedes verla en el PDF original.</div>')) +
       (q.tieneImagen ? '<div style="margin-top:8px;font-size:12.5px">Incluye imagen en el PDF original.</div>' : '') + '</div>';
     if (hayAlt) h += bloqueAlternativas(q, resp.letra);
+    if (q.correcta && r.modo === 'estudio') {
+      const conf = (resp.conf || (c.resp[qid] && c.resp[qid].conf) || '');
+      h += '<div class="row" style="gap:6px;margin-top:8px;align-items:center"><span class="sub" style="margin:0">¿Qué tan seguro estabas?</span>' +
+        '<button class="chip' + (conf === 'seguro' ? ' on' : '') + '" data-conf="seguro">' + ico('badge-check', 12) + ' Seguro</button>' +
+        '<button class="chip' + (conf === 'dudo' ? ' on' : '') + '" data-conf="dudo">' + ico('help-circle', 12) + ' Dudé</button></div>';
+    }
   }
   h += '<div class="q-note"><label style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)">Mi nota</label>' +
     '<textarea id="qNota" placeholder="Apunta lo que necesites recordar de esta pregunta…">' + esc(c.notas[qid] || '') + '</textarea></div>';
@@ -795,6 +802,11 @@ function cuestResponder(letra) {
   } else {
     c.resp[qid] = { letra: letra, ok: null, t: Date.now(), esp: item.q.especialidad };
   }
+  // analítica: tiempo por pregunta + tema/subárea (para cobertura, calor y tiempo medio)
+  const msQ = Math.max(0, Math.min(3600000, Date.now() - (window._qStart || Date.now())));
+  const temaQ = item.q.tema || item.q.subarea || item.q.temaId || '';
+  if (r.resp[qid]) { r.resp[qid].ms = msQ; r.resp[qid].tema = temaQ; }
+  if (c.resp[qid]) { c.resp[qid].ms = msQ; c.resp[qid].tema = temaQ; }
   marcarActividad(); save();
   if (r.modo === 'estudio') renderCuestRun();
   else {
@@ -822,6 +834,12 @@ function bindCuestRun(r, qid, item) {
   }; });
   const fl = $('#qFlag'); if (fl) fl.onclick = function () { cuestFlag(qid); };
   const rp = $('#qReport'); if (rp) rp.onclick = function () { qReportar(qid, rp); };
+  $$('[data-conf]').forEach(function (b) { b.onclick = function () {
+    const cf = b.getAttribute('data-conf'), cc = cuestProg();
+    if (r.resp[qid]) r.resp[qid].conf = cf;
+    if (cc.resp[qid]) cc.resp[qid].conf = cf;
+    save(); renderCuestRun();
+  }; });
   const pr = $('#qPrev'); if (pr) pr.onclick = function () { if (r.idx > 0) { r.idx--; save(); renderCuestRun(); } };
   const nx = $('#qNext'); if (nx) nx.onclick = function () { guardarNota(qid); cuestSiguiente(); };
   const pa = $('#cuestPause'); if (pa) pa.onclick = function () { guardarNota(qid); cuestGuardarSalir(); };
