@@ -94,6 +94,7 @@ function renderNav() {
   if (g === 'repaso') {
     var rt = state.repTab || (v === 'flashcards' ? 'flash' : v === 'medlingo' ? 'medlingo' : v === 'fav' ? 'fav' : 'flash');
     html += navLbl('Repaso');
+    html += navItem('repeat', 'Repaso de hoy', (typeof srsDue === 'function' ? srsDue().length : null), 'repaso|srs', rt === 'srs');
     html += navItem('layers', 'Flashcards', ((DATA['flashcards-index'] || []).length || null), 'repaso|flash', rt === 'flash');
     html += navItem('sparkles', 'MedLingo', null, 'repaso|medlingo', rt === 'medlingo');
     html += navItem('star', 'Favoritas', favCount(), 'repaso|fav', rt === 'fav');

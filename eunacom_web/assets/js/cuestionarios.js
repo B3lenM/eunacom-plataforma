@@ -706,7 +706,8 @@ function renderCuestRun() {
       const conf = (resp.conf || (c.resp[qid] && c.resp[qid].conf) || '');
       h += '<div class="row" style="gap:6px;margin-top:8px;align-items:center"><span class="sub" style="margin:0">¿Qué tan seguro estabas?</span>' +
         '<button class="chip' + (conf === 'seguro' ? ' on' : '') + '" data-conf="seguro">' + ico('badge-check', 12) + ' Seguro</button>' +
-        '<button class="chip' + (conf === 'dudo' ? ' on' : '') + '" data-conf="dudo">' + ico('help-circle', 12) + ' Dudé</button></div>';
+        '<button class="chip' + (conf === 'dudo' ? ' on' : '') + '" data-conf="dudo">' + ico('help-circle', 12) + ' Dudé</button>' +
+        '<button class="btn mini soft" data-flash-from="' + esc(qid) + '" title="Crear una flashcard con esta pregunta">' + ico('plus', 12) + ' Crear flashcard</button></div>';
     }
   }
   h += '<div class="q-note"><label style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)">Mi nota</label>' +
@@ -769,7 +770,7 @@ function cuestFlag(qid) {
   const c = cuestProg(), r = c.run;
   if (!r) return;
   r.flags[qid] = !r.flags[qid];
-  if (r.flags[qid]) c.flags[qid] = Date.now(); else delete c.flags[qid];
+  if (r.flags[qid]) { c.flags[qid] = Date.now(); if (typeof srsAnadirMarca === 'function') { const itf = cuestIdxMap()[qid]; if (itf) srsAnadirMarca(itf.q); } } else delete c.flags[qid];
   save(); renderCuestRun();
 }
 function cuestSiguiente() {
@@ -808,6 +809,7 @@ function cuestResponder(letra) {
   if (r.resp[qid]) { r.resp[qid].ms = msQ; r.resp[qid].tema = temaQ; }
   if (c.resp[qid]) { c.resp[qid].ms = msQ; c.resp[qid].tema = temaQ; }
   marcarActividad(); save();
+  if (typeof srsRegistrar === 'function') srsRegistrar(item.q, ok, null);
   if (r.modo === 'estudio') renderCuestRun();
   else {
     if (r.bloques && r.bloque < r.bloques - 1 && r.idx === (r.bloque + 1) * r.porBloque - 1 && typeof simIrAPausa === 'function') { simIrAPausa(false); return; }

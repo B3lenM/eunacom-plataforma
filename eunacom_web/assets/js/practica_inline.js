@@ -175,6 +175,7 @@ function piResponder(q, letra) {
     p.err[q.id] = e;
   }
   save();
+  if (typeof srsRegistrar === 'function') srsRegistrar(q, ok, null);
   piPintarCorreccion(q, letra);
 }
 // se actualiza SOLO esa pregunta (sin re-render del panel → no se pierde el scroll ni se congela)
@@ -307,7 +308,7 @@ document.addEventListener('click', function (e) {
   }
   if (d.piFlag) {                                  // bandera de repaso
     var pp = piProg();
-    if (pp.flags[d.piFlag]) delete pp.flags[d.piFlag]; else pp.flags[d.piFlag] = Date.now();
+    if (pp.flags[d.piFlag]) delete pp.flags[d.piFlag]; else { pp.flags[d.piFlag] = Date.now(); if (typeof srsAnadirMarca === 'function') srsAnadirMarca(piBuscar(d.piFlag)); }
     save();
     var c3 = document.querySelector('[data-pi-q="' + d.piFlag + '"]');
     if (c3) c3.classList.toggle('pi-flag');

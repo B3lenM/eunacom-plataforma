@@ -85,6 +85,7 @@ function rtoResponder(q, letra) {
   }
   if (typeof marcarActividad === 'function') marcarActividad();
   save(); rtoRepintar(q.id); rtoRefrescarCab(); rtoAlCompletar();
+  if (typeof srsRegistrar === 'function') srsRegistrar(q, ok, null);
 }
 
 function rtoCap(s) { s = String(s || '').trim(); return s ? s.charAt(0).toUpperCase() + s.slice(1) : ''; }
@@ -285,7 +286,7 @@ document.addEventListener('click', function (e) {
   var fl = e.target.closest('[data-rto-flag]');
   if (fl) {
     var c2 = cuestProg(), id2 = fl.getAttribute('data-rto-flag');
-    if (c2.flags[id2]) delete c2.flags[id2]; else c2.flags[id2] = Date.now();
+    if (c2.flags[id2]) delete c2.flags[id2]; else { c2.flags[id2] = Date.now(); if (typeof srsAnadirMarca === 'function') { var itx = (RTO.items || []).filter(function (x) { return x.q.id === id2; })[0]; if (itx) srsAnadirMarca(itx.q); } }
     save();
     var q2 = document.querySelector('[data-rto-q="' + id2 + '"]');
     if (q2) q2.classList.toggle('rto-flag');

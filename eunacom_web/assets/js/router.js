@@ -196,6 +196,7 @@ var PRAC_TABS = [
   ['examenes', 'Exámenes del curso', 'practicar|examenes', 'file-pen-line']
 ];
 var REP_TABS = [
+  ['srs', 'Repaso de hoy', 'repaso|srs', 'repeat'],
   ['flash', 'Flashcards', 'repaso|flash', 'layers'],
   ['medlingo', 'MedLingo', 'repaso|medlingo', 'sparkles'],
   ['fav', 'Favoritas', 'repaso|fav', 'star']
@@ -226,7 +227,8 @@ function renderContainerRepaso(tab) {
   tab = tab || 'flash';
   state.repTab = tab;
   try {
-    if (tab === 'flash') renderFlashList();
+    if (tab === 'srs') renderSrs();
+    else if (tab === 'flash') renderFlashList();
     else if (tab === 'medlingo') renderMedLingo();
     else if (tab === 'fav') renderFav();
   } catch (e) { console.error('renderContainerRepaso', tab, e); $('#content').innerHTML = '<div class="wrap"><div class="empty">No se pudo cargar esta vista.</div></div>'; }
