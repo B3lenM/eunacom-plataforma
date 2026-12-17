@@ -79,7 +79,7 @@ function cuestIdxMap() {
 // carga perezosa: descarga el bloque del banco la primera vez que se abre
 function cuestCargar(cuest, cb) {
   if (!cuest.banco || cuest.cargado) { cb(); return; }
-  fetch(cuest.archivo).then(function (r) {
+  dfetch(cuest.archivo).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + cuest.archivo);
     return r.json();
   }).then(function (d) {

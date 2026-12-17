@@ -1,12 +1,12 @@
 // Flashcards (cloze Anki) por especialidad
 function loadFlashIndex() {
   if (DATA['flashcards-index']) return Promise.resolve(DATA['flashcards-index']);
-  return fetch('assets/data/flashcards/index.json').then(function (r) { return r.json(); }).then(function (d) { DATA['flashcards-index'] = d; return d; });
+  return dfetch('assets/data/flashcards/index.json').then(function (r) { return r.json(); }).then(function (d) { DATA['flashcards-index'] = d; return d; });
 }
 function loadDeck(id) {
   var key = 'deck_' + id;
   if (DATA[key]) return Promise.resolve(DATA[key]);
-  return fetch('assets/data/flashcards/' + id + '.json').then(function (r) {
+  return dfetch('assets/data/flashcards/' + id + '.json').then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }).then(function (d) { DATA[key] = d; return d; }).catch(function (e) { console.error(e); DATA[key] = null; return null; });

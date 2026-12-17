@@ -3,3 +3,21 @@
 
 [functions]
   directory = "netlify/functions"
+  included_files = ["eunacom_web/assets/data/**"]
+
+# Los JSON de datos solo se sirven a través de la Function (que exige ID token de Firebase).
+# Cualquier acceso directo a /assets/data/… sin sesión válida responde 401.
+[[redirects]]
+  from = "/assets/data/*"
+  to = "/.netlify/functions/content?path=assets/data/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+

@@ -41,11 +41,17 @@ function md(src) {
   return out.join('');
 }
 
+// ── fetch de datos: en producción (Firebase) auth-guard define window.dataFetch
+//    que firma la petición a la Netlify Function con el ID token (contenido protegido).
+function dfetch(url, opts) {
+  var f = (typeof window !== 'undefined') ? window.dataFetch : null;
+  return f ? f(url, opts) : fetch(url, opts);
+}
 // ── datos (carga por demanda con caché) ──
 var DATA = {};
 function loadData(name) {
   if (DATA[name]) return Promise.resolve(DATA[name]);
-  return fetch('assets/data/' + name + '.json').then(function (r) {
+  return dfetch('assets/data/' + name + '.json').then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + name);
     return r.json();
   }).then(function (d) { DATA[name] = d; return d; }).catch(function (e) { console.error('loadData', name, e); DATA[name] = null; return null; });

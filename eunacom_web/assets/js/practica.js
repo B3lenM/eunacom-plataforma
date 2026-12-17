@@ -6,7 +6,7 @@ var PRACT_INDEX = null;
 function loadPracticaIndex() {
   if (PRACT_INDEX) return Promise.resolve(PRACT_INDEX);
   if (window.PRACTICA_INDEX) { PRACT_INDEX = window.PRACTICA_INDEX; return Promise.resolve(PRACT_INDEX); }
-  return fetch('assets/data/practica_index.json').then(function (r) { return r.ok ? r.json() : null; })
+  return dfetch('assets/data/practica_index.json').then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { PRACT_INDEX = d || { temas: [] }; return PRACT_INDEX; })
     .catch(function () { PRACT_INDEX = { temas: [] }; return PRACT_INDEX; });
 }
@@ -21,7 +21,7 @@ function practicaDe(temaId) {
   if (DATA.practica[temaId]) return Promise.resolve(DATA.practica[temaId]);
   var it = practItem(temaId);
   var url = (it && it.archivo) || ('assets/data/practica/' + temaId + '.json');
-  return fetch(url).then(function (r) { return r.ok ? r.json() : null; })
+  return dfetch(url).then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (d) {
         DATA.practica[temaId] = d;

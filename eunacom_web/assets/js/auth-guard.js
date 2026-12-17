@@ -42,9 +42,27 @@ function ocupado(idBoton, on, texto) {
   if (l) l.textContent = on ? (texto || 'Verificando…') : (l.dataset.orig || 'Iniciar sesión');
 }
 
+// ── datos protegidos: en modo Firebase (producción) los JSON de assets/data/ se piden
+//    a la Netlify Function /.netlify/functions/content con el ID token de la sesión.
+//    En modo demo/local se usa fetch directo (los archivos son locales).
+const CONTENT_FN = '/.netlify/functions/content';
+function activarDataFetch() {
+  if (modo !== 'firebase' || !sdk) { try { delete window.dataFetch; } catch (e) { } return; }
+  window.dataFetch = async function (url, opts) {
+    const u = String(url || '');
+    if (u.indexOf('assets/data/') !== 0) return fetch(url, opts);
+    const user = auth && auth.currentUser;
+    if (!user) return new Response(JSON.stringify({ error: 'unauthorized' }), { status: 401, headers: { 'Content-Type': 'application/json' } });
+    const token = await user.getIdToken();
+    return fetch(CONTENT_FN + '?path=' + encodeURIComponent(u), { headers: { Authorization: 'Bearer ' + token } });
+  };
+}
+function desactivarDataFetch() { try { delete window.dataFetch; } catch (e) { } }
+
 // ── bloqueo del contenido: se retira del DOM y no se vuelve a inicializar ──
 function cerrarContenido(motivo) {
   window.__APP_LOCKED = true;
+  desactivarDataFetch();
   try { if (typeof window.clearExamTimer === 'function') window.clearExamTimer(); } catch (e) { }
   const app = document.getElementById('app');
   if (app) { app.innerHTML = ''; app.hidden = true; }
@@ -54,6 +72,7 @@ function cerrarContenido(motivo) {
 }
 function abrirContenido() {
   window.__APP_LOCKED = false;
+  activarDataFetch();
   const g = document.getElementById('authGate'); if (g) g.hidden = true;
   const app = document.getElementById('app'); if (app) app.hidden = false;
   document.body.classList.remove('app-locked');
