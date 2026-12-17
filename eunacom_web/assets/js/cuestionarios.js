@@ -705,10 +705,14 @@ function renderCuestRun() {
     if (hayAlt) h += bloqueAlternativas(q, resp.letra);
     if (q.correcta && r.modo === 'estudio') {
       const conf = (resp.conf || (c.resp[qid] && c.resp[qid].conf) || '');
+      const rtRes = (typeof rutaTemaPorId === 'function') ? rutaTemaPorId(q.temaId || '') : '';
       h += '<div class="row" style="gap:6px;margin-top:8px;align-items:center"><span class="sub" style="margin:0">¿Qué tan seguro estabas?</span>' +
         '<button class="chip' + (conf === 'seguro' ? ' on' : '') + '" data-conf="seguro">' + ico('badge-check', 12) + ' Seguro</button>' +
         '<button class="chip' + (conf === 'dudo' ? ' on' : '') + '" data-conf="dudo">' + ico('help-circle', 12) + ' Dudé</button>' +
-        '<button class="btn mini soft" data-flash-from="' + esc(qid) + '" title="Crear una flashcard con esta pregunta">' + ico('plus', 12) + ' Crear flashcard</button></div>';
+        '<button class="btn mini soft" data-flash-from="' + esc(qid) + '" title="Crear una flashcard con esta pregunta">' + ico('plus', 12) + ' Crear flashcard</button>' +
+        (rtRes ? '<button class="btn mini soft" data-nav="' + esc(rtRes) + '">' + ico('book-open', 12) + ' Ver resumen del tema</button>' : '') +
+        '<button class="btn mini ghost" data-ia="' + esc(qid) + '">' + ico('sparkles', 12) + ' Explicar con IA</button>' +
+        '</div><div id="iaBox" hidden></div>';
     }
   }
   h += '<div class="q-note"><label style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)">Mi nota</label>' +

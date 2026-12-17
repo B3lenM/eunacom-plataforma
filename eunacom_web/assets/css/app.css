@@ -737,3 +737,10 @@ html[data-theme="dark"] .pdf-canvas-wrap{background:#20161C}
 .btn:not(.ghost):not(.soft){ background:linear-gradient(140deg,var(--btn1),var(--btn2)); }
 .chip.on, .tab2.on{ background:linear-gradient(140deg,var(--btn1),var(--btn2)); }
 .opt-main.sel .let, .dots span.on{ background:linear-gradient(140deg,var(--btn1),var(--btn2)); }
+
+/* ── PWA: aviso de conexión ── */
+.pwa-bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9800;max-width:92vw;
+  padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:var(--shadow-lg);
+  background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn)}
+.pwa-bar.on{background:var(--ok-soft);color:var(--ok);border-color:var(--ok)}
+@media(max-width:900px){.pwa-bar{bottom:78px}}

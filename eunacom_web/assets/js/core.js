@@ -104,6 +104,19 @@ function ytThumb(v, size) {
   return '<div class="' + cl.trim() + '">' + img + '<div class="yt-play">' + ico('play', 20) + '</div></div>';
 }
 function favCount() { var n = 0; Object.keys(PROG.tema || {}).forEach(function (k) { if (PROG.tema[k] && PROG.tema[k].fav) n++; }); return n; }
+// ruta al tema (tab Apuntes = "resumen") a partir de su id (t-…), o '' si no está cargado
+function rutaTemaPorId(tid) {
+  if (!tid) return '';
+  var s = DATA.secciones || [];
+  for (var si = 0; si < s.length; si++) {
+    var caps = s[si].capitulos || [];
+    for (var ci = 0; ci < caps.length; ci++) {
+      var ts = caps[ci].temas || [];
+      for (var ti = 0; ti < ts.length; ti++) if (ts[ti].id === tid) return 'tema|' + si + '|' + ci + '|' + ti + '|apuntes';
+    }
+  }
+  return '';
+}
 // ruta (#tema|si|ci|ti) del tema del hub que contiene la clase con ese lesson de la especialidad
 function rutaTemaDe(lesson, specName) {
   var secs = DATA.secciones || [];
