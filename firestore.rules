@@ -104,6 +104,12 @@ service cloud.firestore {
                  'bloqueado', 'bloqueadoMotivo', 'bloqueadoAt']));
     }
 
+    // ── 5 · Progreso sincronizado (colección progreso/{uid}) ─────────────
+    // Cada alumna lee y escribe SOLO su propio documento (su uid es su auth.uid).
+    match /progreso/{uid} {
+      allow read, write: if haySesion() && request.auth.uid == uid;
+    }
+
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
   }
 }

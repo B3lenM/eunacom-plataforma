@@ -63,6 +63,7 @@ function desactivarDataFetch() { try { delete window.dataFetch; } catch (e) { } 
 function cerrarContenido(motivo) {
   window.__APP_LOCKED = true;
   desactivarDataFetch();
+  try { if (typeof window.progresoSyncApagar === 'function') window.progresoSyncApagar(); } catch (e) { }
   try { if (typeof window.clearExamTimer === 'function') window.clearExamTimer(); } catch (e) { }
   const app = document.getElementById('app');
   if (app) { app.innerHTML = ''; app.hidden = true; }
@@ -73,6 +74,7 @@ function cerrarContenido(motivo) {
 function abrirContenido() {
   window.__APP_LOCKED = false;
   activarDataFetch();
+  try { if (typeof window.progresoSyncInit === 'function') window.progresoSyncInit(); } catch (e) { }
   const g = document.getElementById('authGate'); if (g) g.hidden = true;
   const app = document.getElementById('app'); if (app) app.hidden = false;
   document.body.classList.remove('app-locked');
@@ -322,6 +324,7 @@ async function solicitar(nombre, email) {
 async function cerrarSesion(silencioso) {
   if (offUsuario) { try { offUsuario(); } catch (e) { } offUsuario = null; }
   if (offCapacidad) { try { offCapacidad(); } catch (e) { } offCapacidad = null; }
+  try { if (typeof window.progresoSyncAhora === 'function') await window.progresoSyncAhora(); } catch (e) { }
   try {
     if (modo === 'firebase' && sdk && auth.currentUser) await sdk.authM.signOut(auth);
     if (uidActual && !adminLogueado) await BK.guardarUsuario(uidActual, { activeSessionId: '', lastLogoutAt: Date.now() });

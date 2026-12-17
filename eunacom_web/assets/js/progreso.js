@@ -257,6 +257,7 @@ function renderProgreso(tab) {
   }
   if (tab === 'datos') {
     const bytes = JSON.stringify(PROG).length;
+    h += (typeof syncCardHtml === 'function' ? syncCardHtml() : '');
     h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">' +
       '<div class="card"><h3>' + ico('download', 16) + ' Respaldo portátil</h3>' +
       '<p class="sub">Exporta todo tu progreso (cuestionarios, notas, marcadas, errores, videos vistos, PDFs leídos) a un archivo <b>.json</b> y restáuralo en otro navegador o computador.</p>' +

@@ -62,7 +62,7 @@ var state = { view: 'inicio', mod: 0, spec: 0, cls: -1, m: 0, s: 0, e: -1, area:
 var PROG = {};
 try { PROG = JSON.parse(localStorage.getItem('eunacom_web_v1') || '{}'); } catch (e) { PROG = {}; }
 ['seen', 'fav', 'quiz', 'exams', 'fc', 'rec', 'videos', 'hecho', 'pdf', 'pdfRead', 'tema'].forEach(function (k) { if (!PROG[k]) PROG[k] = {}; });
-function save() { try { localStorage.setItem('eunacom_web_v1', JSON.stringify(PROG)); } catch (e) {} }
+function save() { try { localStorage.setItem('eunacom_web_v1', JSON.stringify(PROG)); } catch (e) {} if (typeof window !== 'undefined' && typeof window.progresoSyncProgramar === 'function') { try { window.progresoSyncProgramar(); } catch (e) { } } }
 function ck(m, s, i) { return m + '|' + s + '|' + i; }
 function countClasses(mods) { var n = 0; (mods || []).forEach(function (m) { m.specialties.forEach(function (s) { n += s.classes.length; }); }); return n; }
 function seenCount() { return Object.keys(PROG.seen).length; }
