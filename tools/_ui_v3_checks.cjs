@@ -100,12 +100,45 @@ module.exports = async function (page, sleep, B, OUT, codigo) {
     if (!v.cards) throw new Error('sin mazos');
   });
 
-  await B('Biblioteca: 6 sub-pestañas y Perfil V3', async function () {
+  await B('Biblioteca: 7 sub-pestañas y Perfil V3', async function () {
     await page.evaluate(function () { navigate('biblioteca|perfil'); });
     await sleep(2400);
     const v = await page.evaluate(function () { return { chips: document.querySelectorAll('.subnav .chip').length, tables: document.querySelectorAll('#content table, #content .card').length }; });
-    if (v.chips !== 6) throw new Error('chips: ' + v.chips);
+    if (v.chips !== 7) throw new Error('chips: ' + v.chips);
     if (!v.tables) throw new Error('sin contenido de perfil');
+  });
+
+  await B('Material de curso (Drive): catálogo de carpetas, archivos y visor /preview', async function () {
+    await page.evaluate(function () { navigate('biblioteca|drive'); });
+    await sleep(2400);
+    const v = await page.evaluate(function () {
+      return { cards: document.querySelectorAll('.dm-card').length,
+        titulo: (document.querySelector('.h2') || {}).innerText || '',
+        carpetas: (DATA.drive_material || {}).carpetas || [] };
+    });
+    if (v.cards !== 22) throw new Error('tarjetas de carpetas: ' + v.cards);
+    if (!/Material de curso/.test(v.titulo)) throw new Error('título: ' + v.titulo);
+    const c0 = v.carpetas.filter(function (c) { return c.nombre.indexOf('CARDIOLOG') >= 0; })[0];
+    await page.evaluate(function (id) { navigate('biblioteca|drive|' + id); }, c0.id);
+    await sleep(1600);
+    const v2 = await page.evaluate(function () {
+      return { rows: document.querySelectorAll('.dm-row').length,
+        preview: document.querySelectorAll('[data-dm-prev]').length,
+        enlaces: document.querySelectorAll('.dm-row a[target="_blank"]').length };
+    });
+    if (!v2.rows) throw new Error('sin filas en la carpeta');
+    if (!v2.preview) throw new Error('sin botones Ver aquí (PDF)');
+    if (!v2.enlaces) throw new Error('sin enlaces a Drive');
+    await page.click('[data-dm-prev]');
+    await sleep(900);
+    const v3 = await page.evaluate(function () {
+      var f = document.querySelector('#dmOverlay iframe.dm-frame');
+      return { overlay: !!document.querySelector('#dmOverlay'), src: f ? f.getAttribute('src') : '' };
+    });
+    if (!v3.overlay || !/drive\.google\.com\/file\/d\/.+\/preview/.test(v3.src || '')) throw new Error('visor Drive: ' + JSON.stringify(v3));
+    await page.evaluate(function () { dmCerrar(); });
+    await sleep(300);
+    console.log('   carpetas:', v.cards, '· archivos en carpeta:', v2.rows, '· visor:', v3.src.slice(0, 56));
   });
 
   await B('Telegram: botón Descargar con nombre completo y extensión (.pdf)', async function () {

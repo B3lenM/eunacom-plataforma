@@ -113,6 +113,7 @@ function renderNav() {
     html += navLbl('Biblioteca');
     html += navItem('target', 'Perfil V3', null, 'biblioteca|perfil', bt === 'perfil');
     html += navItem('file-text', 'Temario oficial', null, 'biblioteca|temario', bt === 'temario');
+    html += navItem('folder-open', 'Material de curso', null, 'biblioteca|drive', bt === 'drive');
     html += navItem('newspaper', 'Blog', null, 'biblioteca|blog', bt === 'blog');
     html += navItem('help-circle', 'Preguntas frecuentes', null, 'biblioteca|faq', bt === 'faq');
     html += navItem('school', 'Convalidación', null, 'biblioteca|convalidacion', bt === 'convalidacion');
@@ -128,6 +129,10 @@ function renderNav() {
     } else if (bt === 'temario') {
       (DATA.temario || []).forEach(function (d, di) {
         html += navItem('file-text', d.t, null, 't|' + di, di === state.doc);
+      });
+    } else if (bt === 'drive') {
+      ((DATA.drive_material || {}).carpetas || []).forEach(function (c) {
+        html += navItem(c.bloque === 'info' ? 'clipboard-list' : 'folder', c.nombre, c.n, 'biblioteca|drive|' + c.id, state.driveFolder === c.id);
       });
     }
     n.innerHTML = html; refreshIcons(); return;

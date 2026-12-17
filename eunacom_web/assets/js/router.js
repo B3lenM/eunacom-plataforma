@@ -36,6 +36,7 @@ function ensureData(view) {
     var b = state.bibTab || 'perfil';
     if (b === 'perfil') return loadData('perfil');
     if (b === 'temario') return loadData('temario');
+    if (b === 'drive') return loadData('drive_material');
     if (b === 'blog') return loadData('blog');
     if (b === 'faq') return loadData('faqs');
     if (b === 'convalidacion') return loadData('convalidacion');
@@ -67,7 +68,7 @@ function navigate(k) {
   // contenedores nuevos
   if (p[0] === 'practicar') { state.view = 'practicar'; state.practTab = p[1] || 'banco'; if (state.practTab !== 'examenes') state.e = -1; loading(); ensureData('practicar').then(render); return; }
   if (p[0] === 'repaso') { state.view = 'repaso'; state.repTab = p[1] || 'flash'; loading(); ensureData('repaso').then(render); return; }
-  if (p[0] === 'biblioteca') { state.view = 'biblioteca'; state.bibTab = p[1] || 'perfil'; loading(); ensureData('biblioteca').then(render); return; }
+  if (p[0] === 'biblioteca') { state.view = 'biblioteca'; state.bibTab = p[1] || 'perfil'; state.driveFolder = p[2] || ''; loading(); ensureData('biblioteca').then(render); return; }
   if (p[0] === 'reto') { state.view = 'reto'; loading(); ensureData('reto').then(render); return; }
   var view = null;
   if (p[0] === 'home') view = 'inicio';
@@ -198,6 +199,7 @@ var REP_TABS = [
 var BIB_TABS = [
   ['perfil', 'Perfil V3', 'biblioteca|perfil', 'target'],
   ['temario', 'Temario oficial', 'biblioteca|temario', 'file-text'],
+  ['drive', 'Material de curso', 'biblioteca|drive', 'folder-open'],
   ['blog', 'Blog', 'biblioteca|blog', 'newspaper'],
   ['faq', 'Preguntas frecuentes', 'biblioteca|faq', 'help-circle'],
   ['convalidacion', 'Convalidación', 'biblioteca|convalidacion', 'school'],
@@ -233,6 +235,7 @@ function renderContainerBiblioteca(tab) {
   try {
     if (tab === 'perfil') renderPerfil();
     else if (tab === 'temario') renderTemario();
+    else if (tab === 'drive') { if (state.driveFolder) renderDriveCarpeta(state.driveFolder); else renderDriveMaterial(); }
     else if (tab === 'blog') renderBlog();
     else if (tab === 'faq') renderFaq();
     else if (tab === 'convalidacion') renderConvalidacion();

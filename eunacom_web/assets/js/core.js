@@ -52,7 +52,7 @@ function loadData(name) {
 }
 
 // ── estado + progreso ──
-var state = { view: 'inicio', mod: 0, spec: 0, cls: -1, m: 0, s: 0, e: -1, area: 0, aspec: 0, doc: 0, q: '', fc: 0, fcIdx: 0, rec: -1, mlMod: 0, mlNode: -1, vspec: 0, pruebasTab: 'ensayos', pruebasQ: '', practTab: 'banco', repTab: 'flash', bibTab: 'perfil' };
+var state = { view: 'inicio', mod: 0, spec: 0, cls: -1, m: 0, s: 0, e: -1, area: 0, aspec: 0, doc: 0, q: '', fc: 0, fcIdx: 0, rec: -1, mlMod: 0, mlNode: -1, vspec: 0, pruebasTab: 'ensayos', pruebasQ: '', practTab: 'banco', repTab: 'flash', bibTab: 'perfil', driveFolder: '' };
 var PROG = {};
 try { PROG = JSON.parse(localStorage.getItem('eunacom_web_v1') || '{}'); } catch (e) { PROG = {}; }
 ['seen', 'fav', 'quiz', 'exams', 'fc', 'rec', 'videos', 'hecho', 'pdf', 'pdfRead', 'tema'].forEach(function (k) { if (!PROG[k]) PROG[k] = {}; });

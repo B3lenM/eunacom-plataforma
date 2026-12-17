@@ -648,3 +648,39 @@ canvas.chart{max-width:100%;height:auto}
   .bot-item span{font-size:9.8px}
 }
 
+
+/* ── Biblioteca ▸ Material de curso (Google Drive) ── */
+.dm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:14px}
+.dm-card{padding:16px 18px}
+.dm-card-top{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.dm-card h3{font-size:15px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+.dm-ico{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--acc-soft),var(--lav));color:var(--acc-ink)}
+.dm-card .dm-ico{width:34px;height:34px;border-radius:11px}
+.dm-rows{display:grid;gap:8px}
+.dm-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);transition:border-color .15s}
+.dm-row:hover{border-color:var(--acc)}
+.dm-row .dm-n{flex:1 1 230px;min-width:0;font-size:13.4px;font-weight:600;color:var(--txt);overflow-wrap:anywhere;line-height:1.4}
+.dm-row .dm-meta{display:flex;gap:6px;flex-wrap:wrap}
+.dm-k-pdf{background:linear-gradient(135deg,#FCEBF0,#F6E7F7)}
+.dm-k-video{background:linear-gradient(135deg,#F6E7F7,#FCEBF0)}
+.dm-k-doc,.dm-k-xls,.dm-k-ppt{background:linear-gradient(135deg,var(--lav),var(--acc-soft))}
+.dm-k-html,.dm-k-zip,.dm-k-otro{background:var(--panel3);color:var(--muted)}
+
+.dm-overlay{position:fixed;inset:0;z-index:9600;background:rgba(60,32,44,.52);backdrop-filter:blur(2px);
+  display:flex;align-items:center;justify-content:center;padding:16px}
+.dm-modal{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);
+  width:min(1080px,96vw);height:min(88vh,900px);display:flex;flex-direction:column;overflow:hidden}
+.dm-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line2);flex-wrap:wrap;background:var(--bg2)}
+.dm-head>b{flex:1 1 180px;min-width:0;font-size:13px;font-weight:650;color:var(--txt);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dm-frame{flex:1;width:100%;border:0;background:#fff}
+.dm-head .iconbtn{width:34px;height:34px}
+@media(max-width:700px){
+  .dm-row{padding:10px 12px}
+  .dm-row .btn.mini{padding:6px 9px;font-size:11.5px}
+  .dm-modal{width:100vw;height:92vh;border-radius:14px}
+  .dm-head b{flex-basis:100%;order:5;white-space:normal}
+}
+
