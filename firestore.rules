@@ -110,6 +110,17 @@ service cloud.firestore {
       allow read, write: if haySesion() && request.auth.uid == uid;
     }
 
+    // ── 6 · Reportes de error en preguntas (bandeja de la administradora) ──
+    // Cualquier sesión puede CREAR un reporte; leer/actualizar solo la administradora.
+    match /reportes/{id} {
+      allow create: if haySesion()
+        && request.resource.data.texto is string
+        && request.resource.data.texto.size() >= 3
+        && request.resource.data.texto.size() <= 500
+        && request.resource.data.estado == 'pendiente';
+      allow read, update, delete: if esAdmin();
+    }
+
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
   }
 }

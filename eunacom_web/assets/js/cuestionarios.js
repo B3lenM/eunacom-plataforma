@@ -768,6 +768,7 @@ function qReportar(qid, btn) {
     fecha: new Date().toISOString(), estado: 'pendiente'
   });
   save();
+  try { if (typeof AuthBackend !== 'undefined' && AuthBackend.reporteAdd) AuthBackend.reporteAdd(c.reportes[c.reportes.length - 1]).catch(function () { }); } catch (e) { }
   if (btn) { btn.innerHTML = ico('check', 13) + ' Reportada'; btn.disabled = true; }
   if (typeof refreshIcons === 'function') refreshIcons();
 }

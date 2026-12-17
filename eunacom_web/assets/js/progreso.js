@@ -267,6 +267,10 @@ function renderProgreso(tab) {
   if (tab === 'datos') {
     const bytes = JSON.stringify(PROG).length;
     h += (typeof syncCardHtml === 'function' ? syncCardHtml() : '');
+    h += '<div class="card" style="margin-bottom:16px"><h3>' + ico('shield-check', 16) + ' Privacidad y tus datos</h3>' +
+      '<p class="sub">Qué guardamos: tu progreso de estudio en este navegador (<code>localStorage</code>) y una copia en tu cuenta de <b>Firestore</b> (<code>progreso/{uid}</code>) para sincronizar entre dispositivos. No vendemos ni compartimos datos; el contenido de estudio no es público (requiere sesión). Puedes exportar o borrar todo en cualquier momento.</p>' +
+      '<div class="row" style="gap:8px"><button class="btn mini soft" id="rstMios">' + ico('trash-2', 13) + ' Borrar mis datos y cerrar sesión</button></div>' +
+      '<p class="sub" style="margin:8px 0 0">Borra tu progreso local y tu copia en Firestore, y cierra la sesión.</p></div>';
     h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">' +
       '<div class="card"><h3>' + ico('download', 16) + ' Respaldo portátil</h3>' +
       '<p class="sub">Exporta todo tu progreso (cuestionarios, notas, marcadas, errores, videos vistos, PDFs leídos) a un archivo <b>.json</b> y restáuralo en otro navegador o computador.</p>' +
@@ -311,6 +315,11 @@ function renderProgreso(tab) {
   }
   const lp = $('#libroPdf');
   if (lp) lp.onclick = function () { if (typeof libroErroresImprimir === 'function') libroErroresImprimir(); };
+  const rm = $('#rstMios');
+  if (rm) rm.onclick = function () {
+    if (!confirm('¿Borrar TODO tu progreso (local y en tu cuenta) y cerrar sesión? No se puede deshacer.')) return;
+    if (typeof window.borrarMisDatos === 'function') window.borrarMisDatos();
+  };
   const ec = $('#errClean');
   if (ec) ec.onclick = function () { const cc = cuestProg(); Object.keys(cc.err).forEach(function (k) { cc.err[k] = { veces: 0 }; }); save(); renderProgreso('banco'); };
   const ex = $('#expAll'); if (ex) ex.onclick = function () { exportarProgreso(); };

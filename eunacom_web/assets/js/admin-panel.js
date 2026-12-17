@@ -22,12 +22,14 @@
       '<div class="ap-head"><div><div class="ag-eyebrow">Administración</div><h2 class="ap-title">Accesos por invitación</h2></div>' +
       '<button class="ap-x" id="apCerrar" aria-label="Cerrar">' + ico('x', 18) + '</button></div>' +
       '<div class="ap-tabs"><button class="ag-tab on" id="apTabPend">Pendientes</button>' +
-      '<button class="ag-tab" id="apTabAct">Usuarios activos</button></div>' +
+      '<button class="ag-tab" id="apTabAct">Usuarios activos</button>' +
+      '<button class="ag-tab" id="apTabRep">Reportes</button></div>' +
       '<div class="ap-body" id="apBody"></div><div class="ag-msg ok" id="apMsg" hidden></div></div>';
     doc.body.appendChild(el);
     el.querySelector('#apCerrar').onclick = function () { el.hidden = true; };
     el.querySelector('#apTabPend').onclick = function () { pinta('pend'); };
     el.querySelector('#apTabAct').onclick = function () { pinta('act'); };
+    el.querySelector('#apTabRep').onclick = function () { pinta('rep'); };
     el.onclick = function (e) { if (e.target === el) el.hidden = true; };
     return el;
   }
@@ -65,16 +67,29 @@
   }
 
 
+  function filaReporte(r) {
+    return '<div class="ap-row"><div class="ap-main"><b>' + esc(String(r.enunciado || r.qid || 'Pregunta').slice(0, 90)) + '</b>' +
+      '<div class="ap-meta"><span class="badge peach">' + esc(String(r.texto || '').slice(0, 160)) + '</span></div>' +
+      '<div class="ap-meta"><span class="pill">' + esc(fecha(r.fecha)) + '</span><span class="pill lav">' + esc(String(r.qid || '').slice(0, 40)) + '</span></div></div>' +
+      '<div class="ap-acciones"><button class="btn mini" data-ap-res="' + esc(r.id) + '">' + ico('check', 12) + ' Marcar resuelto</button></div></div>';
+  }
   async function pinta(cual) {
     var el = panel();
     el.hidden = false;
     iconos();
-    doc.getElementById('apTabPend').className = 'ag-tab' + (cual === 'act' ? '' : ' on');
+    doc.getElementById('apTabPend').className = 'ag-tab' + (cual === 'pend' ? ' on' : '');
     doc.getElementById('apTabAct').className = 'ag-tab' + (cual === 'act' ? ' on' : '');
+    doc.getElementById('apTabRep').className = 'ag-tab' + (cual === 'rep' ? ' on' : '');
     var body = el.querySelector('#apBody');
     body.innerHTML = '<div class="empty">' + ico('loader', 16) + ' Cargando…</div>';
     try {
-      if (cual === 'act') {
+      if (cual === 'rep') {
+        var reps = await BK.listarReportes();
+        var pendR = reps.filter(function (r) { return r.estado !== 'resuelto'; });
+        body.innerHTML = (pendR.length ? '<div class="ap-lista">' + pendR.map(filaReporte).join('') + '</div>' :
+          vacio('check-check', 'Sin reportes pendientes', 'Cuando una alumna reporte un error en una pregunta, aparecerá aquí.')) +
+          '<div class="sub" style="margin-top:10px">' + pendR.length + ' pendiente(s) · ' + (reps.length - pendR.length) + ' resuelto(s)</div>';
+      } else if (cual === 'act') {
         var us = await BK.listarAutorizados();
         body.innerHTML = us.length ? '<div class="ap-lista">' + us.map(filaActivo).join('') + '</div>' :
           vacio('users-round', 'Aún no hay usuarias aprobadas', 'Cuando apruebes una solicitud aparecerá aquí con su código.');
@@ -90,6 +105,12 @@
   }
 
   async function accion(d) {
+    if (d.apRes) {
+      await BK.cerrarReporte(d.apRes, 'resuelto');
+      aviso('Reporte marcado como resuelto');
+      pinta('rep');
+      return;
+    }
     if (d.apGen) {
       codigos[d.apGen] = P.generarCodigo();
       var inp = doc.querySelector('[data-ap-cod="' + d.apGen + '"]');
@@ -147,7 +168,7 @@
   }
 
   doc.addEventListener('click', function (e) {
-    var sel = '[data-ap-ok],[data-ap-no],[data-ap-gen],[data-ap-copia],[data-ap-block],[data-ap-unblock],[data-ap-mail-user],[data-ap-mail]';
+    var sel = '[data-ap-ok],[data-ap-no],[data-ap-gen],[data-ap-copia],[data-ap-block],[data-ap-unblock],[data-ap-mail-user],[data-ap-mail],[data-ap-res]';
     var t = e.target.closest ? e.target.closest(sel) : null;
     if (!t) return;
     accion(t.dataset || {}).catch(function (err) { aviso(P.mensajeError(err), 'error'); });

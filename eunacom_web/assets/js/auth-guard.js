@@ -140,6 +140,7 @@ async function cargarSDK() {
       set: async (col, id, datos, merge) => { await fsM.setDoc(fsM.doc(db, col, id), datos, merge ? { merge: true } : undefined); },
       update: async (col, id, datos) => { await fsM.updateDoc(fsM.doc(db, col, id), datos); },
       add: async (col, datos) => { const r = await fsM.addDoc(fsM.collection(db, col), datos); return r.id; },
+      del: async (col, id) => { await fsM.deleteDoc(fsM.doc(db, col, id)); },
       query: async (col) => {
         const snap = await fsM.getDocs(fsM.collection(db, col));
         const out = []; snap.forEach((d) => out.push(Object.assign({ id: d.id }, d.data())));
