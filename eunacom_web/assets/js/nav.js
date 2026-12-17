@@ -26,6 +26,8 @@ function buildShell() {
     '<div class="crumb" id="crumb"></div>' +
     '<div class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>' +
     '<input id="search" type="search" placeholder="Buscar en todo…" aria-label="Buscar en todo"></div>' +
+    '<button class="iconbtn" id="themeToggle" type="button" title="Modo oscuro" aria-label="Cambiar modo oscuro">' + ico('moon', 16) + '</button>' +
+    '<button class="iconbtn" id="fontToggle" type="button" title="Tamaño de letra" aria-label="Tamaño de letra">' + ico('a-large-small', 16) + '</button>' +
     '<button class="streak" id="streakChip" data-nav="reto" type="button" title="Reto diario de hoy" aria-label="Reto diario">' + ico('flame', 15) + '<b>0</b></button>' +
     '</div>' +
     '<div class="wrap" id="content"></div>' +
@@ -48,10 +50,12 @@ function initSide() {
   var t = $('#sideToggle');
   if (t) t.onclick = function () {
     sh.classList.toggle('rail');
-    prefs.rail = sh.classList.contains('rail');
-    try { localStorage.setItem('eunacom_ui', JSON.stringify(prefs)); } catch (e) { }
+    var cur = {};
+    try { cur = JSON.parse(localStorage.getItem('eunacom_ui') || '{}') || {}; } catch (e) { cur = {}; }
+    cur.rail = sh.classList.contains('rail');
+    try { localStorage.setItem('eunacom_ui', JSON.stringify(cur)); } catch (e) { }
     var icoEl = t.querySelector('svg, i');
-    if (icoEl) { t.innerHTML = ico(prefs.rail ? 'panel-left-open' : 'panel-left-close', 15); refreshIcons(); }
+    if (icoEl) { t.innerHTML = ico(cur.rail ? 'panel-left-open' : 'panel-left-close', 15); refreshIcons(); }
   };
   document.addEventListener('click', function (e) {
     if (e.target && e.target.closest && e.target.closest('#botMenu')) {

@@ -660,8 +660,10 @@ function renderCuestRun() {
     (q.codigo ? '<span class="pill">' + esc(String(q.codigo).slice(0, 34)) + '</span>' : '') +
     (q.correcta ? '' : '<span class="pill peach">' + (c.claves[qid] ? 'clave definida por ti' : 'sin clave · autoevaluación') + '</span>') +
     (q.tieneImagen ? '<span class="pill peach">' + ico('image', 11) + ' con imagen en el PDF</span>' : '') +
-    '<button class="chip' + (r.flags[qid] ? ' on' : '') + '" id="qFlag" style="margin-left:auto">' + ico('flag', 13) + ' Marcar (F)</button></div>' +
+    '<button class="chip' + (r.flags[qid] ? ' on' : '') + '" id="qFlag" style="margin-left:auto">' + ico('flag', 13) + ' Marcar (F)</button>' +
+    '<button class="chip" id="qReport" title="Reportar un error en esta pregunta">' + ico('message-square-warning', 13) + ' Reportar error</button></div>' +
     '<div class="q-stem" id="qStem">' + resaltar(qid, q.enunciado) + '</div>' +
+    (q.imagen ? '<img class="q-img" data-zoom src="' + esc(q.imagen) + '" alt="Imagen de la pregunta" loading="lazy">' : '') +
     '<div class="resalt-tools">' + ico('highlighter', 13) + ' <span style="font-size:12px;color:var(--muted)">Selecciona texto y elige un color:</span>' +
     '<span class="sw c1" data-hl="c1"></span><span class="sw c2" data-hl="c2"></span><span class="sw c3" data-hl="c3"></span><span class="sw c4" data-hl="c4"></span>' +
     '<button class="chip" id="hlClear">Limpiar</button></div>';
@@ -724,7 +726,7 @@ function renderCuestRun() {
     '<div>' + (r.modo === 'simulacro' ? 'Claves ocultas hasta entregar' : 'Corrección inmediata activada') + '</div></div></div>' +
     '' +
     '<div class="aside-card"><h4>Atajos</h4><div style="font-size:12.5px;color:var(--muted);line-height:2">' +
-    '<span class="kbd">A</span>–<span class="kbd">E</span> responder · <span class="kbd">F</span> marcar<br>' +
+    '<span class="kbd">A</span>–<span class="kbd">E</span> o <span class="kbd">1</span>–<span class="kbd">5</span> responder · <span class="kbd">F</span> marcar<br>' +
     '<span class="kbd">T</span> tachar · <span class="kbd">&larr;</span><span class="kbd">&rarr;</span> navegar · <span class="kbd">Enter</span> siguiente</div></div>' +
     '</div></div>';
   $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
@@ -738,6 +740,23 @@ function guardarNota(qid, valor) {
   const v = String(valor !== undefined ? valor : (el ? el.value : '')).trim();
   if (v) c.notas[qid] = v; else delete c.notas[qid];
   save();
+}
+// «Reportar error en esta pregunta»: queda una cola local (PROG.cuest.reportes) para la bandeja de la administradora
+function qReportar(qid, btn) {
+  const c = cuestProg(), it = cuestIdxMap()[qid];
+  const txt0 = window.prompt('¿Qué error tiene esta pregunta? (errata, clave, explicación, imagen…)', '');
+  if (txt0 === null) return;
+  const txt = String(txt0).trim();
+  if (!txt) return;
+  c.reportes = c.reportes || [];
+  c.reportes.push({
+    qid: qid, texto: txt, cid: (c.run && c.run.cid) || '',
+    enunciado: it ? String(it.q.enunciado || '').slice(0, 140) : '',
+    fecha: new Date().toISOString(), estado: 'pendiente'
+  });
+  save();
+  if (btn) { btn.innerHTML = ico('check', 13) + ' Reportada'; btn.disabled = true; }
+  if (typeof refreshIcons === 'function') refreshIcons();
 }
 function cuestFlag(qid) {
   const c = cuestProg(), r = c.run;
@@ -802,6 +821,7 @@ function bindCuestRun(r, qid, item) {
     cuestDefinirClave(parts[0], parts[1] || null);
   }; });
   const fl = $('#qFlag'); if (fl) fl.onclick = function () { cuestFlag(qid); };
+  const rp = $('#qReport'); if (rp) rp.onclick = function () { qReportar(qid, rp); };
   const pr = $('#qPrev'); if (pr) pr.onclick = function () { if (r.idx > 0) { r.idx--; save(); renderCuestRun(); } };
   const nx = $('#qNext'); if (nx) nx.onclick = function () { guardarNota(qid); cuestSiguiente(); };
   const pa = $('#cuestPause'); if (pa) pa.onclick = function () { guardarNota(qid); cuestGuardarSalir(); };
@@ -837,6 +857,7 @@ function bindCuestRun(r, qid, item) {
     // Enter/espacio repetidos por mantener la tecla pulsada no deben disparar en cadena
     if ((k === 'enter' || k === ' ') && e.repeat) return;
     if (k >= 'a' && k <= 'e') { e.preventDefault(); cuestResponder(k); }
+    else if (k >= '1' && k <= '5') { e.preventDefault(); cuestResponder('abcde'.charAt(k - 1)); }
     else if (k === 'arrowright' || k === 'enter') { e.preventDefault(); cuestSiguiente(); }
     else if (k === 'arrowleft') { e.preventDefault(); if (rr.idx > 0) { rr.idx--; save(); renderCuestRun(); } }
     else if (k === 'f') { e.preventDefault(); cuestFlag(rr.orden[rr.idx]); }
