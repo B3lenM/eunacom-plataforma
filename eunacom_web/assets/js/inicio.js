@@ -7,7 +7,7 @@ function inicioDiaLargo() {
 }
 function renderInicio() {
   setCrumb('Inicio');
-  var seen = seenCount(), tot = countClasses(DATA.curso || []);
+  var seen = seenCount(), tot = (typeof totalClases === 'function') ? totalClases() : countClasses(DATA.curso || []);
   var pct = tot ? Math.round(seen / tot * 100) : 0;
   var c = (typeof cuestProg === 'function') ? cuestProg() : { resp: {}, hist: [] };
   var respN = Object.keys(c.resp || {}).filter(function (k) { return c.resp[k] && c.resp[k].letra; }).length;
@@ -78,7 +78,7 @@ function renderInicio() {
   // Accesos directos (sin duplicar catálogos)
   var secs = DATA.secciones || [];
   h += '<div class="section-title">Estudiar y practicar</div><div class="quick quick-4">' +
-    '<div class="card click" data-nav="estudio"><h3>' + ico('book-open', 18) + ' Estudio</h3><p>' + secs.length + ' especialidades con libro, videos y tema por tema.</p></div>' +
+    '<div class="card click" data-nav="estudio"><h3>' + ico('book-open', 18) + ' Estudio</h3><p>' + (secs.length || 22) + ' especialidades con libro, videos y tema por tema.</p></div>' +
     '<div class="card click" data-nav="practicar|banco"><h3>' + ico('target', 18) + ' Practicar</h3><p>Banco de preguntas, ensayos, reconstrucciones y exámenes.</p></div>' +
     '<div class="card click" data-nav="prog|resumen"><h3>' + ico('chart-line', 18) + ' Mi progreso</h3><p>Historial, áreas de mejora y banco de errores.</p></div>' +
     '<div class="card click" data-nav="repaso|flash"><h3>' + ico('layers', 18) + ' Repaso</h3><p>Flashcards, MedLingo y tus temas favoritos.</p></div>' +

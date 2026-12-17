@@ -65,6 +65,13 @@ try { PROG = JSON.parse(localStorage.getItem('eunacom_web_v1') || '{}'); } catch
 function save() { try { localStorage.setItem('eunacom_web_v1', JSON.stringify(PROG)); } catch (e) {} if (typeof window !== 'undefined' && typeof window.progresoSyncProgramar === 'function') { try { window.progresoSyncProgramar(); } catch (e) { } } }
 function ck(m, s, i) { return m + '|' + s + '|' + i; }
 function countClasses(mods) { var n = 0; (mods || []).forEach(function (m) { m.specialties.forEach(function (s) { n += s.classes.length; }); }); return n; }
+// total de temas/clases del curso: usa el hub (secciones) y, si aún no cargó, el curso clásico
+function totalClases() {
+  var n = 0;
+  (DATA.secciones || []).forEach(function (s) { (s.capitulos || []).forEach(function (c) { n += (c.temas || []).length; }); });
+  if (!n) n = countClasses(DATA.curso || []);
+  return n;
+}
 function seenCount() { return Object.keys(PROG.seen).length; }
 function totalExamsDone() { return Object.keys(PROG.exams).length + Object.keys(PROG.rec).length; }
 

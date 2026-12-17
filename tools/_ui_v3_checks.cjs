@@ -92,11 +92,11 @@ module.exports = async function (page, sleep, B, OUT, codigo) {
     if (v.gridViejo) throw new Error('quedan catálogos duplicados en Inicio (' + v.gridViejo + ')');
   });
 
-  await B('Repaso: 3 sub-pestañas y catálogo de flashcards', async function () {
+  await B('Repaso: 4 sub-pestañas (Repaso de hoy · Flashcards · MedLingo · Favoritas) y catálogo de flashcards', async function () {
     await page.evaluate(function () { navigate('repaso|flash'); });
     await sleep(2400);
     const v = await page.evaluate(function () { return { chips: document.querySelectorAll('.subnav .chip').length, cards: document.querySelectorAll('#content .card').length }; });
-    if (v.chips !== 3) throw new Error('chips: ' + v.chips);
+    if (v.chips !== 4) throw new Error('chips: ' + v.chips);
     if (!v.cards) throw new Error('sin mazos');
   });
 

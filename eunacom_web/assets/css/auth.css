@@ -122,3 +122,6 @@ body.app-locked { overflow: hidden; }
   #authGate > .ag-card[hidden]{display:none}
 }
 
+
+/* ── a11y: botón principal con contraste AA (blanco sobre #B4557B = 4.64) ── */
+.ag-btn{ background:linear-gradient(140deg,#B4557B,#A95577); }

@@ -731,3 +731,9 @@ html[data-theme="dark"] .pdf-canvas-wrap{background:#20161C}
 .zoom-img{max-width:100%;max-height:76vh;transform-origin:center center;transition:transform .12s ease;border-radius:10px}
 @media(max-width:520px){.zoom-box{max-width:100vw;max-height:94vh;border-radius:12px}.zoom-img{max-height:70vh}}
 
+
+/* ── a11y (WCAG AA): texto blanco sobre acento con contraste ≥ 4.5 y --faint más legible ── */
+:root{ --faint:#766370; --btn1:#B4557B; --btn2:#A95577; }
+.btn:not(.ghost):not(.soft){ background:linear-gradient(140deg,var(--btn1),var(--btn2)); }
+.chip.on, .tab2.on{ background:linear-gradient(140deg,var(--btn1),var(--btn2)); }
+.opt-main.sel .let, .dots span.on{ background:linear-gradient(140deg,var(--btn1),var(--btn2)); }

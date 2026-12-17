@@ -172,7 +172,7 @@ function renderCuestCatalogo() {
     const nombre = ((lista.filter(function (x) { return x.grupo === g; })[0] || {}).grupoNombre) || g;
     h += '<button class="chip' + (f.grupo === g ? ' on' : '') + '" data-cfiltro="' + esc(g) + '">' + esc(nombre) + ' (' + grupos[g] + ')</button>';
   });
-  h += '</div><div style="margin-left:auto;min-width:220px;flex:1;max-width:340px"><input id="cuestQ" type="search" placeholder="Buscar cuestionario o especialidad…" value="' + esc(f.q) + '" style="width:100%;padding:9px 13px;border-radius:999px;border:1px solid var(--line);font-size:13.5px"></div></div>';
+  h += '</div><div style="margin-left:auto;min-width:220px;flex:1;max-width:340px"><input id="cuestQ" type="search" aria-label="Buscar cuestionario o especialidad" placeholder="Buscar cuestionario o especialidad…" value="' + esc(f.q) + '" style="width:100%;padding:9px 13px;border-radius:999px;border:1px solid var(--line);font-size:13.5px"></div></div>';
   const q = norm(f.q);
   const filtrados = lista.filter(function (x) {
     if (f.grupo !== 'todos' && x.grupo !== f.grupo) return false;
