@@ -104,7 +104,7 @@ function renderProgreso(tab) {
   let h = '<div class="h2">' + ico('chart-line', 20) + ' Mi progreso y analítica</div>' +
     '<div class="sub">Puntuaciones, áreas de mejora, banco de errores y respaldo de tu avance.</div>';
   h += '<div class="chips" style="margin-bottom:16px">' +
-    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['analitica', 'Analítica', 'pie-chart'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
+    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['analitica', 'Analítica', 'pie-chart'], ['plan', 'Plan', 'calendar'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
       .map(function (t) { return '<button class="chip' + (tab === t[0] ? ' on' : '') + '" data-ptab="' + t[0] + '">' + ico(t[2], 13) + ' ' + t[1] + '</button>'; }).join('') +
     '<button class="btn mini soft" style="margin-left:auto" data-nav="cuest">' + ico('clipboard-list', 13) + ' Ir a cuestionarios</button></div>';
   if (tab === 'resumen') {
@@ -278,6 +278,7 @@ function renderProgreso(tab) {
       '<tr><td>Aportes de Telegram revisados</td><td><b>' + tgStats().vistos + ' / ' + tgStats().total + '</b></td></tr>' +
       '</table></div></div>';
   }
+  if (tab === 'plan' && typeof planHtml === 'function') h += planHtml();
   $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
   refreshIcons();
   $$('[data-ptab]').forEach(function (b) { b.onclick = function () { renderProgreso(b.getAttribute('data-ptab')); }; });

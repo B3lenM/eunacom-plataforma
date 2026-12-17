@@ -72,13 +72,8 @@ function renderInicio() {
   }
   h += '</div>';
 
-  // Repaso de hoy (repetición espaciada)
-  var srsN = (typeof srsDue === 'function') ? srsDue().length : 0;
-  h += '<div class="card click home-reto' + (srsN ? '' : ' done') + '" style="margin:0 0 14px" data-nav="repaso|srs">' +
-    '<div class="row" style="gap:8px;align-items:center"><span class="badge tg">' + ico('repeat', 11) + ' Repaso de hoy</span>' +
-    '<span class="badge ' + (srsN ? 'ok' : 'soft') + '" style="margin-left:auto">' + srsN + ' pendiente' + (srsN === 1 ? '' : 's') + '</span></div>' +
-    '<h3>' + (srsN ? 'Tienes ' + srsN + ' pregunta' + (srsN === 1 ? '' : 's') + ' para repasar hoy' : 'Sin repasos pendientes') + '</h3>' +
-    '<p>Los fallos y las preguntas marcadas vuelven aquí según su intervalo (SM-2).</p></div>';
+  // «¿Qué hago hoy?» (planificador: repaso SRS, reto, meta diaria, área débil, plan)
+  if (typeof planHoyHtml === 'function') h += planHoyHtml();
 
   // Accesos directos (sin duplicar catálogos)
   var secs = DATA.secciones || [];

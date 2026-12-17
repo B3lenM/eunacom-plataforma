@@ -60,6 +60,7 @@ function renderNav() {
     html += navItem('list-checks', 'Historial', null, 'prog|historial', state.progTab === 'historial');
     html += navItem('activity', 'Áreas de mejora', null, 'prog|areas', state.progTab === 'areas');
     html += navItem('pie-chart', 'Analítica', null, 'prog|analitica', state.progTab === 'analitica');
+    html += navItem('calendar', 'Plan', null, 'prog|plan', state.progTab === 'plan');
     html += navItem('target', 'Banco de errores', errN2, 'prog|banco', state.progTab === 'banco');
     html += navItem('database', 'Respaldo', null, 'prog|datos', state.progTab === 'datos');
     n.innerHTML = html; refreshIcons(); return;
