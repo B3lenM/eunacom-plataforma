@@ -131,6 +131,28 @@ function tgFecha(r) {
   var d = new Date(r.fecha);
   return isNaN(d) ? '' : d.toLocaleDateString('es-CL');
 }
+// ── descarga del material de Telegram (nombre limpio + conserva la extensión) ──
+function tgNombreDescarga(r) {
+  if (!r) return 'documento.pdf';
+  var ext = (String(r.rutaLocal || '').match(/\.[A-Za-z0-9]{1,6}$/) || [''])[0];
+  var n = String(r.nombreArchivo || r.titulo || 'documento')
+    .replace(/[\\/:*?"<>|\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!n) n = 'documento';
+  if (ext) {
+    if (n.toLowerCase().slice(-ext.length) !== ext.toLowerCase()) n += ext;
+    if (n.length > 108) n = n.slice(0, 108 - ext.length).trim() + ext;
+  } else if (n.length > 108) n = n.slice(0, 108).trim();
+  return n;
+}
+function tgHrefDescarga(r) { return (r && r.rutaLocal) ? r.rutaLocal : ''; }
+function tgBotonDescarga(r, clases, etiqueta) {
+  var href = tgHrefDescarga(r);
+  if (!href) return '';
+  var nom = tgNombreDescarga(r);
+  return '<a class="' + (clases || 'btn mini soft') + '" href="' + esc(href) + '" download="' + esc(nom) + '"' +
+    ' title="Descargar' + (r.peso ? ' · ' + esc(r.peso) : '') + '" aria-label="Descargar ' + esc(nom) + '">' +
+    ico('download', 13) + ' ' + esc(etiqueta || 'Descargar') + '</a>';
+}
 // fila unificada (mismo formato que los videos y los PDF del curso)
 function tgFila(r) {
   var visto = tgVisto(r.id);
@@ -153,6 +175,7 @@ function tgFila(r) {
     (visto ? '<span class="badge ok">' + ico('check', 11) + ' revisado</span>' : '') +
     '<div class="row" style="gap:6px">' +
     '<button class="btn mini" data-tg="' + esc(r.id) + '">' + ico('play', 13) + ' Ver aquí</button>' +
+    tgBotonDescarga(r, 'btn mini soft', 'Descargar') +
     '<button class="btn mini soft" data-tgvisto="' + esc(r.id) + '">' + (visto ? 'No revisado' : 'Marcar revisado') + '</button>' +
     '</div></div>';
 }
@@ -201,7 +224,7 @@ function tgCuerpoDescarga(r) {
     '<p class="sub" style="margin:4px 0 0">' + (r.peso ? esc(r.peso) + ' · ' : '') +
     'Este formato no se previsualiza dentro de la plataforma: descárgalo y ábrelo en tu equipo.</p>' +
     '<div class="row" style="gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap">' +
-    (url ? '<a class="btn mini" href="' + esc(url) + '" download>' + ico('download', 13) + ' Descargar</a>' +
+    (url ? tgBotonDescarga(r, 'btn mini', 'Descargar') +
       '<a class="btn mini soft" href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('external-link', 13) + ' Abrir en nueva pestaña</a>' : '') +
     (tme ? '<a class="btn mini ghost" href="' + esc(tme) + '" target="_blank" rel="noopener">' + ico('send', 13) + ' Ver el mensaje en Telegram</a>' : '') +
     '</div></div>';
@@ -286,6 +309,7 @@ function tgCuerpoPdf(r) {
     '<button class="pbtn" data-tgpdf="prev">' + ico('chevron-left', 15) + '</button>' +
     '<span class="pdf-page">Página <b data-tgpdf-page>1</b> / <b data-tgpdf-total>?</b></span>' +
     '<button class="pbtn" data-tgpdf="next">' + ico('chevron-right', 15) + '</button>' +
+    (tgHrefDescarga(r) ? '<a class="pbtn" href="' + esc(tgHrefDescarga(r)) + '" download="' + esc(tgNombreDescarga(r)) + '" title="Descargar PDF" aria-label="Descargar ' + esc(tgNombreDescarga(r)) + '">' + ico('download', 15) + ' Descargar</a>' : '') +
     '</div>' +
     '<div class="pdf-canvas-wrap" data-tgpdf-wrap style="min-height:420px"><canvas class="pdf-canvas" id="pcanvas"></canvas><div class="empty" data-tgpdf-msg>Preparando el documento…</div></div>' +
     (r.peso ? '<div class="visor-doc-bar"><span class="badge soft">' + esc(r.peso) + '</span><span class="badge ok">' + ico('check', 11) + ' dentro de la plataforma</span></div>' : '') +
@@ -457,6 +481,8 @@ function tgAcciones(r, visto, fav) {
     '<button class="btn mini' + (visto ? ' soft' : '') + '" data-tgvisto="' + esc(r.id) + '">' + ico('check-check', 13) + ' ' + (visto ? 'Quitar de vistos' : 'Marcar como visto') + '</button>' +
     '<button class="btn mini' + (fav ? ' soft' : '') + '" data-tgfav="' + esc(r.id) + '">' + ico('star', 13) + ' ' + (fav ? 'Quitar de favoritos' : 'Guardar en favoritos') + '</button>' +
     '<button class="btn mini soft" id="visorCopiar">' + ico('copy', 13) + ' Copiar ficha</button>' +
+    tgBotonDescarga(r, 'btn mini', 'Descargar archivo') +
+    (typeof tgUrlTelegram === 'function' && tgUrlTelegram(r) ? '<a class="btn mini ghost" href="' + esc(tgUrlTelegram(r)) + '" target="_blank" rel="noopener">' + ico('send', 13) + ' Abrir en Telegram</a>' : '') +
     (r.seccionId ? '<button class="btn mini ghost" data-nav="sec|' + esc(r.seccionId) + '">' + ico('folder-tree', 13) + ' Ir a la especialidad</button>' : '') +
     (r.posibleCuestionario ? '<button class="btn mini ghost" data-nav="cuest">' + ico('clipboard-list', 13) + ' Convertir en cuestionario</button>' : '') +
     '</div><label class="visor-nota-lbl">Mi nota personal</label>' +
@@ -639,6 +665,8 @@ function tgStats() {
 }
 // delegación de eventos (funciona en todas las vistas)
 document.addEventListener('click', function (e) {
+  // las descargas (a[download]) y enlaces externos se dejan pasar sin interceptar
+  if (e.target.closest && e.target.closest('a[download]')) return;
   var b = e.target.closest('[data-tg]');
   if (b) { e.preventDefault(); abrirAporte(b.getAttribute('data-tg')); return; }
   var fv = e.target.closest('[data-tgfav]');

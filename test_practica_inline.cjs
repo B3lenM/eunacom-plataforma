@@ -29,6 +29,15 @@ srv.listen(PORT, async function () {
   const browser = await puppeteer.launch({ headless: 'new', executablePath: CHROME, args: ['--no-first-run'] });
   const page = await browser.newPage();
   await page.setViewport({ width: 1440, height: 980 });
+  // modo demo solo para el test (se intercepta firebase-config.js sin tocar el repo)
+  await page.setRequestInterception(true);
+  page.on('request', function (req) {
+    if (/firebase-config\.js/.test(req.url())) {
+      const body = fs.readFileSync(path.join(ROOT, 'assets/js/firebase-config.js'), 'utf8').replace('AUTH_MODO_DEMO = false', 'AUTH_MODO_DEMO = true');
+      req.respond({ status: 200, contentType: 'text/javascript', body: body }); return;
+    }
+    req.continue();
+  });
   page.on('pageerror', function (e) { errors.push('PAGEERROR ' + e.message.slice(0, 170)); });
   page.on('console', function (m) {
     if (m.type() !== 'error') return;

@@ -102,3 +102,23 @@ body.app-locked { overflow: hidden; }
 .ap-code-out { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: center; margin-bottom: 12px; padding: 12px; border-radius: 14px; background: var(--acc-soft, #FCEBF0); border: 1px solid #F0DCE6; }
 .ap-code-out b { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; letter-spacing: .06em; color: var(--acc-ink, #A95577); }
 
+
+/* ── v3 · login editorial en dos paneles (marca + acceso) ── */
+.ag-brand{display:none}
+@media (min-width:960px){
+  #authGate{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);padding:0;align-items:stretch}
+  .ag-brand{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:44px 48px;
+    background:radial-gradient(700px 420px at 10% 0%, #FCEBF0 0%, rgba(252,235,240,0) 65%),radial-gradient(620px 380px at 100% 100%, #F3EEFA 0%, rgba(243,238,250,0) 65%),linear-gradient(160deg,#FFFDFE,#FDF4F8);
+    border-right:1px solid var(--line,#F3DCE3)}
+  .ag-brand-top img{width:min(300px,70%);height:auto}
+  .ag-brand-eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-ink,#A95577);font-weight:700;margin-bottom:12px}
+  .ag-brand h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.16;letter-spacing:-.02em;color:#3B2C33;margin:0 0 22px}
+  .ag-brand ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .ag-brand li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#6E5C64;line-height:1.45}
+  .ag-brand li i{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:#fff;color:var(--acc-ink,#A95577);border:1px solid var(--line,#F3DCE3)}
+  .ag-brand li svg{width:15px;height:15px}
+  .ag-brand-foot{font-size:11.5px;color:#94838B}
+  #authGate > .ag-card{align-self:center;justify-self:center;margin:26px}
+  #authGate > .ag-card[hidden]{display:none}
+}
+

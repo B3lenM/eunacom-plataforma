@@ -20,6 +20,21 @@
 <body class="app-locked">
 <!-- ══════════ PUERTA DE ACCESO (bloquea todo el contenido hasta validar la sesión) ══════════ -->
 <div id="authGate" role="dialog" aria-modal="true" aria-label="Acceso a la plataforma">
+  <aside class="ag-brand" aria-hidden="true">
+    <div class="ag-brand-top">
+      <img src="assets/img/logo-eunacom.svg" alt="EUNACOM">
+    </div>
+    <div class="ag-brand-mid">
+      <div class="ag-brand-eyebrow">Plataforma de estudio</div>
+      <h2>Tu preparación EUNACOM,<br>ordenada y en un solo lugar.</h2>
+      <ul>
+        <li><i data-lucide="book-open"></i><span>Estudio por especialidad con libro, video y práctica</span></li>
+        <li><i data-lucide="target"></i><span>Reto diario de 10 preguntas y banco de errores</span></li>
+        <li><i data-lucide="chart-line"></i><span>Progreso, historial y áreas de mejora</span></li>
+      </ul>
+    </div>
+    <div class="ag-brand-foot">Acceso por invitación · tu progreso queda en este dispositivo</div>
+  </aside>
   <!-- verificando -->
   <div class="ag-card ag-wide" id="agLoad">
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
@@ -187,6 +202,7 @@ window.addEventListener('load', function () {
 <script src="assets/js/practica_inline.js"></script>
 <script src="assets/js/practica.js"></script>
 <script src="assets/js/cuestionarios.js"></script>
+<script src="assets/js/reto.js"></script>
 <script src="assets/js/progreso.js"></script>
 <script src="assets/js/router.js"></script>
 <script src="assets/js/extras.js"></script>
