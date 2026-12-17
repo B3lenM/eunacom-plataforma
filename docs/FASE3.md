@@ -29,7 +29,28 @@ node tools/test_fase3.cjs   # 2/2 OK: panel ▸ Reportes (bandeja + marcar resue
 grep -c 'match /reportes' firestore.rules   # 1
 ```
 
-## Pendiente de Fase 3
-- **CRUD del banco** desde el panel (aprobar/rechazar preguntas importadas sin editar el JSON a mano).
-- **Actividad agregada** (métricas por usuaria/curso para la administradora).
-- **Casos clínicos seriados / algoritmos de manejo** (el esquema v2 ya soporta `imagen`).
+## Entregado — iteración 3b: CRUD del banco en el panel + actividad agregada
+### Panel de la administradora ▸ pestaña «Banco»
+- Lista las **preguntas importadas** (`banco_importado.json`) con su estado (`borrador` / `aprobada` /
+  `rechazada`), área, dificultad y referencia; contador arriba `X aprobada(s) · Y en borrador · Z rechazada(s)`.
+- Botones **«Aprobar»** y **«Rechazar»** (`data-ap-bok` / `data-ap-bno`) → `AuthBackend.bancoEstadoSet(qid, estado)`
+  guarda el **override** en Firestore `banco_estados/{qid}` `{ estado, ts }` (demo: localStorage).
+- `cuestionarios.js → loadCuest()` **aplica los overrides** sobre `banco_importado.preguntas[*].estadoRevision`
+  antes de filtrar por `aprobada` → aprobar/rechazar tiene efecto real en el catálogo del alumnado
+  (sin editar el JSON a mano).
+- **Reglas**: `banco_estados/{qid}` → lectura con sesión (`haySesion()`), escritura **solo `esAdmin()`**.
+
+### Actividad agregada
+- Línea resumen (`#apSum`) en el panel, recalculada en cada pestaña:
+  `N solicitud(es) pendiente(s) · M usuario(s) activo(s) (B bloqueado(s)) · R reporte(s) sin resolver`.
+
+### Pruebas
+```bash
+node tools/test_fase3b.cjs   # 3/3 OK: resumen · aprobar importada (override 'aprobada') · loadCuest la incluye
+grep -c 'match /banco_estados' firestore.rules   # 1
+```
+
+## Pendiente de Fase 3 (fuera de esta iteración)
+- **Casos clínicos seriados / algoritmos de manejo** como campo estructurado (el esquema v2 ya soporta `imagen`).
+- Métricas de actividad más finas por usuaria (requiere exponer agregados por cuenta a la admin).
+

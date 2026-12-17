@@ -4,10 +4,14 @@
 function loadCuest() {
   if (DATA.cuestionarios) return Promise.resolve(DATA.cuestionarios);
   var gf = (typeof loadGforms === 'function') ? loadGforms() : Promise.resolve(null);
-  return Promise.all([loadData('cuestionarios'), gf, loadData('banco_importado')]).then(function (r) {
+  var eb = (typeof AuthBackend !== 'undefined' && AuthBackend.bancoEstados) ? AuthBackend.bancoEstados().catch(function () { return {}; }) : Promise.resolve({});
+  return Promise.all([loadData('cuestionarios'), gf, loadData('banco_importado'), eb]).then(function (r) {
     var d = r[0] || { cuestionarios: [] };
     var g = r[1];
     var bv = r[2];
+    var estB = r[3] || {};
+    // estados de revisión de la administradora (override de estadoRevision)
+    if (bv && Array.isArray(bv.preguntas)) bv.preguntas.forEach(function (q) { var o = estB[q.id]; if (o && o.estado) q.estadoRevision = o.estado; });
     d.cuestionarios = d.cuestionarios || [];
     var ya = {};
     d.cuestionarios.forEach(function (c) { ya[c.id] = 1; });

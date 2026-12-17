@@ -235,6 +235,21 @@
     return true;
   };
 
+  // ── 9 · estados de revisión del banco importado (override de estadoRevision) ──
+  Backend.bancoEstadoSet = async function (qid, estado) {
+    var e = String(estado || '');
+    if (e !== 'aprobada' && e !== 'rechazada' && e !== 'borrador') return false;
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_banco_estados', {}); l[qid] = { estado: e, ts: Date.now() }; escribir('eunacom_demo_banco_estados', l); return true; }
+    await Backend._set('banco_estados', qid, { estado: e, ts: Date.now() }, true);
+    return true;
+  };
+  Backend.bancoEstados = async function () {
+    if (Backend.modo === 'demo') return leer('eunacom_demo_banco_estados', {});
+    var arr = await Backend._query('banco_estados');
+    var out = {}; (arr || []).forEach(function (x) { out[x.id] = x; });
+    return out;
+  };
+
   // ── 6 · adaptadores Firestore (se inyectan desde auth-guard con el SDK) ──
   Backend.conectar = function (api) {
     Backend._get = api.get; Backend._set = api.set; Backend._update = api.update;

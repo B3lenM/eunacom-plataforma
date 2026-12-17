@@ -121,6 +121,13 @@ service cloud.firestore {
       allow read, update, delete: if esAdmin();
     }
 
+    // ── 7 · Estados de revisión del banco importado (override de estadoRevision) ──
+    // Las sesiones leen los estados (para mostrar solo 'aprobada'); solo la admin los escribe.
+    match /banco_estados/{qid} {
+      allow read: if haySesion();
+      allow write: if esAdmin();
+    }
+
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
   }
 }
