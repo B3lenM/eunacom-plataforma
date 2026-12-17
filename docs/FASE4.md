@@ -1,3 +1,35 @@
+# Publicar la plataforma · hosting
+
+## Netlify (actual)
+`netlify.toml`: publica `eunacom_web` + Function `netlify/functions/content.js` (valida ID token
+de Firebase y sirve los JSON de datos con 401 sin sesión) + redirect `/assets/data/*` → Function.
+Variables necesarias en Netlify (contexto *production*): `FIREBASE_PROJECT_ID=eunacom-plataforma`
+y, si se usa el asistente IA, `AI_API_KEY` (opcional).
+
+> **Estado (17-dic-2026):** la cuenta de Netlify agotó sus créditos → todos los deploys quedan
+> `error: Skipped due to account credit usage exceeded` y `netlify deploy` responde `Forbidden`.
+> No es un problema del repo: hasta que el equipo renueve/suba plan, Netlify no publica.
+
+## GitHub Pages (gratis, repo público)
+Workflow `.github/workflows/paginas.yml` → sube `eunacom_web` como sitio estático.
+Pasos, una sola vez:
+1. GitHub ▸ repo ▸ **Settings ▸ General ▸ Change visibility ▸ Make public** (Pages gratis = repo público).
+2. **Settings ▸ Pages ▸ Build and deployment ▸ Source: GitHub Actions**.
+3. Actions ▸ «Publicar en GitHub Pages» ▸ *Re-run jobs* (o un push a `main`).
+4. URL: `https://b3lenm.github.io/eunacom-plataforma/`
+
+Sin Function en Pages: `dataFetch` (auth-guard.js) detecta 404/405/501 en `/.netlify/functions/content`
+y cae al fetch estático del JSON (`assets/data/…`), así la app funciona igual (en Netlify no cambia nada:
+un 401 por token inválido sigue siendo fail-closed). En Pages los JSON de datos son públicos, y
+`/.netlify/functions/asistente` y `telegram-pdf` (opcionales) no existen.
+Límites de Pages: sitio ≤ 1 GB (eunacom_web pesa ~768 MB), archivo ≤ 100 MB, ~100 GB/mes de tráfico.
+
+## Cloudflare Pages (gratis, repo privado, Functions incluidas)
+Límites: archivo **≤ 25 MiB** (hay 3 que lo superan: `assets/aportes/124__Compilado_completo.pdf` 61 M,
+`assets/aportes/123__Pruebas_preparacion_EUNACOM_2016.zip` 48 M y `assets/data/examenes.json` 31 M),
+≤ 20 000 archivos (hay 2 463), 500 builds/mes, Functions dentro del plan gratuito de Workers.
+Habría que excluir/dividir esos 3 archivos antes de elegir esta vía.
+
 # Fase 4 · Casos clínicos seriados + actividad por usuaria + diagnóstico de producción
 
 ## 1 · Casos clínicos seriados (viñeta compartida)

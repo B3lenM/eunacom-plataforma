@@ -54,7 +54,11 @@ function activarDataFetch() {
     const user = auth && auth.currentUser;
     if (!user) return new Response(JSON.stringify({ error: 'unauthorized' }), { status: 401, headers: { 'Content-Type': 'application/json' } });
     const token = await user.getIdToken();
-    return fetch(CONTENT_FN + '?path=' + encodeURIComponent(u), { headers: { Authorization: 'Bearer ' + token } });
+    const r = await fetch(CONTENT_FN + '?path=' + encodeURIComponent(u), { headers: { Authorization: 'Bearer ' + token } });
+    // Hosting SIN Function (p. ej. GitHub Pages): la ruta devuelve 404/405/501 → se sirve el JSON estático.
+    // En Netlify la Function existe: un 401/400 por token inválido NO entra aquí (sigue fail-closed).
+    if (r.status === 404 || r.status === 405 || r.status === 501) return fetch(url, opts);
+    return r;
   };
 }
 function desactivarDataFetch() { try { delete window.dataFetch; } catch (e) { } }

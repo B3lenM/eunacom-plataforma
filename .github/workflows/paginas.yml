@@ -1,0 +1,44 @@
+name: Publicar en GitHub Pages
+
+# Publica eunacom_web como sitio estático (gratis, sin créditos de Netlify).
+# Requisitos (una vez, en GitHub):
+#   · Repositorio PÚBLICO (Settings → General → Change visibility → Public)  [Pages gratis = repo público]
+#   · Settings → Pages → Build and deployment → Source: GitHub Actions
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'eunacom_web/**'
+      - '.github/workflows/paginas.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empaquetar eunacom_web
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: eunacom_web
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4
