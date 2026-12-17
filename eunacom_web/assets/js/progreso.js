@@ -104,7 +104,7 @@ function renderProgreso(tab) {
   let h = '<div class="h2">' + ico('chart-line', 20) + ' Mi progreso y analítica</div>' +
     '<div class="sub">Puntuaciones, áreas de mejora, banco de errores y respaldo de tu avance.</div>';
   h += '<div class="chips" style="margin-bottom:16px">' +
-    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['analitica', 'Analítica', 'pie-chart'], ['plan', 'Plan', 'calendar'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
+    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['analitica', 'Analítica', 'pie-chart'], ['plan', 'Plan', 'calendar'], ['logros', 'Logros', 'award'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
       .map(function (t) { return '<button class="chip' + (tab === t[0] ? ' on' : '') + '" data-ptab="' + t[0] + '">' + ico(t[2], 13) + ' ' + t[1] + '</button>'; }).join('') +
     '<button class="btn mini soft" style="margin-left:auto" data-nav="cuest">' + ico('clipboard-list', 13) + ' Ir a cuestionarios</button></div>';
   if (tab === 'resumen') {
@@ -221,19 +221,28 @@ function renderProgreso(tab) {
     const errIds = Object.keys(c.err).filter(function (k) { return (c.err[k] || {}).veces > 0; });
     const marcadas = Object.keys(c.flags).filter(function (k) { return c.flags[k]; });
     const idx = cuestIdxMap();
+    const fLibro = state.libroQ || '';
+    const libro = (typeof libroErroresLista === 'function') ? libroErroresLista(fLibro) : [];
     h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">';
-    h += '<div class="card"><h3>' + ico('target', 16) + ' Banco de errores (' + errIds.length + ')</h3>' +
+    h += '<div class="card"><h3>' + ico('target', 16) + ' Libro de errores (' + errIds.length + ')</h3>' +
       '<p class="sub">Se alimenta solo con lo que fallaste; al acertarla en un repaso posterior se limpia automáticamente.</p>' +
       '<div class="row" style="margin-bottom:10px">' +
       (errIds.length ? '<button class="btn" data-nav="cuestcfg|@errores">Practicar los ' + errIds.length + '</button>' +
-        '<button class="btn mini soft" id="errClean">Marcar todos como repasados</button>' : '<span class="pill ok">Sin errores pendientes</span>') + '</div>';
-    errIds.slice(0, 12).forEach(function (qid) {
-      const it = idx[qid]; if (!it) return;
-      h += '<div class="area-row"><span class="nm" style="font-weight:500;font-size:13px">' + esc(it.q.enunciado.slice(0, 82)) + '…</span>' +
-        '<span class="pill peach">' + (c.err[qid].veces || 1) + ' fallo(s)</span>' +
-        '<span class="pill lav">' + esc(espNombre(it.q.especialidad)) + '</span>' +
-        '<button class="btn mini ghost" data-revisar="' + esc(qid) + '">Ver</button></div>';
-    });
+        '<button class="btn mini soft" id="libroPdf">' + ico('file-text', 13) + ' Exportar libro de errores (PDF)</button>' +
+        '<button class="btn mini soft" id="errClean">Marcar todos como repasados</button>' : '<span class="pill ok">Sin errores pendientes</span>') + '</div>' +
+      (errIds.length ? '<div class="row" style="margin-bottom:8px"><input id="libroQ" type="search" aria-label="Filtrar errores" placeholder="Filtrar por texto, especialidad o tema…" value="' + esc(fLibro) + '" style="flex:1;min-width:180px;padding:8px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-size:13px"><span class="pill">' + libro.length + ' / ' + errIds.length + '</span></div>' : '');
+    if (errIds.length) {
+      libro.slice(0, 40).forEach(function (x) {
+        var q3 = x.it.q;
+        h += '<div class="area-row"><span class="nm" style="font-weight:500;font-size:13px">' + esc(String(q3.enunciado || '').slice(0, 82)) + '…</span>' +
+          '<span class="pill peach">' + x.veces + ' fallo(s)</span>' +
+          '<span class="pill lav">' + esc(espNombre(q3.especialidad)) + '</span>' +
+          (x.nota ? '<span class="pill">' + ico('notebook-pen', 11) + ' nota</span>' : '') +
+          '<button class="btn mini ghost" data-revisar="' + esc(x.qid) + '">Ver</button></div>';
+      });
+      if (!libro.length) h += '<p class="sub" style="margin:8px 0 0">Ningún error coincide con «' + esc(fLibro) + '».</p>';
+      if (libro.length > 40) h += '<p class="sub" style="margin:8px 0 0">Mostrando 40 de ' + libro.length + ' (el PDF incluye todos).</p>';
+    }
     h += '</div>';
     h += '<div class="card"><h3>' + ico('flag', 16) + ' Preguntas marcadas (' + marcadas.length + ')</h3>' +
       '<p class="sub">Marca con <span class="kbd">F</span> durante la práctica para volver a ellas.</p>' +
@@ -280,6 +289,7 @@ function renderProgreso(tab) {
       '</table></div></div>';
   }
   if (tab === 'plan' && typeof planHtml === 'function') h += planHtml();
+  if (tab === 'logros' && typeof logrosHtml === 'function') h += logrosHtml();
   $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
   refreshIcons();
   $$('[data-ptab]').forEach(function (b) { b.onclick = function () { renderProgreso(b.getAttribute('data-ptab')); }; });
@@ -287,6 +297,20 @@ function renderProgreso(tab) {
   $$('[data-revisar]').forEach(function (b) { b.onclick = function () { cuestVerPregunta(b.getAttribute('data-revisar')); }; });
   const mg = $('#metaGo');
   if (mg) mg.onclick = function () { const v = +($('#metaDia') || {}).value || 20; cuestProg().meta.diaria = v; save(); renderProgreso('resumen'); };
+  const lq = $('#libroQ');
+  if (lq) {
+    let lt = null;
+    lq.oninput = function () {
+      state.libroQ = lq.value;
+      clearTimeout(lt);
+      lt = setTimeout(function () {
+        renderProgreso('banco');
+        setTimeout(function () { var i2 = document.getElementById('libroQ'); if (i2) { i2.focus(); try { i2.setSelectionRange(i2.value.length, i2.value.length); } catch (e) { } } }, 0);
+      }, 300);
+    };
+  }
+  const lp = $('#libroPdf');
+  if (lp) lp.onclick = function () { if (typeof libroErroresImprimir === 'function') libroErroresImprimir(); };
   const ec = $('#errClean');
   if (ec) ec.onclick = function () { const cc = cuestProg(); Object.keys(cc.err).forEach(function (k) { cc.err[k] = { veces: 0 }; }); save(); renderProgreso('banco'); };
   const ex = $('#expAll'); if (ex) ex.onclick = function () { exportarProgreso(); };

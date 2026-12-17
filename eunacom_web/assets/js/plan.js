@@ -49,7 +49,8 @@ function planHtml() {
     '<div class="row" style="gap:10px;margin-top:8px;align-items:center">' +
     '<label style="font-size:13.5px">Preguntas por día: <input id="planMeta" type="number" min="5" max="300" value="' + p.meta + '" style="width:84px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--txt)"></label>' +
     '<label style="font-size:13.5px">Horas por semana: <input id="planHoras" type="number" min="1" max="60" value="' + (cfg.horasSemana || 7) + '" style="width:84px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--txt)"></label>' +
-    '<button class="btn mini" id="planGo">' + ico('save', 13) + ' Guardar y recalcular</button></div>' +
+    '<button class="btn mini" id="planGo">' + ico('save', 13) + ' Guardar y recalcular</button>' +
+    '<button class="btn mini soft" id="pwaNotif">' + ico('bell', 13) + ' Activar recordatorios de repaso</button></div>' +
     '<p class="sub" style="margin:8px 0 0">El plan se recalcula en cada visita con tu rendimiento real y los pesos oficiales (37/16/16/12/8/6/5).</p></div>';
   h += '<div class="card" style="margin-bottom:14px"><h3>' + ico('target', 16) + ' Plan de hoy</h3>';
   if (p.due) h += '<div class="area-row"><span class="nm">Repaso espaciado (SRS)</span><span class="pill ok">' + p.due + ' pendientes</span><button class="btn mini" data-nav="repaso|srs">Repasar</button></div>';
