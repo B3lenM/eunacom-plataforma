@@ -267,13 +267,13 @@ async function entrar(email, codigo) {
   } finally { ocupado('agSubmit', false, 'Iniciar sesión'); }
 }
 
-// ── 5 · entrar como administradora (correo + contraseña de Firebase) ──
+// ── 5 · entrar como administradora (correo + contraseña de Firebase, mismo formulario) ──
 async function entrarAdmin(email, pass) {
   const em = P.normalizaEmail(email);
-  if (!P.esAdmin(em, ADMIN)) { mensaje('agErrorAdmin', 'Ese correo no es el de la administradora.', 'error'); return; }
-  if (!pass) { mensaje('agErrorAdmin', 'Escribe la contraseña de tu cuenta de administración.', 'error'); return; }
-  mensaje('agErrorAdmin', '', null);
-  ocupado('agSubmitAdmin', true, 'Entrando…');
+  if (!P.esAdmin(em, ADMIN)) { mensaje('agError', 'Ese correo no es el de la administradora.', 'error'); return; }
+  if (!pass) { mensaje('agError', 'Escribe la contraseña de tu cuenta de administración.', 'error'); return; }
+  mensaje('agError', '', null); mensaje('agInfo', '', null);
+  ocupado('agSubmit', true, 'Entrando…');
   try {
     if (modo === 'firebase') {
       await sdk.authM.signInWithEmailAndPassword(auth, em, pass);
@@ -285,7 +285,7 @@ async function entrarAdmin(email, pass) {
       const esperado = window.ADMIN_PASS_HASH || '';
       if (esperado) {
         const h = await P.hashTexto(pass, POL.pepper || '');
-        if (h !== esperado) { mensaje('agErrorAdmin', 'Contraseña incorrecta.', 'error'); return; }
+        if (h !== esperado) { mensaje('agError', 'Contraseña incorrecta.', 'error'); return; }
       }
       adminLogueado = true; uidActual = 'demo-admin';
       const veredicto = P.evaluarAcceso({ data: await BK.usuario('demo-admin') || {}, deviceId: device.id, sessionId: sessionId || (sessionId = P.uuid()), ahora: Date.now(), maxDispositivos: 99 });
@@ -295,8 +295,8 @@ async function entrarAdmin(email, pass) {
       setTimeout(ponerBotonesBarra, 800);
     }
   } catch (e) {
-    mensaje('agErrorAdmin', P.mensajeError(e), 'error');
-  } finally { ocupado('agSubmitAdmin', false, 'Entrar como administradora'); }
+    mensaje('agError', P.mensajeError(e), 'error');
+  } finally { ocupado('agSubmit', false, 'Iniciar sesión'); }
 }
 function veredictoEscritura(v) { return (v && v.escritura) || {}; }
 async function abrirContenidoAdmin() {
@@ -379,12 +379,11 @@ function enlazarUI() {
   const f = document.getElementById('agForm');
   if (f) f.addEventListener('submit', function (e) {
     e.preventDefault();
-    entrar(($('#agEmail') && $('#agEmail').value) || '', ($('#agPass') && $('#agPass').value) || '');
-  });
-  const fa = document.getElementById('agFormAdmin');
-  if (fa) fa.addEventListener('submit', function (e) {
-    e.preventDefault();
-    entrarAdmin(($('#agEmailAdmin') && $('#agEmailAdmin').value) || '', ($('#agPassAdmin') && $('#agPassAdmin').value) || '');
+    const em = ($('#agEmail') && $('#agEmail').value) || '';
+    const val = ($('#agPass') && $('#agPass').value) || '';
+    // La administradora entra por el MISMO formulario: su correo + contraseña de Firebase.
+    if (P.esAdmin(em, ADMIN)) return entrarAdmin(em, val);
+    return entrar(em, val);
   });
   const fs = document.getElementById('agFormSol');
   if (fs) fs.addEventListener('submit', function (e) {

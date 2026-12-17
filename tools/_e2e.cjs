@@ -30,7 +30,7 @@ module.exports = function run(opts) {
     await page.setRequestInterception(true);
     page.on('request', function (req) {
       if (/firebase-config\.js/.test(req.url())) {
-        const body = fs.readFileSync(path.join(ROOT, 'assets/js/firebase-config.js'), 'utf8').replace('AUTH_MODO_DEMO = false', 'AUTH_MODO_DEMO = true');
+        const body = fs.readFileSync(path.join(ROOT, 'assets/js/firebase-config.js'), 'utf8').replace('AUTH_MODO_DEMO = false', 'AUTH_MODO_DEMO = true') + (opts.extraConfig || '');
         req.respond({ status: 200, contentType: 'text/javascript', body: body }); return;
       }
       req.continue();

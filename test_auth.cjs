@@ -175,19 +175,19 @@ srv.listen(8951, async function () {
     });
     await sleep(400);
     await page.evaluate(function (em) {
-      document.getElementById('agEmailAdmin').value = em;
-      document.getElementById('agPassAdmin').value = 'contraseña-incorrecta';
+      document.getElementById('agEmail').value = em;
+      document.getElementById('agPass').value = 'contraseña-incorrecta';
     }, ADMIN);
-    await page.evaluate(function () { document.getElementById('agFormAdmin').dispatchEvent(new Event('submit', { cancelable: true })); });
+    await page.evaluate(function () { document.getElementById('agForm').dispatchEvent(new Event('submit', { cancelable: true })); });
     await sleep(1500);
-    const malo = await page.evaluate(function () { var e = document.getElementById('agErrorAdmin'); return e && !e.hidden ? e.innerText : ''; });
-    if (!/incorrecta/i.test(malo)) throw new Error('la contraseña incorrecta no fue rechazada: «' + malo + '»');
+    const malo = await page.evaluate(function () { var e = document.getElementById('agError'); return e && !e.hidden ? e.innerText : ''; });
+    if (!/incorrect/i.test(malo)) throw new Error('la contraseña incorrecta no fue rechazada: «' + malo + '»');
     console.log('   contraseña incorrecta → «' + malo.slice(0, 40) + '» (no entra)');
     await page.evaluate(function (em, cl) {
-      document.getElementById('agEmailAdmin').value = em;
-      document.getElementById('agPassAdmin').value = cl;
+      document.getElementById('agEmail').value = em;
+      document.getElementById('agPass').value = cl;
     }, ADMIN, ADMIN_PASS);
-    await page.evaluate(function () { document.getElementById('agFormAdmin').dispatchEvent(new Event('submit', { cancelable: true })); });
+    await page.evaluate(function () { document.getElementById('agForm').dispatchEvent(new Event('submit', { cancelable: true })); });
     await sleep(3000);
     const a = await page.evaluate(function () {
       return {

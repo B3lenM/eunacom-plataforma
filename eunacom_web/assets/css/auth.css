@@ -74,11 +74,6 @@ body.app-locked { overflow: hidden; }
 .ag-tabs2 { display: flex; gap: 6px; margin-top: 18px; background: var(--panel2, #FDF6F9); padding: 4px; border-radius: 999px; }
 .ag-tab { flex: 1; border: 0; background: transparent; border-radius: 999px; padding: 8px 10px; font: inherit; font-size: 12.8px; font-weight: 700; color: #8B7A82; cursor: pointer; }
 .ag-tab.on { background: #fff; color: var(--acc-ink, #A95577); box-shadow: 0 8px 18px -14px rgba(169, 85, 119, .7); }
-.ag-admin { margin-top: 16px; border-top: 1px solid var(--line2, #FAEDF2); padding-top: 10px; }
-.ag-admin summary { cursor: pointer; font-size: 12.4px; font-weight: 700; color: #94838B; list-style: none; }
-.ag-admin summary::-webkit-details-marker { display: none; }
-.ag-admin summary::before { content: '🔑 '; }
-.ag-admin form { margin-top: 6px; }
 .ag-demo { margin-top: 12px; padding: 9px 12px; border-radius: 12px; background: var(--lav, #F3EEFA); color: #6E5A8E; font-size: 12px; }
 
 /* ── panel de administración ── */

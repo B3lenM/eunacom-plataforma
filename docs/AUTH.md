@@ -20,8 +20,8 @@ Hay dos modos: **demo** (sin Firebase, todo local: ideal para probar la interfaz
 
 1. **Cualquiera** entra a la web → pestaña **«Solicitar acceso»** (nombre + correo) →
    se guarda en `solicitudes` con `estado: "pendiente"` y te llega un **correo de aviso** (EmailJS).
-2. **Tú** entras como administradora (`Acceso administrador` → tu correo + contraseña de Firebase) y
-   abres **«Administrar accesos»** (icono en la barra):
+2. **Tú** entras como administradora **por el mismo formulario de inicio de sesión** (tu correo de
+   administradora + tu contraseña de Firebase) y abres **«Administrar accesos»** (icono en la barra):
    - **Aprobar y asignar código** → genera `EUNA-XXXX-NN` (editable), lo guarda en
      `usuarios_autorizados/{correo}` y crea la capacidad `sesiones/{hash}` (solo se guarda el **hash**),
      marca la solicitud como `aprobada` y te ofrece **Copiar** / **Enviar por correo**.
@@ -37,14 +37,17 @@ Hay dos modos: **demo** (sin Firebase, todo local: ideal para probar la interfaz
 
 ## Entrada de la administradora
 
-- **Modo demo** (sin Firebase): despliega **«🔑 Acceso administrador»** en la puerta y entra con
-  `window.ADMIN_EMAIL` + tu contraseña. La contraseña **no se guarda en claro**: en
-  `firebase-config.js` vive solo su `ADMIN_PASS_HASH` (SHA-256 con el `pepper`).
-  Para cambiarla:
+No hay un apartado aparte: la puerta tiene **un solo formulario** (correo + contraseña/código).
+- Si el correo es `window.ADMIN_EMAIL`, el submit llama a `entrarAdmin()` → **Firebase Auth**
+  (correo + contraseña); `adminLogueado = true` y aparece el botón **«Administrar accesos»** (panel).
+- Cualquier otro correo sigue el flujo de alumna: `entrar()` verifica **correo + código** contra
+  `usuarios_autorizados` / `sesiones/{hash}`.
+- **Modo demo** (sin Firebase): con el correo de administradora la contraseña se compara con
+  `window.ADMIN_PASS_HASH` (SHA-256 con el `pepper`, nunca en claro). Para cambiarla:
   ```bash
   node tools/hash_admin.cjs "NuevaClave"     # pega el hash en window.ADMIN_PASS_HASH
   ```
-- **Con Firebase**: la contraseña la valida Firebase Auth (crea tu usuario en *Authentication → Users*);
+- **Con Firebase**: la contraseña la valida Firebase Auth (tu usuario debe existir en *Authentication → Users*);
   `ADMIN_PASS_HASH` deja de usarse. Recuerda poner el mismo correo en `firestore.rules` → `esAdmin()`.
 
 ## Comandos útiles
