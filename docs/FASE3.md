@@ -51,6 +51,6 @@ grep -c 'match /banco_estados' firestore.rules   # 1
 ```
 
 ## Pendiente de Fase 3 (fuera de esta iteración)
-- **Casos clínicos seriados / algoritmos de manejo** como campo estructurado (el esquema v2 ya soporta `imagen`).
-- Métricas de actividad más finas por usuaria (requiere exponer agregados por cuenta a la admin).
+- **Casos clínicos seriados / algoritmos de manejo** como campo estructurado (el esquema v2 ya soporta `imagen`). → **hecho en Fase 4** (`docs/FASE4.md`)
+- Métricas de actividad más finas por usuaria (requiere exponer agregados por cuenta a la admin). → **hecho en Fase 4** (colección `resumenes`, pestaña «Actividad»)
 

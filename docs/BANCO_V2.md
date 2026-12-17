@@ -16,6 +16,8 @@
 | `imagen` | URL o ruta (`https://…`, `/…`, `assets/…`) | no | imagen opcional (ECG, Rx…) |
 | `tags` | lista (CSV: `;` o `\|`) | no | p. ej. `formato;prueba` |
 | `estadoRevision` | `borrador` (def.) · `aprobada` · `rechazada` | no | **solo `aprobada` se muestra a estudiantes** |
+| `caso` | `{id, titulo, vineta}` | no | **caso clínico seriado**: viñeta compartida por varias preguntas (columnas CSV `caso_id · caso_titulo · caso_vineta`) |
+| `serie` | número | no | orden de la pregunta dentro del caso (CSV `caso_orden`) — se usa para ordenar la serie |
 
 Además el importador añade campos compatibles con el motor existente (`especialidad`, `tema`,
 `codigo`, `tieneImagen`, `explicaciones`) para que la pregunta funcione en el runner sin más cambios.
@@ -29,7 +31,11 @@ node tools/importar_banco.cjs <archivo.csv|json> --publicar # deja las nuevas co
 node tools/importar_banco.cjs <archivo.csv|json> --out ruta # escribe en otro archivo (p. ej. pruebas)
 ```
 
-- **CSV**: cabecera `enunciado,a,b,c,d,e,correcta,explicacion,explicacion_a,…,explicacion_e,area,subarea,dificultad,referencia,anio,imagen,tags,estadoRevision`. Parser propio con comillas dobles.
+- **CSV**: cabecera `enunciado,a,b,c,d,e,correcta,explicacion,explicacion_a,…,explicacion_e,area,subarea,dificultad,referencia,anio,imagen,tags,caso_id,caso_titulo,caso_vineta,caso_orden,estadoRevision`. Parser propio con comillas dobles.
+- **Casos clínicos seriados**: repite el mismo `caso_id` + `caso_vineta` en las preguntas de la serie y numera
+  con `caso_orden`. La web muestra la viñeta en un bloque **colapsable** `<details class="pi-caso">` sobre el
+  enunciado (`casoHtml(q)` en `cuestionarios.js`, usado por el runner y por `piPregunta` de la práctica inline).
+  Avisos: `caso_id sin caso_vineta` y `viñeta muy corta (< 80 car.)`.
 - **JSON**: array de preguntas (o `{preguntas:[…]}`) con el mismo esquema; `alternativas` puede ser array de `{letra,texto}`.
 - **Validación** por fila con **reporte**: nº de filas, válidas, nuevas, actualizadas y lista de **errores** (`fila N: motivo`) y avisos (explicación por alternativa incompleta, posible duplicado con cuestionarios existentes).
 - **Id estable**: `imp-` + sha1(enunciado normalizado) (10 hex). Reimportar el mismo archivo **actualiza** (no duplica); el mismo enunciado con distinto id también se actualiza en su registro.

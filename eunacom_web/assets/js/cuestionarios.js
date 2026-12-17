@@ -1,6 +1,15 @@
 // ══════════════════════════════════════════════════════════════
 // Motor de cuestionarios: catálogo, configuración, runner, resultados
 // ══════════════════════════════════════════════════════════════
+// caso clínico seriado: viñeta colapsable compartida por varias preguntas (q.caso = {id,titulo,vineta})
+function casoHtml(q) {
+  if (!q || !q.caso || !q.caso.vineta) return '';
+  var t = q.caso.titulo ? ' · ' + esc(q.caso.titulo) : '';
+  return '<details class="pi-caso" open data-caso="' + esc(q.caso.id || '') + '">' +
+    '<summary>' + ico('file-text', 13) + ' Caso clínico' + t + '</summary>' +
+    '<p>' + esc(String(q.caso.vineta)) + '</p></details>';
+}
+
 function loadCuest() {
   if (DATA.cuestionarios) return Promise.resolve(DATA.cuestionarios);
   var gf = (typeof loadGforms === 'function') ? loadGforms() : Promise.resolve(null);
@@ -668,7 +677,7 @@ function renderCuestRun() {
     (q.tieneImagen ? '<span class="pill peach">' + ico('image', 11) + ' con imagen en el PDF</span>' : '') +
     '<button class="chip' + (r.flags[qid] ? ' on' : '') + '" id="qFlag" style="margin-left:auto">' + ico('flag', 13) + ' Marcar (F)</button>' +
     '<button class="chip" id="qReport" title="Reportar un error en esta pregunta">' + ico('message-square-warning', 13) + ' Reportar error</button></div>' +
-    '<div class="q-stem" id="qStem">' + resaltar(qid, q.enunciado) + '</div>' +
+    '<div class="q-stem" id="qStem">' + casoHtml(q) + resaltar(qid, q.enunciado) + '</div>' +
     (q.imagen ? '<img class="q-img" data-zoom src="' + esc(q.imagen) + '" alt="Imagen de la pregunta" loading="lazy">' : '') +
     '<div class="resalt-tools">' + ico('highlighter', 13) + ' <span style="font-size:12px;color:var(--muted)">Selecciona texto y elige un color:</span>' +
     '<span class="sw c1" data-hl="c1"></span><span class="sw c2" data-hl="c2"></span><span class="sw c3" data-hl="c3"></span><span class="sw c4" data-hl="c4"></span>' +

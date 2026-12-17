@@ -128,6 +128,16 @@ service cloud.firestore {
       allow write: if esAdmin();
     }
 
+    // ── 8 · Resumen ligero por usuaria (panel ▸ Actividad) ────────────────
+    // Cada alumna escribe SOLO su resumen (contadores agregados, sin contenido del progreso).
+    match /resumenes/{uid} {
+      allow read: if esAdmin() || (haySesion() && request.auth.uid == uid);
+      allow write: if haySesion() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['respondidas', 'ok', 'pct', 'ultima', 'email'])
+        && request.resource.data.respondidas is int
+        && request.resource.data.ok is int;
+    }
+
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
   }
 }

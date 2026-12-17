@@ -108,6 +108,17 @@ function validarPregunta(raw, i, opts) {
   if (imagen && !/^(https?:\/\/|\/|assets\/)/i.test(imagen)) errores.push('imagen debe ser una URL o ruta válida');
 
   const tags = txt('tags').split(/[;|]/).map(function (s) { return s.trim(); }).filter(Boolean);
+  // caso clínico seriado (viñeta compartida por varias preguntas: caso_id + caso_orden)
+  let caso = null, serie = null;
+  const casoId = txt('caso_id');
+  if (casoId) {
+    const vin = txt('caso_vineta');
+    if (!vin) avisos.push('caso_id sin caso_vineta (la viñeta no se mostrará)');
+    else if (vin.length < 80) avisos.push('viñeta muy corta (' + vin.length + ' car.)');
+    caso = { id: casoId.slice(0, 40), titulo: txt('caso_titulo').slice(0, 120), vineta: vin.slice(0, 2000) };
+    const ord = parseInt(txt('caso_orden'), 10);
+    if (isFinite(ord)) serie = ord;
+  }
   let estado = (txt('estado_revision') || txt('estadorevision') || txt('estado') || 'borrador').toLowerCase();
   if (['borrador', 'aprobada', 'rechazada'].indexOf(estado) < 0) errores.push('estadoRevision inválido: "' + estado + '" (borrador|aprobada|rechazada)');
   if (opts && opts.publicar) estado = 'aprobada';
@@ -119,6 +130,7 @@ function validarPregunta(raw, i, opts) {
     area: area, subarea: subarea, dificultad: dificultad,
     referencia: { fuente: referencia, anio: isNaN(anio) ? null : anio },
     imagen: imagen, tags: tags, estadoRevision: estado, origen: 'importado',
+    caso: caso, serie: serie,
     // compatibilidad con el motor de cuestionarios existente
     especialidad: area, tema: subarea, codigo: String(referencia || '').slice(0, 60), tieneImagen: !!imagen
   };

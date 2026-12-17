@@ -52,6 +52,7 @@ function piPregunta(q, i, modo) {
     '<button class="btn mini ghost" data-pi-tach="' + esc(q.id) + '" title="Tachar distractores">' + ico('scissors', 12) + '</button>' +
     '<button class="btn mini ghost' + (flag ? ' pi-on' : '') + '" data-pi-flag="' + esc(q.id) + '" title="Marcar para repaso">' + ico('flag', 12) + '</button>' +
     '</span></div>' +
+    casoHtml(q) +
     '<div class="pi-stem">' + esc(String(q.enunciado || '')) + '</div>' +
     '<div class="pi-alts" data-pi-alts="' + esc(q.id) + '">';
   (q.alternativas || []).forEach(function (a) {

@@ -501,6 +501,15 @@ canvas.chart{max-width:100%;height:auto}
 .pi-exp-bad{background:#FCEAEE;border-color:#E9A7B6;color:#B24459}
 .pi-exp-warn{background:var(--warn-soft);border-color:#E7C79A;color:var(--warn)}
 .pi-exp-txt{margin-top:5px;color:var(--txt);white-space:pre-wrap}
+/* caso clínico seriado: viñeta colapsable sobre el enunciado (q.caso = {id,titulo,vineta}) */
+.runbar ~ * .q-stem .pi-caso, .q-card .pi-caso{margin:0 0 10px}
+.pi-caso{border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:var(--r-sm);
+  background:var(--acc-soft);padding:8px 12px;font-size:13.5px;line-height:1.55}
+.pi-caso>summary{cursor:pointer;font-weight:650;color:var(--acc-ink);display:flex;gap:6px;align-items:center;list-style:none}
+.pi-caso>summary::-webkit-details-marker{display:none}
+.pi-caso>summary::after{content:'▾';margin-left:auto;font-size:11px;opacity:.7}
+.pi-caso:not([open])>summary::after{content:'▸'}
+.pi-caso>p{margin:7px 0 0;white-space:pre-wrap;color:var(--txt)}
 .pi-barra{align-items:center}
 .pi-modos{align-items:center}
 @media(max-width:520px){.pi-alt{font-size:13.5px;padding:8px 10px}.pi-stem{font-size:13.5px}}

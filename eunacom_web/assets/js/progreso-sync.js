@@ -89,8 +89,20 @@
     } finally { SYNC.silencioso = false; }
     var doc = empaquetar(root.PROG, root.PROG._sync);
     return root.AuthBackend.progresoSet(SYNC.uid, doc).then(function () {
-      SYNC.ultimo = ts; SYNC.estado = 'subido'; return true;
+      SYNC.ultimo = ts; SYNC.estado = 'subido';
+      try { root.resumenSubir(); } catch (e) { }
+      return true;
     }).catch(function (e) { SYNC.estado = 'error al subir: ' + ((e && e.message) || e); return false; });
+  };
+  // resumen ligero (contadores) para el panel ▸ Actividad de la administradora
+  root.resumenSubir = function () {
+    if (!SYNC.activo || !SYNC.uid || typeof root.AuthBackend.resumenSet !== 'function') return Promise.resolve(false);
+    var a = null;
+    try { if (typeof root.progAgg === 'function') a = root.progAgg(); } catch (e) { a = null; }
+    if (!a) return Promise.resolve(false);
+    var e = estadoAuth();
+    return root.AuthBackend.resumenSet(SYNC.uid, { respondidas: a.respondidas, ok: a.ok, pct: a.pct, ultima: Date.now(), email: (e && e.email) || '' })
+      .catch(function () { return false; });
   };
   root.progresoSyncApagar = function () { SYNC.activo = false; clearTimeout(SYNC.timer); SYNC.estado = 'sin sesión'; };
 })(typeof window !== 'undefined' ? window : undefined);

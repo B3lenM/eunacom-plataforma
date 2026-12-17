@@ -250,6 +250,21 @@
     return out;
   };
 
+  // ── 10 · resumen ligero por usuaria (panel ▸ Actividad) ──
+  Backend.resumenSet = async function (uid, datos) {
+    var d = datos || {};
+    if (!uid) return false;
+    var r = { respondidas: (d.respondidas | 0), ok: (d.ok | 0), pct: (d.pct | 0), ultima: d.ultima || Date.now(), email: String(d.email || '').slice(0, 120) };
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_resumenes', {}); l[uid] = r; escribir('eunacom_demo_resumenes', l); return true; }
+    await Backend._set('resumenes', uid, r, true);
+    return true;
+  };
+  Backend.resumenesList = async function () {
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_resumenes', {}); return Object.keys(l).map(function (k) { return Object.assign({ uid: k }, l[k]); }); }
+    var arr = await Backend._query('resumenes');
+    return (arr || []).map(function (x) { return Object.assign({ uid: x.uid || x.id }, x); });
+  };
+
   // ── 6 · adaptadores Firestore (se inyectan desde auth-guard con el SDK) ──
   Backend.conectar = function (api) {
     Backend._get = api.get; Backend._set = api.set; Backend._update = api.update;

@@ -24,7 +24,8 @@
       '<div class="ap-tabs"><button class="ag-tab on" id="apTabPend">Pendientes</button>' +
       '<button class="ag-tab" id="apTabAct">Usuarios activos</button>' +
       '<button class="ag-tab" id="apTabRep">Reportes</button>' +
-      '<button class="ag-tab" id="apTabBan">Banco</button></div>' +
+      '<button class="ag-tab" id="apTabBan">Banco</button>' +
+      '<button class="ag-tab" id="apTabUso">Actividad</button></div>' +
       '<div class="sub" id="apSum" style="margin:8px 2px 0"></div>' +
       '<div class="ap-body" id="apBody"></div><div class="ag-msg ok" id="apMsg" hidden></div></div>';
     doc.body.appendChild(el);
@@ -33,6 +34,7 @@
     el.querySelector('#apTabAct').onclick = function () { pinta('act'); };
     el.querySelector('#apTabRep').onclick = function () { pinta('rep'); };
     el.querySelector('#apTabBan').onclick = function () { pinta('ban'); };
+    el.querySelector('#apTabUso').onclick = function () { pinta('uso'); };
     el.onclick = function (e) { if (e.target === el) el.hidden = true; };
     return el;
   }
@@ -88,6 +90,22 @@
       '<button class="btn mini" data-ap-bok="' + esc(q.id) + '">' + ico('check', 12) + ' Aprobar</button>' +
       '<button class="btn mini ghost" data-ap-bno="' + esc(q.id) + '">' + ico('x', 12) + ' Rechazar</button></div></div>';
   }
+  function haceTxt(ts) {
+    if (!ts) return '—';
+    var d = Math.max(0, Date.now() - ts), h = Math.floor(d / 3600000);
+    if (h < 1) return 'hace ' + Math.max(1, Math.floor(d / 60000)) + ' min';
+    if (h < 48) return 'hace ' + h + ' h';
+    return 'hace ' + Math.floor(h / 24) + ' día(s)';
+  }
+  function filaUso(r) {
+    var pct = r.pct || 0;
+    var cls = pct < 60 ? 'peach' : (pct <= 75 ? '' : 'ok');
+    return '<div class="ap-row"><div class="ap-main"><b>' + esc(r.email || ('uid ' + String(r.uid || '').slice(0, 8))) + '</b>' +
+      '<div class="ap-meta"><span class="badge ' + cls + '">' + pct + '%</span>' +
+      '<span class="pill lav">' + (r.respondidas || 0) + ' respondida(s)</span>' +
+      '<span class="pill">' + (r.ok || 0) + ' correcta(s)</span>' +
+      '<span class="pill">' + esc(haceTxt(r.ultima)) + '</span></div></div></div>';
+  }
   async function pinta(cual) {
     var el = panel();
     el.hidden = false;
@@ -96,6 +114,7 @@
     doc.getElementById('apTabAct').className = 'ag-tab' + (cual === 'act' ? ' on' : '');
     doc.getElementById('apTabRep').className = 'ag-tab' + (cual === 'rep' ? ' on' : '');
     doc.getElementById('apTabBan').className = 'ag-tab' + (cual === 'ban' ? ' on' : '');
+    doc.getElementById('apTabUso').className = 'ag-tab' + (cual === 'uso' ? ' on' : '');
     try {
       var sP = (await BK.listarSolicitudes()).filter(function (x) { return x.estado === 'pendiente'; }).length;
       var usS = await BK.listarAutorizados();
@@ -117,6 +136,12 @@
         body.innerHTML = qs.length
           ? '<div class="sub" style="margin:0 0 8px">' + byE.aprobada + ' aprobada(s) · ' + byE.borrador + ' en borrador · ' + byE.rechazada + ' rechazada(s)</div><div class="ap-lista">' + qs.map(function (qq) { return filaBanco(qq, ests[qq.id]); }).join('') + '</div>'
           : vacio('database', 'Sin preguntas importadas', 'Importa preguntas con tools/importar_banco.cjs (CSV/JSON) para revisarlas aquí.');
+      } else if (cual === 'uso') {
+        var rs = (BK.resumenesList ? await BK.resumenesList() : []);
+        rs = rs.slice().sort(function (a2, b2) { return (b2.ultima || 0) - (a2.ultima || 0); });
+        body.innerHTML = rs.length
+          ? '<div class="ap-lista">' + rs.map(filaUso).join('') + '</div>'
+          : vacio('activity', 'Sin actividad registrada', 'Cuando una alumna entre y responda preguntas verás aquí su avance (se actualiza al sincronizar su progreso).');
       } else if (cual === 'rep') {
         var reps = await BK.listarReportes();
         var pendR = reps.filter(function (r) { return r.estado !== 'resuelto'; });

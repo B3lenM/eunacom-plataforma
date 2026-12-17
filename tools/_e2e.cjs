@@ -18,6 +18,9 @@ module.exports = function run(opts) {
   srv.listen(PORT, async function () {
     const browser = await puppeteer.launch({ headless: 'new', executablePath: CHROME, args: ['--no-first-run'] });
     const page = await browser.newPage();
+    // El service worker no pasa por la intercepción de Puppeteer: cachea el firebase-config.js REAL
+    // y tras un reload la app arrancaría en modo firebase. Se desactiva solo para las pruebas.
+    await page.setBypassServiceWorker(true);
     await page.setViewport({ width: 1440, height: 980 });
     page.on('pageerror', function (e) { errors.push('PAGEERROR ' + e.message.slice(0, 160)); });
     page.on('console', function (m) { if (m.type() === 'error') errors.push('console ' + (m.text() || '').slice(0, 160)); });
