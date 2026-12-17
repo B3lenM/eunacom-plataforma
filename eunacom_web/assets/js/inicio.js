@@ -74,6 +74,7 @@ function renderInicio() {
 
   // «¿Qué hago hoy?» (planificador: repaso SRS, reto, meta diaria, área débil, plan)
   if (typeof planHoyHtml === 'function') h += planHoyHtml();
+  if (typeof logrosMiniHtml === 'function') h += logrosMiniHtml();
 
   // Accesos directos (sin duplicar catálogos)
   var secs = DATA.secciones || [];
