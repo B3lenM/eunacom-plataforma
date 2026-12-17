@@ -48,9 +48,15 @@ el SW controle la página.
 ```
     match /resumenes/{uid} {
       allow read: if esAdmin() || (haySesion() && request.auth.uid == uid);
-      allow write: if haySesion() && request.auth.uid == uid
+      allow create, update: if haySesion() && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['respondidas', 'ok', 'pct', 'ultima', 'email'])
         && request.resource.data.respondidas is int
-        && request.resource.data.ok is int;
+        && request.resource.data.ok is int
+        && request.resource.data.pct is int
+        && request.resource.data.ultima is int
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 120;
     }
 ```
+> Nota: en el lenguaje de reglas las cadenas usan **`toLowerCase()` / `toUpperCase()`** (no existe `.lower()`).
+> `firestore.rules` ya está corregido con eso en `esAdmin()` y `correoOk()`.

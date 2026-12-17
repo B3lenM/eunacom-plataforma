@@ -11,6 +11,10 @@ rules_version = '2';
 //   · usuarios_autorizados/{claveEmail} → solo la admin (correo aprobado + su código)
 //   · sesiones/{hashCodigo}             → capacidad: se lee por id (hash = conocer el código)
 //   · usuarios/{uidAnónimo}             → sesión de cada alumna (única + anti‑compartición)
+//   · progreso/{uid}                    → progreso sincronizado (solo su dueña)
+//   · reportes/{id}                     → errores reportados (crea la alumna, resuelve la admin)
+//   · banco_estados/{qid}               → override de estadoRevision (aprueba/rechaza la admin)
+//   · resumenes/{uid}                   → contadores agregados para el panel ▸ Actividad
 // ════════════════════════════════════════════════════════════════════════
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -23,13 +27,13 @@ service cloud.firestore {
     function esAdmin() {
       return haySesion()
         && request.auth.token.email != null
-        && request.auth.token.email.lower() == 'cloesalas713@gmail.com';
+        && request.auth.token.email.toLowerCase() == 'cloesalas713@gmail.com';
     }
 
     function correoOk(txt) {
       return txt is string
         && txt.matches('^[^@\\s]+@[^@\\s]+\\.[a-zA-Z]{2,}$')
-        && txt.lower() == txt;
+        && txt == txt.toLowerCase();
     }
 
     // La capacidad (documento cuyo id es el hash del código) debe existir y ser del mismo correo.
@@ -129,13 +133,17 @@ service cloud.firestore {
     }
 
     // ── 8 · Resumen ligero por usuaria (panel ▸ Actividad) ────────────────
-    // Cada alumna escribe SOLO su resumen (contadores agregados, sin contenido del progreso).
+    // Solo contadores agregados; create/update para que un delete nunca evalúe request.resource.
     match /resumenes/{uid} {
       allow read: if esAdmin() || (haySesion() && request.auth.uid == uid);
-      allow write: if haySesion() && request.auth.uid == uid
+      allow create, update: if haySesion() && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['respondidas', 'ok', 'pct', 'ultima', 'email'])
         && request.resource.data.respondidas is int
-        && request.resource.data.ok is int;
+        && request.resource.data.ok is int
+        && request.resource.data.pct is int
+        && request.resource.data.ultima is int
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 120;
     }
 
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
