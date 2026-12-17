@@ -4,9 +4,10 @@
 function loadCuest() {
   if (DATA.cuestionarios) return Promise.resolve(DATA.cuestionarios);
   var gf = (typeof loadGforms === 'function') ? loadGforms() : Promise.resolve(null);
-  return Promise.all([loadData('cuestionarios'), gf]).then(function (r) {
+  return Promise.all([loadData('cuestionarios'), gf, loadData('banco_importado')]).then(function (r) {
     var d = r[0] || { cuestionarios: [] };
     var g = r[1];
+    var bv = r[2];
     d.cuestionarios = d.cuestionarios || [];
     var ya = {};
     d.cuestionarios.forEach(function (c) { ya[c.id] = 1; });
@@ -22,6 +23,23 @@ function loadCuest() {
       });
       ya[c.id] = 1;
     });
+    // Banco v2 importado: SOLO las preguntas con revisión médica aprobada ('aprobada')
+    if (bv && Array.isArray(bv.preguntas) && !ya['banco-importado']) {
+      var aprob = bv.preguntas.filter(function (q) { return q.estadoRevision === 'aprobada'; });
+      if (aprob.length) {
+        d.cuestionarios.push({
+          id: 'banco-importado', nombre: 'Banco v2 · preguntas importadas (revisión aprobada)',
+          grupo: 'importado', grupoNombre: 'Banco v2 (importado)',
+          origen: 'Banco v2 · esquema validado · revisión médica aprobada',
+          tipo: 'banco', seccion: 'general', seccionNombre: 'General', soloEnlace: false,
+          preguntas: aprob, nPreguntas: aprob.length,
+          nConClave: aprob.filter(function (q) { return !!q.correcta; }).length,
+          nConExplicacion: aprob.filter(function (q) { return (q.explicacion || '').length > 30; }).length,
+          nConImagen: aprob.filter(function (q) { return !!q.imagen; }).length
+        });
+        ya['banco-importado'] = 1;
+      }
+    }
     DATA.cuestionarios = d;
     return d;
   });
