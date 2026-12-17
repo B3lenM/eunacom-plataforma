@@ -159,3 +159,6 @@ coverage/
 # eunacom_web/ para que Netlify lo sirva (son ~550 archivos de ~0,3 MB).
 !eunacom_web/assets/libro/
 !eunacom_web/assets/libro/**
+
+# Local Netlify folder
+.netlify

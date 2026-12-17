@@ -1,5 +1,8 @@
 [build]
   publish = "eunacom_web"
+  # Solo construir si cambian la web, la Function o la configuración de Netlify.
+  # (git diff --quiet: 0 = sin cambios → Netlify omite el build y no gasta créditos)
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- eunacom_web netlify netlify.toml"
 
 [functions]
   directory = "netlify/functions"
