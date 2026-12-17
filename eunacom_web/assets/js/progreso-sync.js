@@ -114,3 +114,14 @@ if (typeof document !== 'undefined') document.addEventListener('click', function
   }
 });
 
+// borra TODO el progreso (local + Firestore) y cierra sesión — botón «Borrar mis datos»
+window.borrarMisDatos = async function () {
+  try {
+    var est = (window.__auth && window.__auth.estado) ? window.__auth.estado() : null;
+    if (est && est.uid && typeof window.AuthBackend !== 'undefined' && window.AuthBackend.progresoDel) await window.AuthBackend.progresoDel(est.uid);
+  } catch (e) { }
+  try { localStorage.removeItem('eunacom_web_v1'); localStorage.removeItem('eunacom_web_v1_pre_sync'); } catch (e) { }
+  try { if (window.__auth && typeof window.__auth.cerrarSesion === 'function') await window.__auth.cerrarSesion(false); } catch (e) { }
+  try { location.reload(); } catch (e) { }
+};
+

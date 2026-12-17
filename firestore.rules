@@ -110,6 +110,24 @@ service cloud.firestore {
       allow read, write: if haySesion() && request.auth.uid == uid;
     }
 
+    // ── 6 · Reportes de error en preguntas (bandeja de la administradora) ──
+    // Cualquier sesión puede CREAR un reporte; leer/actualizar solo la administradora.
+    match /reportes/{id} {
+      allow create: if haySesion()
+        && request.resource.data.texto is string
+        && request.resource.data.texto.size() >= 3
+        && request.resource.data.texto.size() <= 500
+        && request.resource.data.estado == 'pendiente';
+      allow read, update, delete: if esAdmin();
+    }
+
+    // ── 7 · Estados de revisión del banco importado (override de estadoRevision) ──
+    // Las sesiones leen los estados (para mostrar solo 'aprobada'); solo la admin los escribe.
+    match /banco_estados/{qid} {
+      allow read: if haySesion();
+      allow write: if esAdmin();
+    }
+
     match /{document=**} { allow read, write: if false; }   // todo lo demás cerrado
   }
 }

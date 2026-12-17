@@ -211,11 +211,50 @@
     await Backend._set(POL.coleccionProgreso || 'progreso', uid, datos, false);
     return true;
   };
+  Backend.progresoDel = async function (uid) {
+    if (Backend.modo === 'demo') { var p = leer('eunacom_demo_progreso', {}); delete p[uid]; escribir('eunacom_demo_progreso', p); return true; }
+    if (Backend._del) await Backend._del(POL.coleccionProgreso || 'progreso', uid);
+    return true;
+  };
+
+  // ── 8 · reportes de error en preguntas (bandeja de la administradora) ──
+  Backend.reporteAdd = async function (item) {
+    var r = { qid: String(item.qid || ''), texto: String(item.texto || '').slice(0, 500), enunciado: String(item.enunciado || '').slice(0, 200), cid: String(item.cid || ''), fecha: Date.now(), estado: 'pendiente' };
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_reportes', {}); var id = 'rep-' + Date.now() + '-' + Math.floor(Math.random() * 1000); l[id] = r; escribir('eunacom_demo_reportes', l); return id; }
+    return Backend._add('reportes', r);
+  };
+  Backend.listarReportes = async function () {
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_reportes', {}); return Object.keys(l).map(function (k) { return Object.assign({ id: k }, l[k]); }).sort(function (a, b) { return b.fecha - a.fecha; }); }
+    var arr = await Backend._query('reportes');
+    return (arr || []).sort(function (a, b) { return (b.fecha || 0) - (a.fecha || 0); });
+  };
+  Backend.cerrarReporte = async function (id, estado) {
+    var est = estado || 'resuelto';
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_reportes', {}); if (l[id]) { l[id].estado = est; escribir('eunacom_demo_reportes', l); } return true; }
+    await Backend._update('reportes', id, { estado: est });
+    return true;
+  };
+
+  // ── 9 · estados de revisión del banco importado (override de estadoRevision) ──
+  Backend.bancoEstadoSet = async function (qid, estado) {
+    var e = String(estado || '');
+    if (e !== 'aprobada' && e !== 'rechazada' && e !== 'borrador') return false;
+    if (Backend.modo === 'demo') { var l = leer('eunacom_demo_banco_estados', {}); l[qid] = { estado: e, ts: Date.now() }; escribir('eunacom_demo_banco_estados', l); return true; }
+    await Backend._set('banco_estados', qid, { estado: e, ts: Date.now() }, true);
+    return true;
+  };
+  Backend.bancoEstados = async function () {
+    if (Backend.modo === 'demo') return leer('eunacom_demo_banco_estados', {});
+    var arr = await Backend._query('banco_estados');
+    var out = {}; (arr || []).forEach(function (x) { out[x.id] = x; });
+    return out;
+  };
 
   // ── 6 · adaptadores Firestore (se inyectan desde auth-guard con el SDK) ──
   Backend.conectar = function (api) {
     Backend._get = api.get; Backend._set = api.set; Backend._update = api.update;
     Backend._add = api.add; Backend._query = api.query; Backend._watch = api.watch;
+    Backend._del = api.del || null;
     Backend.adminAuth = api.adminAuth || null;
   };
   Backend.emailConfigurado = function () { return emailListo(MAIL.TEMPLATE_ID); };
