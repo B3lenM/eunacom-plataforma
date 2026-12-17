@@ -31,6 +31,7 @@ function renderNav() {
     if (v === 'run' || v === 'res' || v === 'reto') pt = v;
     html += navLbl('Practicar');
     html += navItem('flame', 'Reto diario', (typeof rtoHechosHoy === 'function' ? rtoHechosHoy() + '/' + rtoTotalHoy() : null), 'reto', v === 'reto');
+    html += navItem('timer', 'Simulacro oficial (180)', null, 'simulacro', v === 'simulacro');
     html += navItem('clipboard-list', 'Banco de preguntas', null, 'practicar|banco', pt === 'banco' || v === 'cuest');
     html += navItem('file-stack', 'Ensayos y pruebas', null, 'practicar|ensayos', pt === 'ensayos' || v === 'pruebas');
     html += navItem('history', 'Reconstrucciones', null, 'practicar|recon', pt === 'recon' || v === 'reconstrucciones');

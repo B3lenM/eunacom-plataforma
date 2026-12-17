@@ -135,7 +135,8 @@ function renderCuestCatalogo() {
     '<div class="kpi"><b>' + st.errores + '</b><span>banco de errores</span></div>' +
     '<div class="kpi"><b>' + rachaDias() + '</b><span>días de racha</span></div>' +
     '<div style="margin-left:auto" class="row">' +
-    '<button class="btn" data-nav="prog">' + ico('chart-line', 15) + ' Mi progreso</button>' +
+    '<button class="btn" data-nav="simulacro">' + ico('timer', 15) + ' Simulacro oficial (180)</button>' +
+    '<button class="btn soft" data-nav="prog">' + ico('chart-line', 15) + ' Mi progreso</button>' +
     (st.errores ? '<button class="btn soft" data-nav="cuestcfg|@errores">' + ico('target', 15) + ' Practicar mis errores (' + st.errores + ')</button>' : '') +
     '</div></div>';
   const c = cuestProg();
@@ -581,11 +582,23 @@ function renderCuestRun() {
     $('#content').innerHTML = '<div class="wrap"><div class="empty">No hay un cuestionario en curso.<br><button class="btn" style="margin-top:12px" data-nav="cuest">Ir a Cuestionarios</button></div></div>';
     refreshIcons(); return;
   }
+  if (r.enPausa && typeof simPausaHtml === 'function') {            // pausa entre bloques del simulacro
+    $('#content').innerHTML = '<div class="wrap">' + simPausaHtml(r) + '</div>';
+    refreshIcons(); return;
+  }
   const idx = cuestIdxMap();
   const total = r.orden.length;
   if (r.idx >= total) r.idx = total - 1;
   const qid = r.orden[r.idx];
   const item = idx[qid];
+  if (!item && r.cid === '@simulacro' && typeof simHidratar === 'function' && !state.simHidr) {
+    // simulacro en curso tras recargar la página: se vuelven a cargar los packs usados
+    state.simHidr = true;
+    $('#content').innerHTML = '<div class="wrap"><div class="empty">' + ico('loader', 18) + ' Cargando tu simulacro en curso…</div></div>';
+    refreshIcons();
+    simHidratar(r).then(function () { state.simHidr = false; if (state.view === 'run') renderCuestRun(); });
+    return;
+  }
   if (!item) {
     // guarda anti-recursión: si el índice no tiene la pregunta, avisa en vez de reintentar sin fin
     r.saltos = (r.saltos || 0) + 1;
@@ -603,7 +616,10 @@ function renderCuestRun() {
   let restante = '';
   if (r.limite) {
     const left = r.limite - Math.floor((Date.now() - r.ini) / 1000);
-    if (left <= 0) { cuestFinalizar(true); return; }
+    if (left <= 0) {
+      if (r.bloques && r.bloque < r.bloques - 1 && typeof simIrAPausa === 'function') { simIrAPausa(true); return; }
+      cuestFinalizar(true); return;
+    }
     restante = Math.floor(left / 60) + ':' + ('0' + (left % 60)).slice(-2);
   }
   setCrumb('Cuestionarios · ' + cuest.nombre);
@@ -611,6 +627,7 @@ function renderCuestRun() {
   let h = '<div class="runbar">' +
     '<span class="tit">' + esc(cuest.nombre) + '</span>' +
     '<span class="pill ' + (r.modo === 'simulacro' ? 'peach' : 'acc') + '">' + (r.modo === 'simulacro' ? 'Simulacro' : 'Estudio') + '</span>' +
+    (r.bloques ? '<span class="pill acc">Bloque ' + (r.bloque + 1) + '/' + r.bloques + '</span>' : '') +
     '<span class="pill">' + (r.idx + 1) + ' / ' + total + '</span>' +
     (r.limite ? '<span class="timer" id="cuestTimer">' + restante + '</span>' : '') +
     '<div class="progline"><i style="width:' + Math.round(hechas / total * 100) + '%"></i></div>' +
@@ -678,7 +695,9 @@ function renderCuestRun() {
     let cls = (i === r.idx ? ' cur' : '');
     if (mostrar && rr.letra && ii && ii.q.correcta) cls += (rr.letra === ii.q.correcta ? ' ok' : ' no');
     if (r.flags[id2]) cls += ' flag';
-    h += '<button class="' + cls.trim() + '" data-go="' + i + '">' + (i + 1) + '</button>';
+    const enBloque = !r.bloques || (i >= r.bloque * r.porBloque && i < (r.bloque + 1) * r.porBloque);
+    h += enBloque ? '<button class="' + cls.trim() + '" data-go="' + i + '">' + (i + 1) + '</button>'
+      : '<button class="' + cls.trim() + '" disabled style="opacity:.3" title="Otro bloque">' + (i + 1) + '</button>';
   });
   h += '</div></div>' +
     '<div class="aside-card"><h4>Resumen</h4><div style="font-size:13px;color:var(--muted);line-height:1.9">' +
@@ -712,6 +731,7 @@ function cuestFlag(qid) {
 function cuestSiguiente() {
   const c = cuestProg(), r = c.run;
   if (!r) return;
+  if (r.bloques && r.bloque < r.bloques - 1 && r.idx === (r.bloque + 1) * r.porBloque - 1 && typeof simIrAPausa === 'function') { simIrAPausa(false); return; }
   if (r.idx >= r.orden.length - 1) { cuestFinalizar(false); return; }
   r.idx++; save(); renderCuestRun();
 }
@@ -740,7 +760,11 @@ function cuestResponder(letra) {
   }
   marcarActividad(); save();
   if (r.modo === 'estudio') renderCuestRun();
-  else { if (r.idx < r.orden.length - 1) r.idx++; save(); renderCuestRun(); }
+  else {
+    if (r.bloques && r.bloque < r.bloques - 1 && r.idx === (r.bloque + 1) * r.porBloque - 1 && typeof simIrAPausa === 'function') { simIrAPausa(false); return; }
+    if (r.idx < r.orden.length - 1) r.idx++;
+    save(); renderCuestRun();
+  }
 }
 function bindCuestRun(r, qid, item) {
   const c = cuestProg();
@@ -774,7 +798,11 @@ function bindCuestRun(r, qid, item) {
       const left = r.limite - Math.floor((Date.now() - r.ini) / 1000);
       const el = $('#cuestTimer');
       if (el) el.textContent = Math.max(0, Math.floor(left / 60)) + ':' + ('0' + Math.max(0, left % 60)).slice(-2);
-      if (left <= 0) { clearExamTimer(); cuestFinalizar(true); }
+      if (left <= 0) {
+        clearExamTimer();
+        if (r.bloques && r.bloque < r.bloques - 1 && typeof simIrAPausa === 'function') { simIrAPausa(true); return; }
+        cuestFinalizar(true);
+      }
     }, 1000);
   }
   if (window._cuestKey) document.removeEventListener('keydown', window._cuestKey);
@@ -827,7 +855,7 @@ function cuestFinalizar(porTiempo) {
   const cuest = cuestPorId(r.cid);
   const h = {
     id: 'h' + Date.now(), cid: r.cid,
-    nombre: cuest ? cuest.nombre : (r.cid === '@errores' ? 'Banco de errores' : r.cid === '@marcadas' ? 'Preguntas marcadas' : 'Cuestionario por especialidad'),
+    nombre: cuest ? cuest.nombre : (r.cid === '@simulacro' ? 'Simulacro oficial EUNACOM' : r.cid === '@errores' ? 'Banco de errores' : r.cid === '@marcadas' ? 'Preguntas marcadas' : 'Cuestionario por especialidad'),
     fecha: new Date().toISOString(), modo: r.modo, ok: ok, total: total, pct: pct,
     seg: Math.round((Date.now() - r.ini) / 1000), porTiempo: !!porTiempo, aprobado: pct >= 60,
     esp: esp, sinClave: sinClave, orden: r.orden, resp: r.resp,
@@ -864,10 +892,11 @@ function renderCuestResultado() {
     '<span class="pill lav">' + (h.modo === 'simulacro' ? 'Simulacro' : 'Modo estudio') + '</span>' +
     '<span class="pill">' + mins + ' min ' + segs + ' s</span>' + (h.porTiempo ? '<span class="pill peach">tiempo agotado</span>' : '') + '</div>' +
     '<div class="row" style="justify-content:center;margin-top:14px">' +
-    '<button class="btn" data-nav="cuestcfg|' + esc(h.cid) + '">' + ico('rotate-ccw', 14) + ' Reintentar</button>' +
+    '<button class="btn" data-nav="' + (h.cid === '@simulacro' ? 'simulacro' : ('cuestcfg|' + esc(h.cid))) + '">' + ico('rotate-ccw', 14) + ' Reintentar</button>' +
     '<button class="btn soft" data-nav="cuestcfg|@errores">' + ico('target', 14) + ' Repasar solo mis errores</button>' +
     '<button class="btn ghost" data-nav="prog">' + ico('chart-line', 14) + ' Ver analítica</button>' +
     '<button class="btn ghost" data-nav="cuest">' + ico('clipboard-list', 14) + ' Más cuestionarios</button></div></div>';
+  if (h.cid === '@simulacro' && typeof simResultadoHtml === 'function') out += simResultadoHtml(h);
   out += '<div class="card" style="margin-bottom:16px"><div class="h2" style="font-size:17px">' + ico('activity', 16) + ' Desempeño por especialidad</div>';
   areas.forEach(function (a) {
     const cls = a.pct < 60 ? 'crit' : a.pct <= 75 ? 'med' : 'bien';

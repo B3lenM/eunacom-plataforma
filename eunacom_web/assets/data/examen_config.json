@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "nota": "Configuración del examen EUNACOM-ST. La administradora puede editar este archivo (campos editable).",
+  "examen": {
+    "fecha": null,
+    "editable": "fecha",
+    "nota": "Fecha del próximo examen (ISO, p. ej. \"2026-12-10\"). null = sin fecha definida."
+  },
+  "aprobacion": {
+    "corte": null,
+    "editable": "corte",
+    "nota": "Puntaje de corte oficial (p. ej. 0.51 para 51/100). PENDIENTE de confirmar en la normativa de ASOFAMECH; mientras sea null la UI dice 'corte sin definir'."
+  },
+  "simulacro": {
+    "preguntas": 180,
+    "bloques": 2,
+    "preguntasPorBloque": 90,
+    "minutosPorBloque": 105
+  },
+  "areas": [
+    { "id": "mi", "nombre": "Medicina Interna", "peso": 0.37,
+      "secciones": ["cardio", "diabetes", "endocrino", "gastro", "hemato", "infecto", "nefro", "neuro", "respiratorio", "reuma", "geriatría", "geriatria"] },
+    { "id": "ped", "nombre": "Pediatría", "peso": 0.16,
+      "secciones": ["pediatría", "pediatria"] },
+    { "id": "obgyn", "nombre": "Obstetricia y Ginecología", "peso": 0.16,
+      "secciones": ["obstetricia", "ginecologia"] },
+    { "id": "cir", "nombre": "Cirugía", "peso": 0.12,
+      "secciones": ["cxyanestesia", "trauma", "uro"] },
+    { "id": "psq", "nombre": "Psiquiatría", "peso": 0.08,
+      "secciones": ["psiquiatría", "psiquiatria"] },
+    { "id": "esp", "nombre": "Especialidades", "peso": 0.06,
+      "secciones": ["oftalmo", "otorrino", "dermato"] },
+    { "id": "sp", "nombre": "Salud Pública", "peso": 0.05,
+      "secciones": ["saludpública", "saludpublica"] }
+  ]
+}

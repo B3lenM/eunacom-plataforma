@@ -83,7 +83,7 @@ function renderFoot() {
 function seccionDe(v) {
   return ({
     inicio: 'home', estudio: 'estudio', sec: 'estudio', tema: 'estudio',
-    practicar: 'practicar', reto: 'practicar', run: 'practicar', res: 'practicar', cuest: 'practicar',
+    practicar: 'practicar', reto: 'practicar', simulacro: 'practicar', run: 'practicar', res: 'practicar', cuest: 'practicar',
     examenes: 'practicar', pruebas: 'practicar', reconstrucciones: 'practicar', videos: 'practicar', libros: 'practicar',
     prog: 'prog', repaso: 'repaso', flashcards: 'repaso', medlingo: 'repaso', fav: 'repaso',
     biblioteca: 'biblioteca', perfil: 'biblioteca', temario: 'biblioteca', recursos: 'biblioteca',
