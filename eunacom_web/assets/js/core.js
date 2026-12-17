@@ -41,11 +41,17 @@ function md(src) {
   return out.join('');
 }
 
+// ── fetch de datos: en producción (Firebase) auth-guard define window.dataFetch
+//    que firma la petición a la Netlify Function con el ID token (contenido protegido).
+function dfetch(url, opts) {
+  var f = (typeof window !== 'undefined') ? window.dataFetch : null;
+  return f ? f(url, opts) : fetch(url, opts);
+}
 // ── datos (carga por demanda con caché) ──
 var DATA = {};
 function loadData(name) {
   if (DATA[name]) return Promise.resolve(DATA[name]);
-  return fetch('assets/data/' + name + '.json').then(function (r) {
+  return dfetch('assets/data/' + name + '.json').then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + name);
     return r.json();
   }).then(function (d) { DATA[name] = d; return d; }).catch(function (e) { console.error('loadData', name, e); DATA[name] = null; return null; });
@@ -56,9 +62,16 @@ var state = { view: 'inicio', mod: 0, spec: 0, cls: -1, m: 0, s: 0, e: -1, area:
 var PROG = {};
 try { PROG = JSON.parse(localStorage.getItem('eunacom_web_v1') || '{}'); } catch (e) { PROG = {}; }
 ['seen', 'fav', 'quiz', 'exams', 'fc', 'rec', 'videos', 'hecho', 'pdf', 'pdfRead', 'tema'].forEach(function (k) { if (!PROG[k]) PROG[k] = {}; });
-function save() { try { localStorage.setItem('eunacom_web_v1', JSON.stringify(PROG)); } catch (e) {} }
+function save() { try { localStorage.setItem('eunacom_web_v1', JSON.stringify(PROG)); } catch (e) {} if (typeof window !== 'undefined' && typeof window.progresoSyncProgramar === 'function') { try { window.progresoSyncProgramar(); } catch (e) { } } }
 function ck(m, s, i) { return m + '|' + s + '|' + i; }
 function countClasses(mods) { var n = 0; (mods || []).forEach(function (m) { m.specialties.forEach(function (s) { n += s.classes.length; }); }); return n; }
+// total de temas/clases del curso: usa el hub (secciones) y, si aún no cargó, el curso clásico
+function totalClases() {
+  var n = 0;
+  (DATA.secciones || []).forEach(function (s) { (s.capitulos || []).forEach(function (c) { n += (c.temas || []).length; }); });
+  if (!n) n = countClasses(DATA.curso || []);
+  return n;
+}
 function seenCount() { return Object.keys(PROG.seen).length; }
 function totalExamsDone() { return Object.keys(PROG.exams).length + Object.keys(PROG.rec).length; }
 

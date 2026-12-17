@@ -2,7 +2,7 @@
 function loadReconIndex() {
   if (DATA.reconstrucciones_list) return Promise.resolve(DATA.reconstrucciones_list);
   return Promise.all([
-    fetch('assets/data/reconstrucciones/index.json').then(function (r) { return r.json(); }),
+    dfetch('assets/data/reconstrucciones/index.json').then(function (r) { return r.json(); }),
     loadData('recon-img'),
   ]).then(function (res) {
     var d = res[0];
@@ -24,7 +24,7 @@ function recImage(rec, q) {
 function loadRecon(file) {
   var key = 'recon_' + file;
   if (DATA[key]) return Promise.resolve(DATA[key]);
-  return fetch('assets/data/reconstrucciones/' + file).then(function (r) {
+  return dfetch('assets/data/reconstrucciones/' + file).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }).then(function (d) { DATA[key] = d; return d; }).catch(function (e) { console.error(e); DATA[key] = null; return null; });

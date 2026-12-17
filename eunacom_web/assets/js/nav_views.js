@@ -31,6 +31,8 @@ function renderNav() {
     if (v === 'run' || v === 'res' || v === 'reto') pt = v;
     html += navLbl('Practicar');
     html += navItem('flame', 'Reto diario', (typeof rtoHechosHoy === 'function' ? rtoHechosHoy() + '/' + rtoTotalHoy() : null), 'reto', v === 'reto');
+    html += navItem('timer', 'Simulacro oficial (180)', null, 'simulacro', v === 'simulacro');
+    html += navItem('sliders-horizontal', 'Test a medida', null, 'amedida', v === 'amedida');
     html += navItem('clipboard-list', 'Banco de preguntas', null, 'practicar|banco', pt === 'banco' || v === 'cuest');
     html += navItem('file-stack', 'Ensayos y pruebas', null, 'practicar|ensayos', pt === 'ensayos' || v === 'pruebas');
     html += navItem('history', 'Reconstrucciones', null, 'practicar|recon', pt === 'recon' || v === 'reconstrucciones');
@@ -58,6 +60,8 @@ function renderNav() {
     html += navItem('gauge', 'Resumen', null, 'prog|resumen', state.progTab === 'resumen' || !state.progTab);
     html += navItem('list-checks', 'Historial', null, 'prog|historial', state.progTab === 'historial');
     html += navItem('activity', 'Áreas de mejora', null, 'prog|areas', state.progTab === 'areas');
+    html += navItem('pie-chart', 'Analítica', null, 'prog|analitica', state.progTab === 'analitica');
+    html += navItem('calendar', 'Plan', null, 'prog|plan', state.progTab === 'plan');
     html += navItem('target', 'Banco de errores', errN2, 'prog|banco', state.progTab === 'banco');
     html += navItem('database', 'Respaldo', null, 'prog|datos', state.progTab === 'datos');
     n.innerHTML = html; refreshIcons(); return;
@@ -92,6 +96,7 @@ function renderNav() {
   if (g === 'repaso') {
     var rt = state.repTab || (v === 'flashcards' ? 'flash' : v === 'medlingo' ? 'medlingo' : v === 'fav' ? 'fav' : 'flash');
     html += navLbl('Repaso');
+    html += navItem('repeat', 'Repaso de hoy', (typeof srsDue === 'function' ? srsDue().length : null), 'repaso|srs', rt === 'srs');
     html += navItem('layers', 'Flashcards', ((DATA['flashcards-index'] || []).length || null), 'repaso|flash', rt === 'flash');
     html += navItem('sparkles', 'MedLingo', null, 'repaso|medlingo', rt === 'medlingo');
     html += navItem('star', 'Favoritas', favCount(), 'repaso|fav', rt === 'fav');

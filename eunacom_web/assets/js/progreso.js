@@ -30,6 +30,68 @@ function progMejor(cid) {
   if (!hs.length) return null;
   return hs.reduce(function (a, b) { return (b.pct > a.pct ? b : a); });
 }
+
+// ══ Analítica extendida (Fase 1): subárea/tema, tiempo, cobertura, calibración, estimador ══
+function wilsonPct(ok, n) {
+  if (!n) return { pct: 0, low: 0, high: 0 };
+  const z = 1.96, p = ok / n, den = 1 + z * z / n;
+  const center = (p + z * z / (2 * n)) / den;
+  const half = (z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / den;
+  return { pct: Math.round(p * 100), low: Math.max(0, Math.round((center - half) * 100)), high: Math.min(100, Math.round((center + half) * 100)) };
+}
+function progAggExt() {
+  const c = cuestProg();
+  const idx = (typeof cuestIdxMap === 'function') ? cuestIdxMap() : {};
+  const sub = {}, conf = { seguroOk: 0, seguroMal: 0, dudoOk: 0, dudoMal: 0 };
+  let nMs = 0, sumMs = 0;
+  Object.keys(c.resp).forEach(function (qid) {
+    const r = c.resp[qid] || {}; if (!r.letra) return;
+    const it = idx[qid];
+    const tema = r.tema || (it && it.q ? (it.q.tema || it.q.subarea || it.q.temaId || '') : '');
+    const k = tema ? ('t:' + tema) : ('e:' + (r.esp || 'general'));
+    if (!sub[k]) sub[k] = { nombre: tema || espNombre(r.esp || 'general'), tipo: tema ? 'tema' : 'especialidad', ok: 0, n: 0 };
+    sub[k].n++; if (r.ok === true) sub[k].ok++;
+    if (r.conf === 'seguro') { if (r.ok === true) conf.seguroOk++; else if (r.ok === false) conf.seguroMal++; }
+    else if (r.conf === 'dudo') { if (r.ok === true) conf.dudoOk++; else if (r.ok === false) conf.dudoMal++; }
+    if (typeof r.ms === 'number' && r.ms > 0) { nMs++; sumMs += r.ms; }
+  });
+  const subareas = Object.keys(sub).map(function (k) { const o = sub[k]; o.pct = o.n ? Math.round(o.ok / o.n * 100) : 0; return o; })
+    .sort(function (a, b) { return a.pct - b.pct || b.n - a.n; });
+  return { subareas: subareas, conf: conf, msProm: nMs ? Math.round(sumMs / nMs) : null, nMs: nMs };
+}
+function progCobertura() {
+  const c = cuestProg();
+  const respondidas = Object.keys(c.resp).filter(function (k) { return c.resp[k] && c.resp[k].letra; }).length;
+  let total = 0;
+  try {
+    const meta = cuestMeta(), bn = cuestBanco() || {};
+    total = (meta.totalPreguntas || 0) + (bn.totalPreguntas || 0);
+    if (!total && typeof cuestLista === 'function') cuestLista().forEach(function (x) { total += (x.nPreguntas || ((x.preguntas || []).length) || 0); });
+  } catch (e) { }
+  return { respondidas: respondidas, total: total, pct: total ? Math.round(respondidas / total * 100) : 0 };
+}
+function progEstimador() {
+  const c = cuestProg();
+  let ok = 0, n = 0;
+  Object.keys(c.resp).forEach(function (k) { const r = c.resp[k]; if (r && r.letra && typeof r.ok === 'boolean') { n++; if (r.ok) ok++; } });
+  if (!n) return null;
+  const w = wilsonPct(ok, n);
+  let ponderado = null, pesoCubierto = 0;
+  try {
+    if (typeof simCfg === 'function' && typeof simAreaDe === 'function') {
+      const por = {};
+      Object.keys(c.resp).forEach(function (k) {
+        const r = c.resp[k]; if (!r || !r.letra || typeof r.ok !== 'boolean') return;
+        const a = simAreaDe(r.esp || ''); if (!a) return;
+        if (!por[a.id]) por[a.id] = { ok: 0, n: 0, peso: a.peso }; por[a.id].n++; if (r.ok) por[a.id].ok++;
+      });
+      let num = 0, den = 0;
+      Object.keys(por).forEach(function (id) { const o = por[id]; if (o.n >= 5) { num += o.peso * (o.ok / o.n); den += o.peso; } });
+      if (den > 0) { ponderado = Math.round(num / den * 100); pesoCubierto = Math.round(den * 100); }
+    }
+  } catch (e) { }
+  return { n: n, ok: ok, pct: w.pct, low: w.low, high: w.high, margen: Math.max(w.pct - w.low, w.high - w.pct), ponderado: ponderado, pesoCubierto: pesoCubierto };
+}
 function renderProgreso(tab) {
   tab = tab || state.progTab || 'resumen';
   state.progTab = tab;
@@ -42,7 +104,7 @@ function renderProgreso(tab) {
   let h = '<div class="h2">' + ico('chart-line', 20) + ' Mi progreso y analítica</div>' +
     '<div class="sub">Puntuaciones, áreas de mejora, banco de errores y respaldo de tu avance.</div>';
   h += '<div class="chips" style="margin-bottom:16px">' +
-    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
+    [['resumen', 'Resumen', 'gauge'], ['historial', 'Historial', 'list-checks'], ['areas', 'Áreas de mejora', 'activity'], ['analitica', 'Analítica', 'pie-chart'], ['plan', 'Plan', 'calendar'], ['banco', 'Banco de errores', 'target'], ['datos', 'Respaldo', 'database']]
       .map(function (t) { return '<button class="chip' + (tab === t[0] ? ' on' : '') + '" data-ptab="' + t[0] + '">' + ico(t[2], 13) + ' ' + t[1] + '</button>'; }).join('') +
     '<button class="btn mini soft" style="margin-left:auto" data-nav="cuest">' + ico('clipboard-list', 13) + ' Ir a cuestionarios</button></div>';
   if (tab === 'resumen') {
@@ -115,6 +177,46 @@ function renderProgreso(tab) {
       '<div class="card"><h3>' + ico('bar-chart-3', 16) + ' Rendimiento por especialidad</h3><canvas class="chart" id="cvBarras" height="260"></canvas></div>' +
       '<div class="card"><h3>' + ico('radar', 16) + ' Perfil de dominio</h3><canvas class="chart" id="cvRadar" height="260"></canvas></div></div>';
   }
+  if (tab === 'analitica') {
+    const ex = progAggExt(), cob = progCobertura(), est = progEstimador();
+    h += '<div class="cuest-hero">' +
+      '<div class="kpi"><b>' + (est ? est.pct + '%' : '—') + '</b><span>estimación orientativa</span></div>' +
+      (est ? '<div class="kpi"><b>±' + est.margen + '</b><span>margen IC 95% (' + est.low + '–' + est.high + '%)</span></div>' : '') +
+      '<div class="kpi"><b>' + (ex.msProm != null ? (ex.msProm / 1000).toFixed(1) + ' s' : '—') + '</b><span>tiempo medio / pregunta</span></div>' +
+      '<div class="kpi"><b>' + cob.pct + '%</b><span>cobertura del banco</span></div>' +
+      '<div class="kpi"><b>' + cob.respondidas.toLocaleString('es-CL') + ' / ' + cob.total.toLocaleString('es-CL') + '</b><span>preguntas vistas</span></div></div>';
+    h += '<div class="card" style="margin-bottom:16px"><h3>' + ico('info', 16) + ' Estimador de puntaje <span class="pill">orientativo</span></h3>' +
+      (est ? '<p class="sub" style="margin:8px 0 0">' + est.ok + ' aciertos en ' + est.n + ' respuestas con clave: <b>' + est.pct + '%</b> (IC 95%: ' + est.low + '% – ' + est.high + '%).' +
+        (est.ponderado != null ? ' Ponderado por los pesos oficiales (cubre ' + est.pesoCubierto + '% del examen): <b>' + est.ponderado + '%</b>.' : '') + '</p>'
+        : '<p class="sub">Responde preguntas con clave para ver una estimación.</p>') +
+      '<p class="sub" style="margin:6px 0 0">Es una referencia estadística de tus respuestas; no predice el resultado oficial del EUNACOM-ST.</p>' +
+      '<div class="progress" style="height:8px;margin-top:10px"><i style="width:' + cob.pct + '%"></i></div>' +
+      '<div class="sub" style="margin:6px 0 0">Cobertura del banco: ' + cob.respondidas + ' de ' + cob.total + ' preguntas (' + cob.pct + '%).</div></div>';
+    const cf = ex.conf, totC = cf.seguroOk + cf.seguroMal + cf.dudoOk + cf.dudoMal;
+    h += '<div class="card" style="margin-bottom:16px"><h3>' + ico('brain', 16) + ' Calibración de confianza</h3>';
+    if (!totC) h += '<p class="sub" style="margin:8px 0 0">Aún no hay respuestas con «¿Seguro? / Dudé». Responde en Modo estudio y marca tu confianza para ver si coincide con tus aciertos.</p>';
+    else {
+      const pctC = function (v) { return totC ? Math.round(v / totC * 100) : 0; };
+      [['Acertó seguro', cf.seguroOk, 'ok', 'bien'], ['Acertó dudando', cf.dudoOk, 'lav', 'bien'],
+       ['Falló seguro (exceso de confianza)', cf.seguroMal, 'peach', 'crit'], ['Falló dudando', cf.dudoMal, '', 'med']].forEach(function (r2) {
+        h += '<div class="area-row"><span class="nm">' + r2[0] + '</span><div class="area-bar"><i class="' + r2[3] + '" style="width:' + pctC(r2[1]) + '%"></i></div>' +
+          '<span class="pill ' + r2[2] + '">' + r2[1] + ' · ' + pctC(r2[1]) + '%</span></div>';
+      });
+    }
+    h += '</div>';
+    h += '<div class="card"><div class="h2" style="font-size:17px">' + ico('flame', 16) + ' Mapa de calor: temas y subáreas más débiles</div>';
+    if (!ex.subareas.length) h += '<div class="empty">Sin datos por tema todavía.</div>';
+    else {
+      h += '<p class="sub">Ordenado de menor a mayor rendimiento.</p>';
+      ex.subareas.slice(0, 20).forEach(function (a) {
+        const cls = a.pct < 60 ? 'crit' : a.pct <= 75 ? 'med' : 'bien';
+        h += '<div class="area-row"><span class="nm">' + esc(a.nombre) + '</span><div class="area-bar"><i class="' + cls + '" style="width:' + a.pct + '%"></i></div>' +
+          '<span class="pill ' + (a.pct < 60 ? 'peach' : a.pct <= 75 ? '' : 'ok') + '">' + a.pct + '%</span><span class="pill">' + a.ok + '/' + a.n + '</span>' +
+          '<button class="btn mini soft" data-nav="cuestcfg|@errores">Practicar errores</button></div>';
+      });
+    }
+    h += '</div>';
+  }
   if (tab === 'banco') {
     const errIds = Object.keys(c.err).filter(function (k) { return (c.err[k] || {}).veces > 0; });
     const marcadas = Object.keys(c.flags).filter(function (k) { return c.flags[k]; });
@@ -155,6 +257,7 @@ function renderProgreso(tab) {
   }
   if (tab === 'datos') {
     const bytes = JSON.stringify(PROG).length;
+    h += (typeof syncCardHtml === 'function' ? syncCardHtml() : '');
     h += '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">' +
       '<div class="card"><h3>' + ico('download', 16) + ' Respaldo portátil</h3>' +
       '<p class="sub">Exporta todo tu progreso (cuestionarios, notas, marcadas, errores, videos vistos, PDFs leídos) a un archivo <b>.json</b> y restáuralo en otro navegador o computador.</p>' +
@@ -176,6 +279,7 @@ function renderProgreso(tab) {
       '<tr><td>Aportes de Telegram revisados</td><td><b>' + tgStats().vistos + ' / ' + tgStats().total + '</b></td></tr>' +
       '</table></div></div>';
   }
+  if (tab === 'plan' && typeof planHtml === 'function') h += planHtml();
   $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
   refreshIcons();
   $$('[data-ptab]').forEach(function (b) { b.onclick = function () { renderProgreso(b.getAttribute('data-ptab')); }; });

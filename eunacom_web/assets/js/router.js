@@ -9,7 +9,9 @@ function ensureData(view) {
   if (view === 'videos') return loadVideos();
   if (view === 'pruebas') return loadVideos();
   if (view === 'estudio' || view === 'sec' || view === 'tema') return Promise.all([loadSecciones(), loadData('drive_material')]);
-  if (view === 'cuest' || view === 'run' || view === 'res' || view === 'prog') return loadCuest();
+  if (view === 'cuest' || view === 'run' || view === 'res' || view === 'prog') return Promise.all([loadCuest(), loadData('examen_config')]);
+  if (view === 'simulacro') return Promise.all([loadData('examen_config'), loadPracticaIndex()]);
+  if (view === 'amedida') return Promise.all([loadData('examen_config'), loadPracticaIndex()]);
   if (view === 'tgver' || view === 'visor') return loadTelegram();
   if (view === 'libros') return loadLibros();
   if (view === 'medlingo') return loadMedLingo();
@@ -70,6 +72,9 @@ function navigate(k) {
   if (p[0] === 'repaso') { state.view = 'repaso'; state.repTab = p[1] || 'flash'; loading(); ensureData('repaso').then(render); return; }
   if (p[0] === 'biblioteca') { state.view = 'biblioteca'; state.bibTab = p[1] || 'perfil'; state.driveFolder = p[2] || ''; loading(); ensureData('biblioteca').then(render); return; }
   if (p[0] === 'reto') { state.view = 'reto'; loading(); ensureData('reto').then(render); return; }
+  if (p[0] === 'simulacro') { state.view = 'simulacro'; loading(); ensureData('simulacro').then(render); return; }
+  if (p[0] === 'amedida') { state.view = 'amedida'; loading(); ensureData('amedida').then(render); return; }
+  if (p[0] === 'prog') { state.view = 'prog'; if (p[1]) state.progTab = p[1]; loading(); ensureData('prog').then(render); return; }
   var view = null;
   if (p[0] === 'home') view = 'inicio';
   else if (p[0] === 'curso') view = 'curso';
@@ -144,6 +149,8 @@ function render() {
   if (v === 'repaso') return renderContainerRepaso(state.repTab || 'flash');
   if (v === 'biblioteca') return renderContainerBiblioteca(state.bibTab || 'perfil');
   if (v === 'reto') return renderRetoDiario();
+  if (v === 'simulacro') return renderSimulacro();
+  if (v === 'amedida') return renderAmedida();
   if (v === 'inicio') return state.q ? renderSearch(state.q) : renderInicio();
   if (v === 'fav') return renderFav();
   if (v === 'curso') return state.cls >= 0 ? renderClase() : renderCursoList();
@@ -192,6 +199,7 @@ var PRAC_TABS = [
   ['examenes', 'Exámenes del curso', 'practicar|examenes', 'file-pen-line']
 ];
 var REP_TABS = [
+  ['srs', 'Repaso de hoy', 'repaso|srs', 'repeat'],
   ['flash', 'Flashcards', 'repaso|flash', 'layers'],
   ['medlingo', 'MedLingo', 'repaso|medlingo', 'sparkles'],
   ['fav', 'Favoritas', 'repaso|fav', 'star']
@@ -222,7 +230,8 @@ function renderContainerRepaso(tab) {
   tab = tab || 'flash';
   state.repTab = tab;
   try {
-    if (tab === 'flash') renderFlashList();
+    if (tab === 'srs') renderSrs();
+    else if (tab === 'flash') renderFlashList();
     else if (tab === 'medlingo') renderMedLingo();
     else if (tab === 'fav') renderFav();
   } catch (e) { console.error('renderContainerRepaso', tab, e); $('#content').innerHTML = '<div class="wrap"><div class="empty">No se pudo cargar esta vista.</div></div>'; }

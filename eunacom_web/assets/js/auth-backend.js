@@ -201,6 +201,17 @@
     } catch (e) { return { ok: false, motivo: r.motivo }; }
   };
 
+  // ── 7 · progreso sincronizado (colección progreso/{uid}) ──
+  Backend.progresoGet = async function (uid) {
+    if (Backend.modo === 'demo') return leer('eunacom_demo_progreso', {})[uid] || null;
+    return Backend._get(POL.coleccionProgreso || 'progreso', uid);
+  };
+  Backend.progresoSet = async function (uid, datos) {
+    if (Backend.modo === 'demo') { var p = leer('eunacom_demo_progreso', {}); p[uid] = datos; escribir('eunacom_demo_progreso', p); return true; }
+    await Backend._set(POL.coleccionProgreso || 'progreso', uid, datos, false);
+    return true;
+  };
+
   // ── 6 · adaptadores Firestore (se inyectan desde auth-guard con el SDK) ──
   Backend.conectar = function (api) {
     Backend._get = api.get; Backend._set = api.set; Backend._update = api.update;

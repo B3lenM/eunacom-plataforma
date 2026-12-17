@@ -6,7 +6,7 @@ var TGDATA = null;
 function loadTelegram() {
   if (TGDATA) return Promise.resolve(TGDATA);
   if (window.TELEGRAM_DATA) { TGDATA = window.TELEGRAM_DATA; return Promise.resolve(TGDATA); }
-  return fetch('assets/data/telegram_eunacom2026.json').then(function (r) { return r.ok ? r.json() : null; })
+  return dfetch('assets/data/telegram_eunacom2026.json').then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { TGDATA = d || { recursos: [] }; return TGDATA; })
     .catch(function () { TGDATA = { recursos: [] }; return TGDATA; });
 }

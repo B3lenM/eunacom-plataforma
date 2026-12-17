@@ -4,9 +4,10 @@
 function loadCuest() {
   if (DATA.cuestionarios) return Promise.resolve(DATA.cuestionarios);
   var gf = (typeof loadGforms === 'function') ? loadGforms() : Promise.resolve(null);
-  return Promise.all([loadData('cuestionarios'), gf]).then(function (r) {
+  return Promise.all([loadData('cuestionarios'), gf, loadData('banco_importado')]).then(function (r) {
     var d = r[0] || { cuestionarios: [] };
     var g = r[1];
+    var bv = r[2];
     d.cuestionarios = d.cuestionarios || [];
     var ya = {};
     d.cuestionarios.forEach(function (c) { ya[c.id] = 1; });
@@ -22,6 +23,23 @@ function loadCuest() {
       });
       ya[c.id] = 1;
     });
+    // Banco v2 importado: SOLO las preguntas con revisión médica aprobada ('aprobada')
+    if (bv && Array.isArray(bv.preguntas) && !ya['banco-importado']) {
+      var aprob = bv.preguntas.filter(function (q) { return q.estadoRevision === 'aprobada'; });
+      if (aprob.length) {
+        d.cuestionarios.push({
+          id: 'banco-importado', nombre: 'Banco v2 · preguntas importadas (revisión aprobada)',
+          grupo: 'importado', grupoNombre: 'Banco v2 (importado)',
+          origen: 'Banco v2 · esquema validado · revisión médica aprobada',
+          tipo: 'banco', seccion: 'general', seccionNombre: 'General', soloEnlace: false,
+          preguntas: aprob, nPreguntas: aprob.length,
+          nConClave: aprob.filter(function (q) { return !!q.correcta; }).length,
+          nConExplicacion: aprob.filter(function (q) { return (q.explicacion || '').length > 30; }).length,
+          nConImagen: aprob.filter(function (q) { return !!q.imagen; }).length
+        });
+        ya['banco-importado'] = 1;
+      }
+    }
     DATA.cuestionarios = d;
     return d;
   });
@@ -61,7 +79,7 @@ function cuestIdxMap() {
 // carga perezosa: descarga el bloque del banco la primera vez que se abre
 function cuestCargar(cuest, cb) {
   if (!cuest.banco || cuest.cargado) { cb(); return; }
-  fetch(cuest.archivo).then(function (r) {
+  dfetch(cuest.archivo).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + cuest.archivo);
     return r.json();
   }).then(function (d) {
@@ -135,7 +153,9 @@ function renderCuestCatalogo() {
     '<div class="kpi"><b>' + st.errores + '</b><span>banco de errores</span></div>' +
     '<div class="kpi"><b>' + rachaDias() + '</b><span>días de racha</span></div>' +
     '<div style="margin-left:auto" class="row">' +
-    '<button class="btn" data-nav="prog">' + ico('chart-line', 15) + ' Mi progreso</button>' +
+    '<button class="btn soft" data-nav="amedida">' + ico('sliders-horizontal', 15) + ' Test a medida</button>' +
+    '<button class="btn" data-nav="simulacro">' + ico('timer', 15) + ' Simulacro oficial (180)</button>' +
+    '<button class="btn soft" data-nav="prog">' + ico('chart-line', 15) + ' Mi progreso</button>' +
     (st.errores ? '<button class="btn soft" data-nav="cuestcfg|@errores">' + ico('target', 15) + ' Practicar mis errores (' + st.errores + ')</button>' : '') +
     '</div></div>';
   const c = cuestProg();
@@ -152,7 +172,7 @@ function renderCuestCatalogo() {
     const nombre = ((lista.filter(function (x) { return x.grupo === g; })[0] || {}).grupoNombre) || g;
     h += '<button class="chip' + (f.grupo === g ? ' on' : '') + '" data-cfiltro="' + esc(g) + '">' + esc(nombre) + ' (' + grupos[g] + ')</button>';
   });
-  h += '</div><div style="margin-left:auto;min-width:220px;flex:1;max-width:340px"><input id="cuestQ" type="search" placeholder="Buscar cuestionario o especialidad…" value="' + esc(f.q) + '" style="width:100%;padding:9px 13px;border-radius:999px;border:1px solid var(--line);font-size:13.5px"></div></div>';
+  h += '</div><div style="margin-left:auto;min-width:220px;flex:1;max-width:340px"><input id="cuestQ" type="search" aria-label="Buscar cuestionario o especialidad" placeholder="Buscar cuestionario o especialidad…" value="' + esc(f.q) + '" style="width:100%;padding:9px 13px;border-radius:999px;border:1px solid var(--line);font-size:13.5px"></div></div>';
   const q = norm(f.q);
   const filtrados = lista.filter(function (x) {
     if (f.grupo !== 'todos' && x.grupo !== f.grupo) return false;
@@ -581,11 +601,24 @@ function renderCuestRun() {
     $('#content').innerHTML = '<div class="wrap"><div class="empty">No hay un cuestionario en curso.<br><button class="btn" style="margin-top:12px" data-nav="cuest">Ir a Cuestionarios</button></div></div>';
     refreshIcons(); return;
   }
+  if (r.enPausa && typeof simPausaHtml === 'function') {            // pausa entre bloques del simulacro
+    $('#content').innerHTML = '<div class="wrap">' + simPausaHtml(r) + '</div>';
+    refreshIcons(); return;
+  }
   const idx = cuestIdxMap();
   const total = r.orden.length;
   if (r.idx >= total) r.idx = total - 1;
   const qid = r.orden[r.idx];
+  if (window._qStarted !== qid) { window._qStarted = qid; window._qStart = Date.now(); }   // tiempo por pregunta
   const item = idx[qid];
+  if (!item && (r.cid === '@simulacro' || r.cid === '@amedida') && typeof simHidratar === 'function' && !state.simHidr) {
+    // simulacro en curso tras recargar la página: se vuelven a cargar los packs usados
+    state.simHidr = true;
+    $('#content').innerHTML = '<div class="wrap"><div class="empty">' + ico('loader', 18) + ' Cargando tu simulacro en curso…</div></div>';
+    refreshIcons();
+    simHidratar(r).then(function () { state.simHidr = false; if (state.view === 'run') renderCuestRun(); });
+    return;
+  }
   if (!item) {
     // guarda anti-recursión: si el índice no tiene la pregunta, avisa en vez de reintentar sin fin
     r.saltos = (r.saltos || 0) + 1;
@@ -603,7 +636,10 @@ function renderCuestRun() {
   let restante = '';
   if (r.limite) {
     const left = r.limite - Math.floor((Date.now() - r.ini) / 1000);
-    if (left <= 0) { cuestFinalizar(true); return; }
+    if (left <= 0) {
+      if (r.bloques && r.bloque < r.bloques - 1 && typeof simIrAPausa === 'function') { simIrAPausa(true); return; }
+      cuestFinalizar(true); return;
+    }
     restante = Math.floor(left / 60) + ':' + ('0' + (left % 60)).slice(-2);
   }
   setCrumb('Cuestionarios · ' + cuest.nombre);
@@ -611,6 +647,7 @@ function renderCuestRun() {
   let h = '<div class="runbar">' +
     '<span class="tit">' + esc(cuest.nombre) + '</span>' +
     '<span class="pill ' + (r.modo === 'simulacro' ? 'peach' : 'acc') + '">' + (r.modo === 'simulacro' ? 'Simulacro' : 'Estudio') + '</span>' +
+    (r.bloques ? '<span class="pill acc">Bloque ' + (r.bloque + 1) + '/' + r.bloques + '</span>' : '') +
     '<span class="pill">' + (r.idx + 1) + ' / ' + total + '</span>' +
     (r.limite ? '<span class="timer" id="cuestTimer">' + restante + '</span>' : '') +
     '<div class="progline"><i style="width:' + Math.round(hechas / total * 100) + '%"></i></div>' +
@@ -625,8 +662,10 @@ function renderCuestRun() {
     (q.codigo ? '<span class="pill">' + esc(String(q.codigo).slice(0, 34)) + '</span>' : '') +
     (q.correcta ? '' : '<span class="pill peach">' + (c.claves[qid] ? 'clave definida por ti' : 'sin clave · autoevaluación') + '</span>') +
     (q.tieneImagen ? '<span class="pill peach">' + ico('image', 11) + ' con imagen en el PDF</span>' : '') +
-    '<button class="chip' + (r.flags[qid] ? ' on' : '') + '" id="qFlag" style="margin-left:auto">' + ico('flag', 13) + ' Marcar (F)</button></div>' +
+    '<button class="chip' + (r.flags[qid] ? ' on' : '') + '" id="qFlag" style="margin-left:auto">' + ico('flag', 13) + ' Marcar (F)</button>' +
+    '<button class="chip" id="qReport" title="Reportar un error en esta pregunta">' + ico('message-square-warning', 13) + ' Reportar error</button></div>' +
     '<div class="q-stem" id="qStem">' + resaltar(qid, q.enunciado) + '</div>' +
+    (q.imagen ? '<img class="q-img" data-zoom src="' + esc(q.imagen) + '" alt="Imagen de la pregunta" loading="lazy">' : '') +
     '<div class="resalt-tools">' + ico('highlighter', 13) + ' <span style="font-size:12px;color:var(--muted)">Selecciona texto y elige un color:</span>' +
     '<span class="sw c1" data-hl="c1"></span><span class="sw c2" data-hl="c2"></span><span class="sw c3" data-hl="c3"></span><span class="sw c4" data-hl="c4"></span>' +
     '<button class="chip" id="hlClear">Limpiar</button></div>';
@@ -664,6 +703,13 @@ function renderCuestRun() {
         : (q.explicacion ? '<div>' + fmtExp(q.explicacion) + '</div>' : '<div style="opacity:.85">Este PDF no trae explicación para esta pregunta; puedes verla en el PDF original.</div>')) +
       (q.tieneImagen ? '<div style="margin-top:8px;font-size:12.5px">Incluye imagen en el PDF original.</div>' : '') + '</div>';
     if (hayAlt) h += bloqueAlternativas(q, resp.letra);
+    if (q.correcta && r.modo === 'estudio') {
+      const conf = (resp.conf || (c.resp[qid] && c.resp[qid].conf) || '');
+      h += '<div class="row" style="gap:6px;margin-top:8px;align-items:center"><span class="sub" style="margin:0">¿Qué tan seguro estabas?</span>' +
+        '<button class="chip' + (conf === 'seguro' ? ' on' : '') + '" data-conf="seguro">' + ico('badge-check', 12) + ' Seguro</button>' +
+        '<button class="chip' + (conf === 'dudo' ? ' on' : '') + '" data-conf="dudo">' + ico('help-circle', 12) + ' Dudé</button>' +
+        '<button class="btn mini soft" data-flash-from="' + esc(qid) + '" title="Crear una flashcard con esta pregunta">' + ico('plus', 12) + ' Crear flashcard</button></div>';
+    }
   }
   h += '<div class="q-note"><label style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)">Mi nota</label>' +
     '<textarea id="qNota" placeholder="Apunta lo que necesites recordar de esta pregunta…">' + esc(c.notas[qid] || '') + '</textarea></div>';
@@ -678,7 +724,9 @@ function renderCuestRun() {
     let cls = (i === r.idx ? ' cur' : '');
     if (mostrar && rr.letra && ii && ii.q.correcta) cls += (rr.letra === ii.q.correcta ? ' ok' : ' no');
     if (r.flags[id2]) cls += ' flag';
-    h += '<button class="' + cls.trim() + '" data-go="' + i + '">' + (i + 1) + '</button>';
+    const enBloque = !r.bloques || (i >= r.bloque * r.porBloque && i < (r.bloque + 1) * r.porBloque);
+    h += enBloque ? '<button class="' + cls.trim() + '" data-go="' + i + '">' + (i + 1) + '</button>'
+      : '<button class="' + cls.trim() + '" disabled style="opacity:.3" title="Otro bloque">' + (i + 1) + '</button>';
   });
   h += '</div></div>' +
     '<div class="aside-card"><h4>Resumen</h4><div style="font-size:13px;color:var(--muted);line-height:1.9">' +
@@ -687,7 +735,7 @@ function renderCuestRun() {
     '<div>' + (r.modo === 'simulacro' ? 'Claves ocultas hasta entregar' : 'Corrección inmediata activada') + '</div></div></div>' +
     '' +
     '<div class="aside-card"><h4>Atajos</h4><div style="font-size:12.5px;color:var(--muted);line-height:2">' +
-    '<span class="kbd">A</span>–<span class="kbd">E</span> responder · <span class="kbd">F</span> marcar<br>' +
+    '<span class="kbd">A</span>–<span class="kbd">E</span> o <span class="kbd">1</span>–<span class="kbd">5</span> responder · <span class="kbd">F</span> marcar<br>' +
     '<span class="kbd">T</span> tachar · <span class="kbd">&larr;</span><span class="kbd">&rarr;</span> navegar · <span class="kbd">Enter</span> siguiente</div></div>' +
     '</div></div>';
   $('#content').innerHTML = '<div class="wrap">' + h + '</div>';
@@ -702,16 +750,34 @@ function guardarNota(qid, valor) {
   if (v) c.notas[qid] = v; else delete c.notas[qid];
   save();
 }
+// «Reportar error en esta pregunta»: queda una cola local (PROG.cuest.reportes) para la bandeja de la administradora
+function qReportar(qid, btn) {
+  const c = cuestProg(), it = cuestIdxMap()[qid];
+  const txt0 = window.prompt('¿Qué error tiene esta pregunta? (errata, clave, explicación, imagen…)', '');
+  if (txt0 === null) return;
+  const txt = String(txt0).trim();
+  if (!txt) return;
+  c.reportes = c.reportes || [];
+  c.reportes.push({
+    qid: qid, texto: txt, cid: (c.run && c.run.cid) || '',
+    enunciado: it ? String(it.q.enunciado || '').slice(0, 140) : '',
+    fecha: new Date().toISOString(), estado: 'pendiente'
+  });
+  save();
+  if (btn) { btn.innerHTML = ico('check', 13) + ' Reportada'; btn.disabled = true; }
+  if (typeof refreshIcons === 'function') refreshIcons();
+}
 function cuestFlag(qid) {
   const c = cuestProg(), r = c.run;
   if (!r) return;
   r.flags[qid] = !r.flags[qid];
-  if (r.flags[qid]) c.flags[qid] = Date.now(); else delete c.flags[qid];
+  if (r.flags[qid]) { c.flags[qid] = Date.now(); if (typeof srsAnadirMarca === 'function') { const itf = cuestIdxMap()[qid]; if (itf) srsAnadirMarca(itf.q); } } else delete c.flags[qid];
   save(); renderCuestRun();
 }
 function cuestSiguiente() {
   const c = cuestProg(), r = c.run;
   if (!r) return;
+  if (r.bloques && r.bloque < r.bloques - 1 && r.idx === (r.bloque + 1) * r.porBloque - 1 && typeof simIrAPausa === 'function') { simIrAPausa(false); return; }
   if (r.idx >= r.orden.length - 1) { cuestFinalizar(false); return; }
   r.idx++; save(); renderCuestRun();
 }
@@ -738,9 +804,19 @@ function cuestResponder(letra) {
   } else {
     c.resp[qid] = { letra: letra, ok: null, t: Date.now(), esp: item.q.especialidad };
   }
+  // analítica: tiempo por pregunta + tema/subárea (para cobertura, calor y tiempo medio)
+  const msQ = Math.max(0, Math.min(3600000, Date.now() - (window._qStart || Date.now())));
+  const temaQ = item.q.tema || item.q.subarea || item.q.temaId || '';
+  if (r.resp[qid]) { r.resp[qid].ms = msQ; r.resp[qid].tema = temaQ; }
+  if (c.resp[qid]) { c.resp[qid].ms = msQ; c.resp[qid].tema = temaQ; }
   marcarActividad(); save();
+  if (typeof srsRegistrar === 'function') srsRegistrar(item.q, ok, null);
   if (r.modo === 'estudio') renderCuestRun();
-  else { if (r.idx < r.orden.length - 1) r.idx++; save(); renderCuestRun(); }
+  else {
+    if (r.bloques && r.bloque < r.bloques - 1 && r.idx === (r.bloque + 1) * r.porBloque - 1 && typeof simIrAPausa === 'function') { simIrAPausa(false); return; }
+    if (r.idx < r.orden.length - 1) r.idx++;
+    save(); renderCuestRun();
+  }
 }
 function bindCuestRun(r, qid, item) {
   const c = cuestProg();
@@ -760,6 +836,13 @@ function bindCuestRun(r, qid, item) {
     cuestDefinirClave(parts[0], parts[1] || null);
   }; });
   const fl = $('#qFlag'); if (fl) fl.onclick = function () { cuestFlag(qid); };
+  const rp = $('#qReport'); if (rp) rp.onclick = function () { qReportar(qid, rp); };
+  $$('[data-conf]').forEach(function (b) { b.onclick = function () {
+    const cf = b.getAttribute('data-conf'), cc = cuestProg();
+    if (r.resp[qid]) r.resp[qid].conf = cf;
+    if (cc.resp[qid]) cc.resp[qid].conf = cf;
+    save(); renderCuestRun();
+  }; });
   const pr = $('#qPrev'); if (pr) pr.onclick = function () { if (r.idx > 0) { r.idx--; save(); renderCuestRun(); } };
   const nx = $('#qNext'); if (nx) nx.onclick = function () { guardarNota(qid); cuestSiguiente(); };
   const pa = $('#cuestPause'); if (pa) pa.onclick = function () { guardarNota(qid); cuestGuardarSalir(); };
@@ -774,7 +857,11 @@ function bindCuestRun(r, qid, item) {
       const left = r.limite - Math.floor((Date.now() - r.ini) / 1000);
       const el = $('#cuestTimer');
       if (el) el.textContent = Math.max(0, Math.floor(left / 60)) + ':' + ('0' + Math.max(0, left % 60)).slice(-2);
-      if (left <= 0) { clearExamTimer(); cuestFinalizar(true); }
+      if (left <= 0) {
+        clearExamTimer();
+        if (r.bloques && r.bloque < r.bloques - 1 && typeof simIrAPausa === 'function') { simIrAPausa(true); return; }
+        cuestFinalizar(true);
+      }
     }, 1000);
   }
   if (window._cuestKey) document.removeEventListener('keydown', window._cuestKey);
@@ -791,6 +878,7 @@ function bindCuestRun(r, qid, item) {
     // Enter/espacio repetidos por mantener la tecla pulsada no deben disparar en cadena
     if ((k === 'enter' || k === ' ') && e.repeat) return;
     if (k >= 'a' && k <= 'e') { e.preventDefault(); cuestResponder(k); }
+    else if (k >= '1' && k <= '5') { e.preventDefault(); cuestResponder('abcde'.charAt(k - 1)); }
     else if (k === 'arrowright' || k === 'enter') { e.preventDefault(); cuestSiguiente(); }
     else if (k === 'arrowleft') { e.preventDefault(); if (rr.idx > 0) { rr.idx--; save(); renderCuestRun(); } }
     else if (k === 'f') { e.preventDefault(); cuestFlag(rr.orden[rr.idx]); }
@@ -827,7 +915,7 @@ function cuestFinalizar(porTiempo) {
   const cuest = cuestPorId(r.cid);
   const h = {
     id: 'h' + Date.now(), cid: r.cid,
-    nombre: cuest ? cuest.nombre : (r.cid === '@errores' ? 'Banco de errores' : r.cid === '@marcadas' ? 'Preguntas marcadas' : 'Cuestionario por especialidad'),
+    nombre: cuest ? cuest.nombre : (r.cid === '@simulacro' ? 'Simulacro oficial EUNACOM' : r.cid === '@amedida' ? 'Test a medida' : r.cid === '@errores' ? 'Banco de errores' : r.cid === '@marcadas' ? 'Preguntas marcadas' : 'Cuestionario por especialidad'),
     fecha: new Date().toISOString(), modo: r.modo, ok: ok, total: total, pct: pct,
     seg: Math.round((Date.now() - r.ini) / 1000), porTiempo: !!porTiempo, aprobado: pct >= 60,
     esp: esp, sinClave: sinClave, orden: r.orden, resp: r.resp,
@@ -864,10 +952,11 @@ function renderCuestResultado() {
     '<span class="pill lav">' + (h.modo === 'simulacro' ? 'Simulacro' : 'Modo estudio') + '</span>' +
     '<span class="pill">' + mins + ' min ' + segs + ' s</span>' + (h.porTiempo ? '<span class="pill peach">tiempo agotado</span>' : '') + '</div>' +
     '<div class="row" style="justify-content:center;margin-top:14px">' +
-    '<button class="btn" data-nav="cuestcfg|' + esc(h.cid) + '">' + ico('rotate-ccw', 14) + ' Reintentar</button>' +
+    '<button class="btn" data-nav="' + (h.cid === '@simulacro' ? 'simulacro' : ('cuestcfg|' + esc(h.cid))) + '">' + ico('rotate-ccw', 14) + ' Reintentar</button>' +
     '<button class="btn soft" data-nav="cuestcfg|@errores">' + ico('target', 14) + ' Repasar solo mis errores</button>' +
     '<button class="btn ghost" data-nav="prog">' + ico('chart-line', 14) + ' Ver analítica</button>' +
     '<button class="btn ghost" data-nav="cuest">' + ico('clipboard-list', 14) + ' Más cuestionarios</button></div></div>';
+  if (h.cid === '@simulacro' && typeof simResultadoHtml === 'function') out += simResultadoHtml(h);
   out += '<div class="card" style="margin-bottom:16px"><div class="h2" style="font-size:17px">' + ico('activity', 16) + ' Desempeño por especialidad</div>';
   areas.forEach(function (a) {
     const cls = a.pct < 60 ? 'crit' : a.pct <= 75 ? 'med' : 'bien';

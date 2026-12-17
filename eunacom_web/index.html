@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EUNACOM · Plataforma de Estudio</title>
+<meta name="description" content="EUNACOM · Plataforma de estudio: 547 clases con libro y videos, simulacro oficial de 180 preguntas, banco con explicación por alternativa, analítica y repaso espaciado.">
 <meta name="theme-color" content="#FFF9FA">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/logo.png">
@@ -12,10 +13,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/app.css">
 <link rel="stylesheet" href="assets/css/auth.css">
-<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
-<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+<script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body class="app-locked">
 <!-- ══════════ PUERTA DE ACCESO (bloquea todo el contenido hasta validar la sesión) ══════════ -->
@@ -39,7 +40,7 @@
   <div class="ag-card ag-wide" id="agLoad">
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-eyebrow">EUNACOM · Plataforma de estudio</div>
-    <h1 class="ag-title">Verificando tu acceso…</h1>
+    <h2 class="ag-title">Verificando tu acceso…</h2>
     <p class="ag-sub">Comprobando tu sesión para proteger tu cuenta y tu progreso.</p>
   </div>
 
@@ -47,7 +48,7 @@
   <div class="ag-card" id="agLogin" hidden>
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-eyebrow">EUNACOM · Plataforma de estudio</div>
-    <h1 class="ag-title">Tu estudio, solo para ti</h1>
+    <h2 class="ag-title">Tu estudio, solo para ti</h2>
     <p class="ag-sub">Ingresa con el correo autorizado por tu administrador.</p>
     <form id="agForm" novalidate>
       <label class="ag-label" for="agEmail">Correo electrónico</label>
@@ -83,7 +84,7 @@
   <div class="ag-card" id="agSolicitud" hidden>
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-eyebrow">EUNACOM · Plataforma de estudio</div>
-    <h1 class="ag-title">Solicita tu acceso</h1>
+    <h2 class="ag-title">Solicita tu acceso</h2>
     <p class="ag-sub">Déjanos tus datos y te enviaremos tu código personal cuando sea aprobado.</p>
     <form id="agFormSol" novalidate>
       <label class="ag-label" for="agNombreSol">Nombre completo</label>
@@ -103,7 +104,7 @@
   <div class="ag-card ag-wide" id="agBlock" hidden>
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-icono"><i data-lucide="shield-alert"></i></div>
-    <h1 class="ag-title">Acceso suspendido</h1>
+    <h2 class="ag-title">Acceso suspendido</h2>
     <p class="ag-sub" id="agBlockTxt">Acceso suspendido por detectar múltiples dispositivos distintos. Contacta al administrador para reactivar tu cuenta.</p>
     <div class="ag-pie">Por seguridad, solo el administrador puede reactivar esta cuenta (bloqueado: false en Firebase Console).</div>
   </div>
@@ -112,7 +113,7 @@
   <div class="ag-card ag-wide" id="agClosed" hidden>
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-icono"><i data-lucide="monitor-x"></i></div>
-    <h1 class="ag-title">Sesión finalizada</h1>
+    <h2 class="ag-title">Sesión finalizada</h2>
     <p class="ag-sub" id="agClosedTxt">Sesión cerrada: se detectó un inicio de sesión desde otro dispositivo o ubicación.</p>
     <div class="ag-acciones">
       <button class="ag-btn" id="agVolver" type="button">Volver a iniciar sesión</button>
@@ -124,7 +125,7 @@
   <div class="ag-card ag-wide" id="agConfig" hidden>
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-icono"><i data-lucide="key-round"></i></div>
-    <h1 class="ag-title">Falta conectar Firebase</h1>
+    <h2 class="ag-title">Falta conectar Firebase</h2>
     <p class="ag-sub">Pega tus credenciales en <b>assets/js/firebase-config.js</b> para habilitar el acceso. Mientras tanto, el contenido permanece cerrado.</p>
     <span class="ag-code">proyecto: <b id="agConfigProj">(sin configurar)</b>
 1 · console.firebase.google.com → tu proyecto
@@ -141,7 +142,7 @@
   <div class="ag-card ag-wide" id="agOffline" hidden>
     <div class="ag-logo"><img src="assets/img/logo-mark.svg" alt="EUNACOM"></div>
     <div class="ag-icono"><i data-lucide="wifi-off"></i></div>
-    <h1 class="ag-title">No pudimos verificar tu sesión</h1>
+    <h2 class="ag-title">No pudimos verificar tu sesión</h2>
     <p class="ag-sub" id="agOfflineTxt">Revisa tu conexión e inténtalo de nuevo.</p>
     <div class="ag-acciones">
       <button class="ag-btn" id="agRetry2" type="button">Reintentar</button>
@@ -177,6 +178,10 @@ window.addEventListener('load', function () {
 </script>
 
 <script src="assets/js/core.js"></script>
+<script src="assets/js/progreso-sync.js"></script>
+<script src="assets/js/prefs.js"></script>
+<script src="assets/js/srs.js"></script>
+<script src="assets/js/plan.js"></script>
 <script src="assets/js/nav.js"></script>
 <script src="assets/js/nav_views.js"></script>
 <script src="assets/js/inicio.js"></script>
@@ -203,6 +208,8 @@ window.addEventListener('load', function () {
 <script src="assets/js/practica_inline.js"></script>
 <script src="assets/js/practica.js"></script>
 <script src="assets/js/cuestionarios.js"></script>
+<script src="assets/js/simulacro.js"></script>
+<script src="assets/js/amedida.js"></script>
 <script src="assets/js/reto.js"></script>
 <script src="assets/js/progreso.js"></script>
 <script src="assets/js/router.js"></script>

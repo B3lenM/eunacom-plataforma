@@ -112,7 +112,18 @@ function initApp() {
     }, 250);
   });
   initSearch();
-  Promise.all([loadData('cursos'), loadFlashIndex(), loadReconIndex(), loadData('curso'), loadVideos(), loadLibros(), loadSecciones(), loadTelegram()]).then(function () { buildSearchIndex(); render(); });
+  // Arranque liviano: sin curso.json (6,8 MB) ni secciones.json (7,5 MB). Se cargan después, en tiempo muerto.
+  Promise.all([loadData('cursos'), loadFlashIndex(), loadReconIndex(), loadVideos(), loadLibros(), loadTelegram(), loadData('examen_config')]).then(function () {
+    buildSearchIndex(); render();
+    setTimeout(function () {
+      loadSecciones().then(function () {
+        if (!DATA.secciones) return;
+        try { buildSearchIndex(); } catch (e) { }
+        try { renderFoot(); } catch (e) { }
+        try { if (state.view === 'inicio' && !state.q) render(); } catch (e) { }
+      });
+    }, 900);
+  });
 }
 // ── búsqueda difusa instantánea (Fuse.js) por sección, capítulo y tema ──
 var FUSE = null, SEARCH_DOCS = [], FUSE_SIG = '';

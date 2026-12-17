@@ -7,7 +7,7 @@ var GFDATA = null;
 function loadGforms() {
   if (GFDATA) return Promise.resolve(GFDATA);
   if (window.GFORMS_DATA) { GFDATA = window.GFORMS_DATA; return Promise.resolve(GFDATA); }
-  return fetch('assets/data/cuestionarios_gforms.json').then(function (r) { return r.ok ? r.json() : null; })
+  return dfetch('assets/data/cuestionarios_gforms.json').then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { GFDATA = d || { cuestionarios: [] }; return GFDATA; })
     .catch(function () { GFDATA = { cuestionarios: [] }; return GFDATA; });
 }
