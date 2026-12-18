@@ -1,7 +1,20 @@
 // Hub unificado de Estudio: Sección -> Capítulo -> Tema
 function loadSecciones() {
   if (DATA.secciones && DATA.secciones.length) return Promise.resolve(DATA.secciones);
-  return loadData('secciones').then(function (d) { var arr = d && d.secciones ? d.secciones : d; DATA.secciones = arr; return arr; });
+  return loadData('secciones').then(function (d) {
+    var arr = d && d.secciones ? d.secciones : d;
+    // orden estable aunque el JSON llegue desordenado: orden canónico del temario (orden) y lesson
+    if (Array.isArray(arr)) {
+      arr.sort(function (a, b) { return (a.orden || 999) - (b.orden || 999); });
+      arr.forEach(function (s) {
+        (s.capitulos || []).sort(function (a, b) { return (a.orden || 0) - (b.orden || 0); });
+        (s.capitulos || []).forEach(function (c) {
+          (c.temas || []).sort(function (a, b) { return (a.lesson || 0) - (b.lesson || 0); });
+        });
+      });
+    }
+    DATA.secciones = arr; return arr;
+  });
 }
 function temaKey(sec, cap, tema) { return sec.id + '|' + cap.id + '|' + tema.lesson + '|' + tema.id; }
 function temaStats(cap) {

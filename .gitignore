@@ -162,3 +162,6 @@ coverage/
 
 # Local Netlify folder
 .netlify
+
+# backups locales de scripts (mejorar_temario, etc.)
+backups/

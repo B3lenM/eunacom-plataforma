@@ -1,7 +1,18 @@
 // Libros: PDFs de libro_eunacom_v3 (rutas relativas exactas, encodeURI)
 function loadLibros() {
   if (DATA.libros) return Promise.resolve(DATA.libros);
-  return loadData('libros').then(function (d) { if (d) DATA.libros = d; return d; });
+  return loadData('libros').then(function (d) {
+    if (d) {
+      // orden estable: módulos → capítulos → PDFs por número de tema
+      (d.modulos || []).sort(function (a, b) { return String(a.modulo).localeCompare(String(b.modulo)); });
+      (d.modulos || []).forEach(function (m) {
+        (m.capitulos || []).sort(function (a, b) { return String(a.dir).localeCompare(String(b.dir)); });
+        (m.capitulos || []).forEach(function (c) { (c.pdfs || []).sort(function (a, b) { return (a.tema || 0) - (b.tema || 0); }); });
+      });
+      DATA.libros = d;
+    }
+    return d;
+  });
 }
 if (window.pdfjsLib) window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 // Raíces candidatas, EN ORDEN. La primera es la que se publica:
